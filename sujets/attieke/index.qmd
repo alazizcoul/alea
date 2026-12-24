@@ -1,6 +1,6 @@
 ---
-title: "À l'atelier d'attiéké, le manioc attend"
-description: "Dans une petite unité de transformation, des lots attendent pendant que d'autres étapes tournent à vide. Où se perd le temps, et comment produire mieux avec les mêmes moyens ?"
+title: "Mieux produire l'attiéké, sans gros investissement"
+description: "Dans une petite unité de transformation, des lots attendent pendant que d'autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d'acheter une machine ?"
 date: 2026-12-24
 categories: [Optimisation des processus, Transformation, Alimentation]
 body-classes: sujet-hub
@@ -40,7 +40,7 @@ listing:
 ## Constat
 
 ::: {.fiche-q}
-À l'atelier d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide.
+À l'atelier d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?
 :::
 
 [Statut : {{< meta statut >}}]{.statut}
@@ -80,8 +80,8 @@ listing:
 | 1 | Quelle étape limite la production, et change-t-elle d'un jour à l'autre ? | à venir |
 | 2 | Où se forme l'attente, et combien coûte-t-elle en pertes et en heures de travail ? | à venir |
 | 3 | Comment l'irrégularité des livraisons de manioc pèse-t-elle sur la production ? | à venir |
-| 4 | Quel ordre de traitement des lots réduirait l'attente sans rien acheter ? | à venir |
-| 5 | Si l'atelier pouvait investir dans une seule chose, laquelle rapporterait le plus ? | à venir |
+| 4 | Que gagne-t-on en réorganisant seulement : ordre des lots, horaires, répartition des tâches ? | à venir |
+| 5 | Si l'atelier pouvait faire une seule petite dépense, laquelle rapporterait le plus ? | à venir |
 
 D'autres questions pourront s'ajouter en chemin.
 
