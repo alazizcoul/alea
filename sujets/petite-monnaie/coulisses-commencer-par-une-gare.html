@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-b520cfb8f2b1b63c6152d78fbc3d6aed.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2bfe425acf75c4c14580de449434a807.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -93,10 +93,10 @@ ul.task-list li input[type="checkbox"] {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Pourquoi commencer par une gare">
 <meta name="citation_author" content="Aléa ">
-<meta name="citation_publication_date" content="2026-12-24">
-<meta name="citation_cover_date" content="2026-12-24">
-<meta name="citation_year" content="2026">
-<meta name="citation_online_date" content="2026-12-24">
+<meta name="citation_publication_date" content="NaN-NaN-NaN">
+<meta name="citation_cover_date" content="NaN-NaN-NaN">
+<meta name="citation_year" content="NaN">
+<meta name="citation_online_date" content="NaN-NaN-NaN">
 <meta name="citation_fulltext_html_url" content="https://alazizcoul.github.io/alea/sujets/petite-monnaie/coulisses-commencer-par-une-gare.html">
 <meta name="citation_language" content="fr-FR">
 </head>
@@ -195,14 +195,11 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Pourquoi pas tout de suite une enquête large.</strong> Elle coûterait cher, et on ne saurait pas encore quelles questions poser. Mieux vaut d’abord comprendre un lieu précis, puis élargir.</p>
 <p><strong>Ce qu’on ne mesurera pas.</strong> Le contenu exact de la caisse de chaque chauffeur. C’est difficile à observer, et ce n’est pas l’essentiel : ce qui compte, c’est le moment où quelqu’un refuse de rendre, et pourquoi.</p>
 <p><strong>Ce qui reste ouvert.</strong> Le choix de la gare, l’accord du chef de gare et des chauffeurs, et la liste des informations à relever. Ces points dépendront des premiers entretiens.</p>
-<p><strong>Prochaine étape.</strong> Préparer les entretiens exploratoires : chauffeurs, apprentis, chef de gare, clients.</p>
+<p><strong>Prochaine étape.</strong> Préparer les entretiens exploratoires : chauffeurs, chef de gare, clients.</p>
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Réutilisation</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr_fr">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">Pour citer ce travail :</div><div id="ref-2026" class="csl-entry quarto-appendix-citeas" role="listitem">
-Aléa. 2026. <span>“Pourquoi commencer par une gare.”</span> December 24.
-<a href="https://alazizcoul.github.io/alea/sujets/petite-monnaie/coulisses-commencer-par-une-gare.html">https://alazizcoul.github.io/alea/sujets/petite-monnaie/coulisses-commencer-par-une-gare.html</a>.
-</div></div></section></div></main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Réutilisation</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr_fr">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
 <script>
 /* Aléa : animations */
 
@@ -329,6 +326,19 @@ let n;while(n=w.nextNode()){const t=n.nodeValue.replace(/ ([;:!?»])/g,'\u202F$1
   }
   head.parentNode.insertBefore(nav,head);
 })();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  document.querySelectorAll('.sujet-hub #listing-publications,.sujet-hub #listing-coulisses').forEach(d=>{
+    const rows=d.querySelectorAll('tbody.list tr, .list > *');
+    if(rows.length===0 && !d.parentNode.querySelector('.vide')){
+      const p=document.createElement('p');p.className='vide';
+      p.textContent=d.id==='listing-publications'?'Aucune publication pour le moment.':'Aucune note pour le moment.';
+      if(p.textContent) d.parentNode.insertBefore(p,d.nextSibling);
+    }
+  });
+},300)});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

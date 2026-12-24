@@ -125,3 +125,16 @@ let n;while(n=w.nextNode()){const t=n.nodeValue.replace(/ ([;:!?»])/g,'\u202F$1
   head.parentNode.insertBefore(nav,head);
 })();
 </script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  document.querySelectorAll('.sujet-hub #listing-publications,.sujet-hub #listing-coulisses').forEach(d=>{
+    const rows=d.querySelectorAll('tbody.list tr, .list > *');
+    if(rows.length===0 && !d.parentNode.querySelector('.vide')){
+      const p=document.createElement('p');p.className='vide';
+      p.textContent=d.id==='listing-publications'?'Aucune publication pour le moment.':'Aucune note pour le moment.';
+      if(p.textContent) d.parentNode.insertBefore(p,d.nextSibling);
+    }
+  });
+},300)});
+</script>

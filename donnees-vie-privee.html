@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b520cfb8f2b1b63c6152d78fbc3d6aed.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2bfe425acf75c4c14580de449434a807.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -315,6 +315,19 @@ let n;while(n=w.nextNode()){const t=n.nodeValue.replace(/ ([;:!?»])/g,'\u202F$1
   }
   head.parentNode.insertBefore(nav,head);
 })();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  document.querySelectorAll('.sujet-hub #listing-publications,.sujet-hub #listing-coulisses').forEach(d=>{
+    const rows=d.querySelectorAll('tbody.list tr, .list > *');
+    if(rows.length===0 && !d.parentNode.querySelector('.vide')){
+      const p=document.createElement('p');p.className='vide';
+      p.textContent=d.id==='listing-publications'?'Aucune publication pour le moment.':'Aucune note pour le moment.';
+      if(p.textContent) d.parentNode.insertBefore(p,d.nextSibling);
+    }
+  });
+},300)});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

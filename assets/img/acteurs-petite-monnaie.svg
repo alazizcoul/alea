@@ -1,6 +1,6 @@
 <svg class="carte-acteurs" viewBox="0 0 900 550" role="img" aria-labelledby="ca-t ca-d" xmlns="http://www.w3.org/2000/svg">
 <title id="ca-t">Carte des acteurs de la petite monnaie à la gare</title>
-<desc id="ca-d">Les passagers paient les apprentis en pièces ou en billets, et les apprentis rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les apprentis. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
+<desc id="ca-d">Les passagers paient les chauffeurs en pièces ou en billets, et les chauffeurs rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les chauffeurs. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
 <defs>
  <marker id="ah-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9612f"/></marker>
  <marker id="ah-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f3f4f"/></marker>
@@ -38,8 +38,8 @@
 
 <!-- apprentis -->
 <rect class="ca-c" x="330" y="258" width="220" height="62" rx="12"/>
-<text class="ca-t ca-tc" x="440" y="285">Apprentis</text>
-<text class="ca-t ca-tc" x="440" y="304">et chauffeurs</text>
+<text class="ca-t ca-tc" x="440" y="285">Chauffeurs</text>
+<text class="ca-t ca-tc" x="440" y="304">de woro-woro</text>
 
 <!-- passagers <-> apprentis -->
 <path class="ca-o" d="M398,176 L398,254" marker-end="url(#ah-o)"/>
