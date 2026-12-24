@@ -1,0 +1,129 @@
+---
+title: "À l'atelier d'attiéké, le manioc attend"
+description: "Dans une petite unité de transformation, des lots attendent pendant que d'autres étapes tournent à vide. Où se perd le temps, et comment produire mieux avec les mêmes moyens ?"
+date: 2026-12-24
+categories: [Optimisation des processus, Transformation, Alimentation]
+body-classes: sujet-hub
+citation: false
+statut: "En préparation"
+image: ../../assets/img/apercu.png
+listing:
+  - id: sources
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Sources"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, description]
+    field-display-names: {date: "Date", title: "Source", categories: "Type", description: "Ce qu'elle apporte"}
+  - id: publications
+    contents: ["*.qmd", "!index.qmd"]
+    exclude: {categories: ["Sources", "Coulisses"]}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, nature, description]
+    field-display-names: {date: "Date", title: "Publication", categories: "Type", nature: "Nature", description: "En bref"}
+  - id: coulisses
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Coulisses"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date desc"
+    fields: [date, title, description]
+    field-display-names: {date: "Date", title: "Note", description: "En bref"}
+---
+
+## Constat
+
+::: {.fiche-q}
+À l'atelier d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide.
+:::
+
+[Statut : {{< meta statut >}}]{.statut}
+
+::: {.cas}
+**Le cas étudié**
+
+- **Lieu :** une petite unité de transformation d'attiéké, à choisir pour la première étude.
+- **Activité :** la transformation du manioc en attiéké, de la réception des tubercules à l'ensachage.
+- **Avec :** la gérante, les transformatrices, les fournisseurs de manioc et les acheteuses.
+- **Durée :** quelques journées complètes d'observation, à venir.
+:::
+
+Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l'attiéké passe par une longue chaîne d'étapes. Chacune a son rythme, et le manioc qui attend s'abîme.
+
+## Problèmes
+
+- Des lots attendent devant certaines étapes, pendant que d'autres postes restent inoccupés.
+- Le manioc s'abîme vite après la récolte : chaque heure d'attente peut se traduire en pertes.
+- La production varie d'un jour à l'autre, selon les arrivées de manioc, les pannes ou les coupures d'électricité.
+- On ne sait pas toujours quelle étape limite vraiment la production, ni quel investissement rapporterait le plus.
+
+## Acteurs
+
+| Acteur | Rôle dans la chaîne | Ce qui est en jeu pour lui |
+|---|---|---|
+| Fournisseurs de manioc | Livrent les tubercules, à un rythme irrégulier. | Prix, régularité des achats. |
+| Transformatrices | Épluchent, pressent, émiettent, cuisent. | Temps de travail, pénibilité, revenu. |
+| Gérante | Organise la journée, achète, vend. | Volume produit, pertes, marge. |
+| Prestataire de broyage | Broie le manioc, parfois pour plusieurs ateliers. | Occupation de sa machine. |
+| Acheteuses | Achètent l'attiéké pour le revendre. | Qualité, régularité, prix. |
+
+## Questions à explorer
+
+| | Question | Où en est-on |
+|---|---|---|
+| 1 | Quelle étape limite la production, et change-t-elle d'un jour à l'autre ? | à venir |
+| 2 | Où se forme l'attente, et combien coûte-t-elle en pertes et en heures de travail ? | à venir |
+| 3 | Comment l'irrégularité des livraisons de manioc pèse-t-elle sur la production ? | à venir |
+| 4 | Quel ordre de traitement des lots réduirait l'attente sans rien acheter ? | à venir |
+| 5 | Si l'atelier pouvait investir dans une seule chose, laquelle rapporterait le plus ? | à venir |
+
+D'autres questions pourront s'ajouter en chemin.
+
+## Démonstration
+
+Imaginons un atelier où l'épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.
+
+L'atelier ne produira jamais plus de 60 kg par heure : c'est le rythme de la cuisson, l'étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s'abîme.
+
+Améliorer un atelier, ce n'est donc pas accélérer partout. C'est trouver l'étape qui limite, et organiser le reste autour d'elle. Dans la réalité, cette étape peut changer d'un jour à l'autre, avec les livraisons, les pannes ou les absences : c'est là que la simulation devient utile.
+
+::: {.note}
+**Illustration.** Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.
+:::
+
+## Vidéo
+
+::: {.video-attente}
+Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.
+:::
+
+## Ce qu'on en tire
+
+Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l'atelier étudié et ce qui pourrait valoir pour d'autres ateliers.
+
+## Les publications
+
+::: {#publications}
+:::
+
+## Sur quoi cela repose
+
+Entretiens, lectures et observations sur lesquels s'appuient les analyses et les simulations. Aucune source publiée pour le moment.
+
+::: {#sources}
+:::
+
+## Partenaires
+
+Les ateliers, transformatrices et coopératives qui accepteront d'ouvrir leurs portes le temps de quelques journées d'observation sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+
+## Coulisses
+
+::: {#coulisses}
+:::
