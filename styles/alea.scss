@@ -276,7 +276,7 @@ section[id^="questions"] table td:last-child,section[id^="questions"] table th:l
 #galton{max-height:300px}
 /* Défi interactif */
 .defi{background:$panel;border:1px solid $line;border-radius:12px;padding:1.1rem 1.3rem;margin:1rem 0 1.4rem}
-.defi .q{font-family:Caveat,cursive;font-size:1.55rem;color:$blue;margin:0 0 .5rem;line-height:1.25}
+.defi .q{hyphens:manual;font-family:Caveat,cursive;font-size:1.55rem;color:$blue;margin:0 0 .5rem;line-height:1.25}
 .defi .choix{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 .2rem}
 .defi button{border:1.5px solid $blue;background:#fffaf2;color:$blue;border-radius:999px;padding:.25rem 1rem;font-weight:600;cursor:pointer}
 .defi button:hover{border-color:$sun;color:$sun}
@@ -303,3 +303,16 @@ section[id^="questions"] table td:last-child,section[id^="questions"] table th:l
 .defi .bilan{font-size:1.12rem}
 .defi .un-reglage{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.7rem 0 .3rem;font-size:.95rem}
 .defi details.detail{margin-top:.6rem}.defi details summary{cursor:pointer;color:$sun;font-size:.92rem}
+
+.defi .scene{display:grid;grid-template-columns:90px 1fr 90px;gap:1rem;align-items:end;margin:1rem 0 .6rem}
+.defi .bocal{position:relative;height:150px;border:2.5px solid $ink;border-top:0;border-radius:0 0 16px 16px;background:#fffaf2;overflow:hidden;text-align:center}
+.defi .bocal .niv{position:absolute;left:0;right:0;bottom:0;height:8%;transition:height .4s ease}
+.defi .b-billets .niv{background:#9fb3ba}.defi .b-pieces .niv{background:#e3b964}
+.defi .bocal .val{position:relative;display:block;margin-top:.4rem;white-space:nowrap;font-family:Caveat,cursive;font-size:1.5rem;font-weight:700;color:$ink}
+.defi .bocal small{position:absolute;left:0;right:0;bottom:.3rem;font-size:.82rem;color:$ink;font-weight:600}
+.defi .passants{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;align-self:center}
+.defi .jeton{min-width:2.6rem;height:2rem;padding:0 .35rem;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;animation:pop .25s ease-out}
+.defi .jeton.app{background:#e3b964;color:$ink;border-radius:50%;min-width:2rem}
+.defi .jeton.bil{background:#9fb3ba;color:$ink}
+.defi .jeton.ko{background:$sun;color:#fff}
+@media(max-width:600px){.defi .scene{grid-template-columns:72px 1fr 72px}.defi .bocal{height:130px}.defi .bocal .val{font-size:1.15rem}.defi .q{hyphens:manual}}
