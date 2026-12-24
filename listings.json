@@ -21,6 +21,13 @@
     ]
   },
   {
+    "listing": "/modeles/index.html",
+    "items": [
+      "/modeles/chaine-atelier.html",
+      "/modeles/circuit-taxis.html"
+    ]
+  },
+  {
     "listing": "/sujets/attieke/index.html",
     "items": []
   },

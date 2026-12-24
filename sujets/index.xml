@@ -160,7 +160,7 @@
 </section>
 <section id="et-si" class="level2 te">
 <h2 class="te anchored" data-anchor-id="et-si">Et si… ?</h2>
-<p>Avant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.</p>
+<p>Avant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé avec le modèle type <a href="../../modeles/chaine-atelier.html">La chaîne d’atelier</a>, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -592,7 +592,7 @@ R.querySelectorAll('.choix button').forEach(b=>b.addEventListener('click',()=>{
 </section>
 <section id="et-si" class="level2 te">
 <h2 class="te anchored" data-anchor-id="et-si">Et si… ?</h2>
-<p>Plusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n’est favorite.</p>
+<p>Plusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée avec le modèle type <a href="../../modeles/circuit-taxis.html">Le circuit de taxis</a>, dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n’est favorite.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -684,7 +684,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121730919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121877004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -754,7 +754,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121730919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121877004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>

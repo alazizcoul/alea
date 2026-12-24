@@ -46,7 +46,7 @@
     "href": "sujets/petite-monnaie/index.html#et-si",
     "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
     "section": "Et si… ?",
-    "text": "Et si… ?\nPlusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n’est favorite.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nÉchanges entre chauffeurs\nCeux qui ont trop de pièces les échangent avec ceux qui en manquent.\nà simuler\n\n\nS2\nUn guichet de monnaie en gare\nLes chauffeurs et commerçantes y déposent et y retirent des pièces.\nà simuler\n\n\nS3\nMise en commun entre gares\nLes gares qui ont trop de pièces approvisionnent les autres.\nà simuler\n\n\nS4\nUn tarif qui demande moins de monnaie\nLe prix de la course est fixé pour que les paiements courants tombent plus souvent juste.\nà simuler\n\n\n\nOn comparera, pour chacun : les refus de rendre la monnaie, le temps perdu, les courses manquées, les pièces en circulation, le coût du dispositif, et qui y gagne ou y perd.\n\n\nLe scénario du guichet, en détail\n\n\nPour qui : ceux qui rendent la monnaie, chauffeurs et commerçantes de la gare.\nLe principe : le matin, on retire un kit de pièces (par exemple 1 000 ou 2 000 F) ; au passage suivant, on redépose ses pièces, et l’on retire selon ce que l’on a déposé, les déposants étant servis en priorité.\nLe suivi : un registre des coupures déposées et retirées. Le paiement instantané de la BCEAO (PI-SPI) pourrait servir aux transferts électroniques, pas au suivi des pièces.\nSans intérêt ni pièces nouvelles : le guichet fait circuler les pièces existantes, il ne rémunère pas les dépôts.\nLes limites déjà visibles : le guichet peut lui-même manquer de pièces aux heures de pointe ; réserver les retraits aux déposants écarte les nouveaux venus et peut encourager à garder ses pièces ; le coût, la sécurité et le cadre réglementaire sont à examiner avant tout essai réel."
+    "text": "Et si… ?\nPlusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée avec le modèle type Le circuit de taxis, dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n’est favorite.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nÉchanges entre chauffeurs\nCeux qui ont trop de pièces les échangent avec ceux qui en manquent.\nà simuler\n\n\nS2\nUn guichet de monnaie en gare\nLes chauffeurs et commerçantes y déposent et y retirent des pièces.\nà simuler\n\n\nS3\nMise en commun entre gares\nLes gares qui ont trop de pièces approvisionnent les autres.\nà simuler\n\n\nS4\nUn tarif qui demande moins de monnaie\nLe prix de la course est fixé pour que les paiements courants tombent plus souvent juste.\nà simuler\n\n\n\nOn comparera, pour chacun : les refus de rendre la monnaie, le temps perdu, les courses manquées, les pièces en circulation, le coût du dispositif, et qui y gagne ou y perd.\n\n\nLe scénario du guichet, en détail\n\n\nPour qui : ceux qui rendent la monnaie, chauffeurs et commerçantes de la gare.\nLe principe : le matin, on retire un kit de pièces (par exemple 1 000 ou 2 000 F) ; au passage suivant, on redépose ses pièces, et l’on retire selon ce que l’on a déposé, les déposants étant servis en priorité.\nLe suivi : un registre des coupures déposées et retirées. Le paiement instantané de la BCEAO (PI-SPI) pourrait servir aux transferts électroniques, pas au suivi des pièces.\nSans intérêt ni pièces nouvelles : le guichet fait circuler les pièces existantes, il ne rémunère pas les dépôts.\nLes limites déjà visibles : le guichet peut lui-même manquer de pièces aux heures de pointe ; réserver les retraits aux déposants écarte les nouveaux venus et peut encourager à garder ses pièces ; le coût, la sécurité et le cadre réglementaire sont à examiner avant tout essai réel."
   },
   {
     "objectID": "sujets/petite-monnaie/index.html#ce-quon-en-tire",
@@ -140,95 +140,60 @@
     "text": "Collaborer\nVous souhaitez ouvrir un terrain d’étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à Alea (contact)."
   },
   {
-    "objectID": "mentions-legales.html",
-    "href": "mentions-legales.html",
-    "title": "Mentions légales",
+    "objectID": "modeles/circuit-taxis.html",
+    "href": "modeles/circuit-taxis.html",
+    "title": "Le circuit de taxis",
     "section": "",
-    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
+    "text": "Fiche du modèle\n\nVersion : 0.1 · En construction\nType : simulation à événements discrets, avec des acteurs qui décident\nOutils : prototype en Python (SimPy) ; animation dans AnyLogic\nSujets : la petite monnaie ; plus tard, l’attente au départ des woro-woro"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "",
-    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
+    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
+    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
+    "title": "Le circuit de taxis",
+    "section": "Ce que le modèle représente",
+    "text": "Ce que le modèle représente\nUne ligne de woro-woro : une gare à chaque bout, quelques points d’arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s’il reste de la place, paient, et descendent plus loin.\n\n\n\n\nGare Aterminus\nGare Bterminus\narrêt 1\narrêt 2\narrêt 3\n\npassagers qui attendent\n\n\ntaxi (4 places)\n\nfile de taxis en gare"
   },
   {
-    "objectID": "index.html#les-sujets-en-cours",
-    "href": "index.html#les-sujets-en-cours",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "Les sujets en cours",
-    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
+    "objectID": "modeles/circuit-taxis.html#les-acteurs",
+    "href": "modeles/circuit-taxis.html#les-acteurs",
+    "title": "Le circuit de taxis",
+    "section": "Les acteurs",
+    "text": "Les acteurs\n\n\n\n\n\n\n\n\nActeur\nCe qu’il a\nCe qu’il décide\n\n\n\n\nTaxi et chauffeur\n4 places, des pièces et des billets, une recette à verser\nPartir maintenant ou attendre d’être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces\n\n\nPassager\nUne destination, un moyen de paiement (appoint, billet, téléphone)\nAttendre, prendre un autre taxi, accepter d’arrondir\n\n\nCommerçante de la gare\nDes pièces et des ventes\nÉchanger ou non des pièces avec les chauffeurs\n\n\nPropriétaire du véhicule\n—\nLe montant du versement journalier"
   },
   {
-    "objectID": "corrections.html",
-    "href": "corrections.html",
-    "title": "Corrections",
-    "section": "",
-    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
+    "objectID": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
+    "href": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
+    "title": "Le circuit de taxis",
+    "section": "Ce qui se passe, pas à pas",
+    "text": "Ce qui se passe, pas à pas\n\nUn passager arrive à un arrêt, à un moment tiré au hasard.\nUn taxi passe : s’il reste une place, le passager monte.\nLe passager paie ; le chauffeur rend la monnaie s’il le peut, ou refuse.\nLe taxi roule jusqu’à l’arrêt suivant ; des passagers descendent.\nEn gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.\nEn fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain."
   },
   {
-    "objectID": "corrections.html#corrections-publiées",
-    "href": "corrections.html#corrections-publiées",
-    "title": "Corrections",
-    "section": "Corrections publiées",
-    "text": "Corrections publiées\nAucune pour le moment."
+    "objectID": "modeles/circuit-taxis.html#les-paramètres",
+    "href": "modeles/circuit-taxis.html#les-paramètres",
+    "title": "Le circuit de taxis",
+    "section": "Les paramètres",
+    "text": "Les paramètres\nChaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l’observation.\n\n\n\n\n\n\n\n\nParamètre\nLoi envisagée\nValeur\n\n\n\n\nArrivées de passagers à chaque arrêt\nPoisson, avec un rythme qui varie dans la journée\nà estimer\n\n\nDestination du passager\nRépartition entre les arrêts suivants\nà estimer\n\n\nMoyen de paiement\nPart de l’appoint, des billets de 500, 1 000 et 2 000 F, du téléphone\nà estimer\n\n\nDurée de chaque tronçon\nLoi lognormale (trafic)\nà estimer\n\n\nNombre de taxis sur la ligne\nFixe, varié d’un scénario à l’autre\nà fixer\n\n\nPièces au départ du chauffeur\nRépartition observée\nà estimer\n\n\nPrix de la course\nFixe\nà fixer"
   },
   {
-    "objectID": "a-propos.html",
-    "href": "a-propos.html",
-    "title": "À propos",
-    "section": "",
-    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
+    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
+    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
+    "title": "Le circuit de taxis",
+    "section": "Ce que le modèle mesure",
+    "text": "Ce que le modèle mesure\n\nl’attente des passagers aux arrêts et des taxis en gare ;\nle taux de remplissage des taxis ;\nles refus de rendre la monnaie, et à quels moments ;\nles pièces et les billets dans chaque caisse au fil de la journée ;\nla recette par taxi et les courses manquées."
   },
   {
-    "objectID": "a-propos.html#contact",
-    "href": "a-propos.html#contact",
-    "title": "À propos",
-    "section": "Contact",
-    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
+    "objectID": "modeles/circuit-taxis.html#les-modules",
+    "href": "modeles/circuit-taxis.html#les-modules",
+    "title": "Le circuit de taxis",
+    "section": "Les modules",
+    "text": "Les modules\nLe circuit reste le même ; on change seulement le module qui porte la question.\n\n\n\nModule\nQuestion\nSujet\n\n\n\n\nPaiement et monnaie\nPourquoi la monnaie manque, et quels scénarios l’évitent\nPetite monnaie\n\n\nRègle de départ\nPartir plein ou partir à l’heure\nà venir"
   },
   {
-    "objectID": "donnees-vie-privee.html",
-    "href": "donnees-vie-privee.html",
-    "title": "Données et vie privée",
-    "section": "",
-    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
-  },
-  {
-    "objectID": "donnees-vie-privee.html#ce-site",
-    "href": "donnees-vie-privee.html#ce-site",
-    "title": "Données et vie privée",
-    "section": "Ce site",
-    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
-  },
-  {
-    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "title": "Données et vie privée",
-    "section": "Le formulaire « Proposer une situation »",
-    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
-  },
-  {
-    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "title": "Données et vie privée",
-    "section": "La collecte sur le terrain",
-    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
-  },
-  {
-    "objectID": "donnees-vie-privee.html#vos-droits",
-    "href": "donnees-vie-privee.html#vos-droits",
-    "title": "Données et vie privée",
-    "section": "Vos droits",
-    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
-  },
-  {
-    "objectID": "lexique.html",
-    "href": "lexique.html",
-    "title": "Lexique",
-    "section": "",
-    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
+    "objectID": "modeles/circuit-taxis.html#hypothèses-et-limites",
+    "href": "modeles/circuit-taxis.html#hypothèses-et-limites",
+    "title": "Le circuit de taxis",
+    "section": "Hypothèses et limites",
+    "text": "Hypothèses et limites\n\nLe circuit est une ligne simple, sans correspondances.\nLes comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.\nTant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations."
   },
   {
     "objectID": "methode.html",
@@ -294,6 +259,146 @@
     "text": "Ce qui est publié\nAvec chaque résultat : le modèle, les données qui peuvent l’être, et ce qu’ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d’une entreprise ou d’un atelier et tout ce qui pourrait permettre de reconnaître quelqu’un ne sont pas publiés."
   },
   {
+    "objectID": "lexique.html",
+    "href": "lexique.html",
+    "title": "Lexique",
+    "section": "",
+    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
+  },
+  {
+    "objectID": "donnees-vie-privee.html",
+    "href": "donnees-vie-privee.html",
+    "title": "Données et vie privée",
+    "section": "",
+    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#ce-site",
+    "href": "donnees-vie-privee.html#ce-site",
+    "title": "Données et vie privée",
+    "section": "Ce site",
+    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "title": "Données et vie privée",
+    "section": "Le formulaire « Proposer une situation »",
+    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "title": "Données et vie privée",
+    "section": "La collecte sur le terrain",
+    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#vos-droits",
+    "href": "donnees-vie-privee.html#vos-droits",
+    "title": "Données et vie privée",
+    "section": "Vos droits",
+    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
+  },
+  {
+    "objectID": "a-propos.html",
+    "href": "a-propos.html",
+    "title": "À propos",
+    "section": "",
+    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
+  },
+  {
+    "objectID": "a-propos.html#contact",
+    "href": "a-propos.html#contact",
+    "title": "À propos",
+    "section": "Contact",
+    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
+  },
+  {
+    "objectID": "corrections.html",
+    "href": "corrections.html",
+    "title": "Corrections",
+    "section": "",
+    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
+  },
+  {
+    "objectID": "corrections.html#corrections-publiées",
+    "href": "corrections.html#corrections-publiées",
+    "title": "Corrections",
+    "section": "Corrections publiées",
+    "text": "Corrections publiées\nAucune pour le moment."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "",
+    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
+  },
+  {
+    "objectID": "index.html#les-sujets-en-cours",
+    "href": "index.html#les-sujets-en-cours",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "Les sujets en cours",
+    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
+  },
+  {
+    "objectID": "mentions-legales.html",
+    "href": "mentions-legales.html",
+    "title": "Mentions légales",
+    "section": "",
+    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html",
+    "href": "modeles/chaine-atelier.html",
+    "title": "La chaîne d’atelier",
+    "section": "",
+    "text": "Fiche du modèle\n\nVersion : 0.1 · En construction\nType : simulation à événements discrets (files d’attente en série)\nOutils : prototype en Python (SimPy) ; animation dans AnyLogic\nSujets : l’usine d’attiéké"
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#ce-que-le-modèle-représente",
+    "href": "modeles/chaine-atelier.html#ce-que-le-modèle-représente",
+    "title": "La chaîne d’atelier",
+    "section": "Ce que le modèle représente",
+    "text": "Ce que le modèle représente\nUne petite unité de production : des lots arrivent, passent par une suite d’étapes, et attendent quand l’étape suivante est occupée. Le modèle montre où se forme l’attente, ce qu’elle coûte, et ce qui la réduit."
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#les-éléments",
+    "href": "modeles/chaine-atelier.html#les-éléments",
+    "title": "La chaîne d’atelier",
+    "section": "Les éléments",
+    "text": "Les éléments\n\n\n\n\n\n\n\nÉlément\nPour l’usine d’attiéké\n\n\n\n\nÉtapes\nÉpluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson, ensachage\n\n\nLots\nLots de manioc, qui s’abîment s’ils attendent trop\n\n\nRessources\nMachines (broyeuse, presse, foyers) et transformatrices\n\n\nAléa\nLivraisons de manioc, durées de traitement, pannes, absences, coupures d’électricité\n\n\nRègles\nOrdre de passage des lots, taille des lots, horaires, répartition du personnel"
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#les-paramètres",
+    "href": "modeles/chaine-atelier.html#les-paramètres",
+    "title": "La chaîne d’atelier",
+    "section": "Les paramètres",
+    "text": "Les paramètres\n\n\n\n\n\n\n\n\nParamètre\nLoi envisagée\nValeur\n\n\n\n\nLivraisons de manioc\nQuantités et jours d’arrivée aléatoires\nà estimer\n\n\nDurée de chaque étape\nLoi triangulaire (minimum, habituel, maximum)\nà estimer\n\n\nDurée de fermentation\nPlage fixe\nà estimer\n\n\nPannes et coupures\nFréquence et durée\nà estimer\n\n\nPersonnel par étape\nFixe, varié d’un scénario à l’autre\nà fixer\n\n\nDégradation du manioc\nPerte selon le temps d’attente\nà estimer"
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#ce-que-le-modèle-mesure",
+    "href": "modeles/chaine-atelier.html#ce-que-le-modèle-mesure",
+    "title": "La chaîne d’atelier",
+    "section": "Ce que le modèle mesure",
+    "text": "Ce que le modèle mesure\n\nla production par jour ;\nle manioc perdu ;\nl’attente devant chaque étape ;\nl’occupation des machines et des personnes ;\nle coût de chaque scénario."
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#hypothèses-et-limites",
+    "href": "modeles/chaine-atelier.html#hypothèses-et-limites",
+    "title": "La chaîne d’atelier",
+    "section": "Hypothèses et limites",
+    "text": "Hypothèses et limites\n\nLes étapes sont décrites une par une ; leur durée réelle sera mesurée sur place.\nLe modèle ne traite pas la qualité de l’attiéké, seulement les quantités et les temps.\nTant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations."
+  },
+  {
+    "objectID": "modeles/index.html",
+    "href": "modeles/index.html",
+    "title": "Les modèles",
+    "section": "",
+    "text": "Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu’il mesure, et ses limites. Tant qu’il n’est pas calibré sur le terrain, ses résultats restent des illustrations.\n\n\n\n\n\n\n\n\n\n\nModèle\n\n\n\nStatut\n\n\n\nSujets\n\n\n\nEn bref\n\n\n\n\n\n\n\n\nLa chaîne d’atelier\n\n\nEn construction\n\n\nUsine d’attiéké\n\n\nUne suite d’étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque.\n\n\n\n\n\n\nLe circuit de taxis\n\n\nEn construction\n\n\nPetite monnaie\n\n\nUne ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
     "objectID": "sujets/attieke/index.html#constat",
     "href": "sujets/attieke/index.html#constat",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
@@ -340,7 +445,7 @@
     "href": "sujets/attieke/index.html#et-si",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
     "section": "Et si… ?",
-    "text": "Et si… ?\nAvant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nDes bras là où ça bloque\nUne partie des transformatrices rejoint l’étape la plus lente aux heures chargées.\nà simuler\n\n\nS2\nDes horaires décalés\nL’étape la plus lente commence plus tôt que les autres.\nà simuler\n\n\nS3\nDes lots plus petits\nLe manioc avance par petites quantités, sans attendre un gros lot.\nà simuler\n\n\nS4\nDes livraisons plus régulières\nLe manioc arrive en petites quantités tout au long de la semaine.\nà simuler\n\n\nS5\nUne deuxième broyeuse\nL’achat qui paraît évident, pour vérifier s’il sert vraiment.\nà simuler\n\n\n\nOn comparera, pour chacun : la production par jour, le manioc perdu, l’attente devant chaque étape, l’occupation des machines et des personnes, et le coût."
+    "text": "Et si… ?\nAvant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé avec le modèle type La chaîne d’atelier, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nDes bras là où ça bloque\nUne partie des transformatrices rejoint l’étape la plus lente aux heures chargées.\nà simuler\n\n\nS2\nDes horaires décalés\nL’étape la plus lente commence plus tôt que les autres.\nà simuler\n\n\nS3\nDes lots plus petits\nLe manioc avance par petites quantités, sans attendre un gros lot.\nà simuler\n\n\nS4\nDes livraisons plus régulières\nLe manioc arrive en petites quantités tout au long de la semaine.\nà simuler\n\n\nS5\nUne deuxième broyeuse\nL’achat qui paraît évident, pour vérifier s’il sert vraiment.\nà simuler\n\n\n\nOn comparera, pour chacun : la production par jour, le manioc perdu, l’attente devant chaque étape, l’occupation des machines et des personnes, et le coût."
   },
   {
     "objectID": "sujets/attieke/index.html#ce-quon-en-tire",
