@@ -19,6 +19,220 @@
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
+  <title>À l’atelier d’attiéké, le manioc attend</title>
+  <dc:creator>Aléa </dc:creator>
+  <link>https://alazizcoul.github.io/alea/sujets/attieke/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="constat" class="level2">
+<h2 class="anchored" data-anchor-id="constat">Constat</h2>
+<div class="fiche-q">
+<p>À l’atelier d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide.</p>
+</div>
+<p><span class="statut">Statut : En préparation</span></p>
+<div class="cas">
+<p><strong>Le cas étudié</strong></p>
+<ul>
+<li><strong>Lieu :</strong> une petite unité de transformation d’attiéké, à choisir pour la première étude.</li>
+<li><strong>Activité :</strong> la transformation du manioc en attiéké, de la réception des tubercules à l’ensachage.</li>
+<li><strong>Avec :</strong> la gérante, les transformatrices, les fournisseurs de manioc et les acheteuses.</li>
+<li><strong>Durée :</strong> quelques journées complètes d’observation, à venir.</li>
+</ul>
+</div>
+<p>Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes. Chacune a son rythme, et le manioc qui attend s’abîme.</p>
+</section>
+<section id="problèmes" class="level2">
+<h2 class="anchored" data-anchor-id="problèmes">Problèmes</h2>
+<ul>
+<li>Des lots attendent devant certaines étapes, pendant que d’autres postes restent inoccupés.</li>
+<li>Le manioc s’abîme vite après la récolte : chaque heure d’attente peut se traduire en pertes.</li>
+<li>La production varie d’un jour à l’autre, selon les arrivées de manioc, les pannes ou les coupures d’électricité.</li>
+<li>On ne sait pas toujours quelle étape limite vraiment la production, ni quel investissement rapporterait le plus.</li>
+</ul>
+</section>
+<section id="acteurs" class="level2">
+<h2 class="anchored" data-anchor-id="acteurs">Acteurs</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle dans la chaîne</th>
+<th>Ce qui est en jeu pour lui</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fournisseurs de manioc</td>
+<td>Livrent les tubercules, à un rythme irrégulier.</td>
+<td>Prix, régularité des achats.</td>
+</tr>
+<tr class="even">
+<td>Transformatrices</td>
+<td>Épluchent, pressent, émiettent, cuisent.</td>
+<td>Temps de travail, pénibilité, revenu.</td>
+</tr>
+<tr class="odd">
+<td>Gérante</td>
+<td>Organise la journée, achète, vend.</td>
+<td>Volume produit, pertes, marge.</td>
+</tr>
+<tr class="even">
+<td>Prestataire de broyage</td>
+<td>Broie le manioc, parfois pour plusieurs ateliers.</td>
+<td>Occupation de sa machine.</td>
+</tr>
+<tr class="odd">
+<td>Acheteuses</td>
+<td>Achètent l’attiéké pour le revendre.</td>
+<td>Qualité, régularité, prix.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="questions-à-explorer" class="level2">
+<h2 class="anchored" data-anchor-id="questions-à-explorer">Questions à explorer</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Question</th>
+<th>Où en est-on</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Quelle étape limite la production, et change-t-elle d’un jour à l’autre ?</td>
+<td>à venir</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Où se forme l’attente, et combien coûte-t-elle en pertes et en heures de travail ?</td>
+<td>à venir</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Comment l’irrégularité des livraisons de manioc pèse-t-elle sur la production ?</td>
+<td>à venir</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Quel ordre de traitement des lots réduirait l’attente sans rien acheter ?</td>
+<td>à venir</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Si l’atelier pouvait investir dans une seule chose, laquelle rapporterait le plus ?</td>
+<td>à venir</td>
+</tr>
+</tbody>
+</table>
+<p>D’autres questions pourront s’ajouter en chemin.</p>
+</section>
+<section id="démonstration" class="level2">
+<h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
+<p>Imaginons un atelier où l’épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.</p>
+<p>L’atelier ne produira jamais plus de 60 kg par heure : c’est le rythme de la cuisson, l’étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s’abîme.</p>
+<p>Améliorer un atelier, ce n’est donc pas accélérer partout. C’est trouver l’étape qui limite, et organiser le reste autour d’elle. Dans la réalité, cette étape peut changer d’un jour à l’autre, avec les livraisons, les pannes ou les absences : c’est là que la simulation devient utile.</p>
+<div class="note">
+<p><strong>Illustration.</strong> Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.</p>
+</div>
+</section>
+<section id="vidéo" class="level2">
+<h2 class="anchored" data-anchor-id="vidéo">Vidéo</h2>
+<div class="video-attente">
+<p>Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.</p>
+</div>
+</section>
+<section id="ce-quon-en-tire" class="level2">
+<h2 class="anchored" data-anchor-id="ce-quon-en-tire">Ce qu’on en tire</h2>
+<p>Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l’atelier étudié et ce qui pourrait valoir pour d’autres ateliers.</p>
+</section>
+<section id="les-publications" class="level2">
+<h2 class="anchored" data-anchor-id="les-publications">Les publications</h2>
+<div id="listing-publications" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Date</th>
+<th data-quarto-table-cell-role="th">Publication</th>
+<th data-quarto-table-cell-role="th">Type</th>
+<th data-quarto-table-cell-role="th">Nature</th>
+<th data-quarto-table-cell-role="th">En bref</th>
+</tr>
+</thead>
+<tbody class="list">
+</tbody>
+</table>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
+</div>
+</section>
+<section id="sur-quoi-cela-repose" class="level2">
+<h2 class="anchored" data-anchor-id="sur-quoi-cela-repose">Sur quoi cela repose</h2>
+<p>Entretiens, lectures et observations sur lesquels s’appuient les analyses et les simulations. Aucune source publiée pour le moment.</p>
+<div id="listing-sources" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Date</th>
+<th data-quarto-table-cell-role="th">Source</th>
+<th data-quarto-table-cell-role="th">Type</th>
+<th data-quarto-table-cell-role="th">Ce qu'elle apporte</th>
+</tr>
+</thead>
+<tbody class="list">
+</tbody>
+</table>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
+</div>
+</section>
+<section id="partenaires" class="level2">
+<h2 class="anchored" data-anchor-id="partenaires">Partenaires</h2>
+<p>Les ateliers, transformatrices et coopératives qui accepteront d’ouvrir leurs portes le temps de quelques journées d’observation sont les bienvenus. <a href="../../proposer.html">Proposer de participer</a>.</p>
+</section>
+<section id="coulisses" class="level2">
+<h2 class="anchored" data-anchor-id="coulisses">Coulisses</h2>
+<div id="listing-coulisses" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Date</th>
+<th data-quarto-table-cell-role="th">Note</th>
+<th data-quarto-table-cell-role="th">En bref</th>
+</tr>
+</thead>
+<tbody class="list">
+</tbody>
+</table>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
+</div>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Réutilisation</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr_fr">CC BY 4.0</a></div></div></section></div> ]]></description>
+  <category>Optimisation des processus</category>
+  <category>Transformation</category>
+  <category>Alimentation</category>
+  <guid>https://alazizcoul.github.io/alea/sujets/attieke/</guid>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://alazizcoul.github.io/alea/assets/img/apercu.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
   <title>La petite monnaie manque à la gare</title>
   <dc:creator>Aléa </dc:creator>
   <link>https://alazizcoul.github.io/alea/sujets/petite-monnaie/</link>
@@ -316,7 +530,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798110499923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114086051" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -335,7 +549,7 @@ En bref
 
 </tr>
 
-<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798110499923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114086051" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -405,7 +619,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798110499923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114086051" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
