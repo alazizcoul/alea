@@ -2,6 +2,8 @@
 title: "Les sujets"
 description: "Chaque sujet suit le plus souvent un cas précis, et rassemble tout ce qui est produit autour : articles, vidéos, données, partenaires."
 toc: false
+author: ""
+body-classes: page-sujets
 listing:
   contents: "*/index.qmd"
   type: grid
