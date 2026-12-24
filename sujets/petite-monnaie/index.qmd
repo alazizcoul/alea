@@ -52,7 +52,7 @@ listing:
 
 - **Lieu :** une gare de woro-woro, à choisir pour la première étude.
 - **Activité :** le transport en woro-woro (taxis communaux).
-- **Avec :** apprentis, chauffeurs, passagers et commerçants de la gare.
+- **Avec :** chauffeurs, passagers et commerçants de la gare.
 - **Durée :** quelques journées complètes d'observation, à venir.
 :::
 
@@ -61,7 +61,7 @@ listing:
 ## Problèmes
 
 - Le client arrondit, attend, renonce ou paie plus qu'il ne doit.
-- Le chauffeur ou l'apprenti perd des clients et du temps à chercher la monnaie.
+- Le chauffeur perd des clients et du temps à chercher la monnaie.
 - Certains refusent de rendre la monnaie, ce qui crée des disputes.
 - On ne sait pas encore mesurer ce que cela coûte : temps perdu, trajets abandonnés, sommes arrondies. Ni comment les pièces circulent entre les acteurs.
 
@@ -73,7 +73,7 @@ Qui touche aux pièces à la gare, et dans quel sens elles circulent. Première 
 <div class="carte-wrap">
 <svg class="carte-acteurs" viewBox="0 0 900 550" role="img" aria-labelledby="ca-t ca-d" xmlns="http://www.w3.org/2000/svg">
 <title id="ca-t">Carte des acteurs de la petite monnaie à la gare</title>
-<desc id="ca-d">Les passagers paient les apprentis en pièces ou en billets, et les apprentis rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les apprentis. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
+<desc id="ca-d">Les passagers paient les chauffeurs en pièces ou en billets, et les chauffeurs rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les chauffeurs. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
 <defs>
  <marker id="ah-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9612f"/></marker>
  <marker id="ah-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f3f4f"/></marker>
@@ -111,8 +111,8 @@ Qui touche aux pièces à la gare, et dans quel sens elles circulent. Première 
 
 <!-- apprentis -->
 <rect class="ca-c" x="330" y="258" width="220" height="62" rx="12"/>
-<text class="ca-t ca-tc" x="440" y="285">Apprentis</text>
-<text class="ca-t ca-tc" x="440" y="304">et chauffeurs</text>
+<text class="ca-t ca-tc" x="440" y="285">Chauffeurs</text>
+<text class="ca-t ca-tc" x="440" y="304">de woro-woro</text>
 
 <!-- passagers <-> apprentis -->
 <path class="ca-o" d="M398,176 L398,254" marker-end="url(#ah-o)"/>
@@ -176,10 +176,10 @@ Qui touche aux pièces à la gare, et dans quel sens elles circulent. Première 
 | Acteur | Rôle dans la circulation des pièces | Ce qui est en jeu pour lui |
 |---|---|---|
 | Passagers | Paient l'appoint ou avec un billet ; certains gardent leurs pièces pour le transport. | Temps, sommes arrondies, trajets manqués. |
-| Apprentis et chauffeurs | Encaissent et rendent la monnaie à chaque trajet. | Clients perdus, disputes, départs retardés. |
+| Chauffeurs | Encaissent et rendent la monnaie à chaque trajet. | Clients perdus, disputes, départs retardés. |
 | Propriétaires de véhicules | Reçoivent la recette, souvent en billets. | Recette perdue faute de monnaie. |
 | Chefs de gare et syndicats | Organisent la gare et les départs. | Fluidité de la gare. |
-| Commerçants de la gare | Vendent aux passagers et échangent parfois des pièces avec les apprentis. | Ventes perdues, réserve de pièces. |
+| Commerçants de la gare | Vendent aux passagers et échangent parfois des pièces avec les chauffeurs. | Ventes perdues, réserve de pièces. |
 | Échangeurs de monnaie | Revendent des pièces, parfois avec une commission (à vérifier). | Marge sur la monnaie. |
 | Agents de paiement mobile | Proposent un autre moyen de paiement, avec des frais. | Volume de transactions. |
 | Banques et BCEAO | Émettent et distribuent les pièces. | Coût de la monnaie fiduciaire. |
@@ -233,7 +233,7 @@ Entretiens, lectures et observations sur lesquels s'appuient les analyses et les
 
 ## Partenaires
 
-Les chauffeurs, apprentis, chefs de gare, clients ou structures qui accepteront d'expliquer comment la monnaie circule sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+Les chauffeurs, chefs de gare, clients ou structures qui accepteront d'expliquer comment la monnaie circule sont les bienvenus. [Proposer de participer](../../proposer.qmd).
 
 ## Coulisses
 

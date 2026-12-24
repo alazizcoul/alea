@@ -20,7 +20,7 @@ Cet article ne donne pas de réponse. Il pose les questions et les pistes qui gu
 
 **Les pièces se bloquent dans certains circuits.** Une bonne partie de l'économie est informelle. Il est possible que des pièces y restent immobilisées, et que celles qui sont mises en circulation n'atteignent pas ceux qui en ont le plus besoin.
 
-**Le transport est un point clé.** Chauffeurs et apprentis manipulent chaque jour un grand nombre de petites sommes. Ce qui se passe dans une gare peut éclairer le fonctionnement d'ensemble.
+**Le transport est un point clé.** Les chauffeurs manipulent chaque jour un grand nombre de petites sommes. Ce qui se passe dans une gare peut éclairer le fonctionnement d'ensemble.
 
 **Le refus de rendre est une décision.** Garder ses pièces peut être rationnel pour celui qui les détient, même si tout le monde y perd. C'est ce refus qu'il faut comprendre et modéliser, plus que le contenu exact des caisses.
 
@@ -28,7 +28,7 @@ Cet article ne donne pas de réponse. Il pose les questions et les pistes qui gu
 
 ## Comment on va s'y prendre
 
-D'abord écouter : quelques entretiens avec des chauffeurs, des apprentis, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont [des guichets de redistribution des pièces dans les gares](et-si-guichets.qmd).
+D'abord écouter : quelques entretiens avec des chauffeurs, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont [des guichets de redistribution des pièces dans les gares](et-si-guichets.qmd).
 
 ## Ce que l'on ne sait pas encore
 

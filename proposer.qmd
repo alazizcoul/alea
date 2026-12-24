@@ -3,7 +3,7 @@ title: "Proposer une situation"
 description: "Décrivez simplement une situation qui vous coûte du temps ou de l'argent."
 ---
 
-Une situation, dans votre activité ou dans votre quotidien, vous coûte du temps ou de l'argent sans que la cause soit claire ? Décrivez ce que vous avez observé, avec vos mots. Il n'est pas nécessaire d'avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d'étude, menés avec ceux qui les vivent.
+Décrivez ce que vous avez observé, avec vos mots. Il n'est pas nécessaire d'avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d'étude, menés avec ceux qui les vivent.
 
 ```{=html}
 <!-- RÉGLAGE : remplacer CLE_WEB3FORMS par la clé d'accès reçue de web3forms.com -->

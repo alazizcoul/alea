@@ -13,4 +13,4 @@ categories: [Coulisses]
 
 **Ce qui reste ouvert.** Le choix de la gare, l'accord du chef de gare et des chauffeurs, et la liste des informations à relever. Ces points dépendront des premiers entretiens.
 
-**Prochaine étape.** Préparer les entretiens exploratoires : chauffeurs, apprentis, chef de gare, clients.
+**Prochaine étape.** Préparer les entretiens exploratoires : chauffeurs, chef de gare, clients.
