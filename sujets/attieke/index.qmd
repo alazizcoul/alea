@@ -107,7 +107,7 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Et si… ? {#et-si .te}
 
-Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement. Chaque scénario sera simulé sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
+Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement. Chaque scénario sera simulé avec le modèle type [La chaîne d'atelier](../../modeles/chaine-atelier.qmd), sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|

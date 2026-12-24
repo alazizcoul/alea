@@ -1,0 +1,96 @@
+---
+title: "Le circuit de taxis"
+description: "Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l'attente, le remplissage et la monnaie."
+statut: "En construction"
+sujets: "Petite monnaie"
+version: "0.1"
+---
+
+::: {.cas}
+**Fiche du modèle**
+
+- **Version :** {{< meta version >}} · {{< meta statut >}}
+- **Type :** simulation à événements discrets, avec des acteurs qui décident
+- **Outils :** prototype en Python (SimPy) ; animation dans AnyLogic
+- **Sujets :** [la petite monnaie](../sujets/petite-monnaie/index.qmd) ; plus tard, l'attente au départ des woro-woro
+:::
+
+## Ce que le modèle représente
+
+Une ligne de woro-woro : une gare à chaque bout, quelques points d'arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s'il reste de la place, paient, et descendent plus loin.
+
+```{=html}
+<div class="carte-wrap">
+<svg class="schema-modele" viewBox="0 0 900 220" role="img" aria-label="Schéma du circuit : deux gares reliées par une ligne avec trois points d'arrêt, des taxis qui circulent et des passagers qui attendent.">
+<style>.sm-t{font-family:"Source Sans 3",sans-serif;font-size:15px;fill:#12303b;text-anchor:middle;font-weight:600}.sm-l{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:#566870;text-anchor:middle}</style>
+<line x1="110" y1="110" x2="790" y2="110" stroke="#12303b" stroke-width="4"/>
+<rect x="30" y="70" width="110" height="80" rx="12" fill="#0f3f4f"/><text class="sm-t" x="85" y="106" fill="#f6f0e6" style="fill:#f6f0e6">Gare A</text><text class="sm-l" x="85" y="126" style="fill:#cfe0e4">terminus</text>
+<rect x="760" y="70" width="110" height="80" rx="12" fill="#0f3f4f"/><text class="sm-t" x="815" y="106" style="fill:#f6f0e6">Gare B</text><text class="sm-l" x="815" y="126" style="fill:#cfe0e4">terminus</text>
+<g><circle cx="300" cy="110" r="14" fill="#fffaf2" stroke="#12303b" stroke-width="3"/><text class="sm-l" x="300" y="150">arrêt 1</text></g>
+<g><circle cx="450" cy="110" r="14" fill="#fffaf2" stroke="#12303b" stroke-width="3"/><text class="sm-l" x="450" y="150">arrêt 2</text></g>
+<g><circle cx="600" cy="110" r="14" fill="#fffaf2" stroke="#12303b" stroke-width="3"/><text class="sm-l" x="600" y="150">arrêt 3</text></g>
+<g fill="#e3b964"><circle cx="292" cy="72" r="6"/><circle cx="308" cy="72" r="6"/><circle cx="450" cy="72" r="6"/><circle cx="592" cy="72" r="6"/><circle cx="608" cy="72" r="6"/><circle cx="600" cy="56" r="6"/></g>
+<text class="sm-l" x="450" y="40">passagers qui attendent</text>
+<g><rect x="200" y="98" width="44" height="24" rx="6" fill="#d9612f"/><polygon points="250,110 240,104 240,116" fill="#d9612f"/></g>
+<g><rect x="660" y="98" width="44" height="24" rx="6" fill="#d9612f"/><polygon points="654,110 664,104 664,116" fill="#d9612f"/></g>
+<text class="sm-l" x="222" y="200">taxi (4 places)</text>
+<g fill="#d9612f"><rect x="40" y="160" width="26" height="16" rx="4"/><rect x="72" y="160" width="26" height="16" rx="4"/><rect x="104" y="160" width="26" height="16" rx="4"/></g>
+<text class="sm-l" x="85" y="200">file de taxis en gare</text>
+</svg>
+</div>
+```
+
+## Les acteurs
+
+| Acteur | Ce qu'il a | Ce qu'il décide |
+|---|---|---|
+| Taxi et chauffeur | 4 places, des pièces et des billets, une recette à verser | Partir maintenant ou attendre d'être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces |
+| Passager | Une destination, un moyen de paiement (appoint, billet, téléphone) | Attendre, prendre un autre taxi, accepter d'arrondir |
+| Commerçante de la gare | Des pièces et des ventes | Échanger ou non des pièces avec les chauffeurs |
+| Propriétaire du véhicule | — | Le montant du versement journalier |
+
+## Ce qui se passe, pas à pas
+
+1. Un passager arrive à un arrêt, à un moment tiré au hasard.
+2. Un taxi passe : s'il reste une place, le passager monte.
+3. Le passager paie ; le chauffeur rend la monnaie s'il le peut, ou refuse.
+4. Le taxi roule jusqu'à l'arrêt suivant ; des passagers descendent.
+5. En gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.
+6. En fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain.
+
+## Les paramètres
+
+Chaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l'observation.
+
+| Paramètre | Loi envisagée | Valeur |
+|---|---|---|
+| Arrivées de passagers à chaque arrêt | Poisson, avec un rythme qui varie dans la journée | à estimer |
+| Destination du passager | Répartition entre les arrêts suivants | à estimer |
+| Moyen de paiement | Part de l'appoint, des billets de 500, 1 000 et 2 000 F, du téléphone | à estimer |
+| Durée de chaque tronçon | Loi lognormale (trafic) | à estimer |
+| Nombre de taxis sur la ligne | Fixe, varié d'un scénario à l'autre | à fixer |
+| Pièces au départ du chauffeur | Répartition observée | à estimer |
+| Prix de la course | Fixe | à fixer |
+
+## Ce que le modèle mesure
+
+- l'attente des passagers aux arrêts et des taxis en gare ;
+- le taux de remplissage des taxis ;
+- les refus de rendre la monnaie, et à quels moments ;
+- les pièces et les billets dans chaque caisse au fil de la journée ;
+- la recette par taxi et les courses manquées.
+
+## Les modules
+
+Le circuit reste le même ; on change seulement le module qui porte la question.
+
+| Module | Question | Sujet |
+|---|---|---|
+| Paiement et monnaie | Pourquoi la monnaie manque, et quels scénarios l'évitent | [Petite monnaie](../sujets/petite-monnaie/index.qmd) |
+| Règle de départ | Partir plein ou partir à l'heure | à venir |
+
+## Hypothèses et limites
+
+- Le circuit est une ligne simple, sans correspondances.
+- Les comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.
+- Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.

@@ -1,0 +1,55 @@
+---
+title: "La chaîne d'atelier"
+description: "Une suite d'étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque."
+statut: "En construction"
+sujets: "Usine d'attiéké"
+version: "0.1"
+---
+
+::: {.cas}
+**Fiche du modèle**
+
+- **Version :** {{< meta version >}} · {{< meta statut >}}
+- **Type :** simulation à événements discrets (files d'attente en série)
+- **Outils :** prototype en Python (SimPy) ; animation dans AnyLogic
+- **Sujets :** [l'usine d'attiéké](../sujets/attieke/index.qmd)
+:::
+
+## Ce que le modèle représente
+
+Une petite unité de production : des lots arrivent, passent par une suite d'étapes, et attendent quand l'étape suivante est occupée. Le modèle montre où se forme l'attente, ce qu'elle coûte, et ce qui la réduit.
+
+## Les éléments
+
+| Élément | Pour l'usine d'attiéké |
+|---|---|
+| Étapes | Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson, ensachage |
+| Lots | Lots de manioc, qui s'abîment s'ils attendent trop |
+| Ressources | Machines (broyeuse, presse, foyers) et transformatrices |
+| Aléa | Livraisons de manioc, durées de traitement, pannes, absences, coupures d'électricité |
+| Règles | Ordre de passage des lots, taille des lots, horaires, répartition du personnel |
+
+## Les paramètres
+
+| Paramètre | Loi envisagée | Valeur |
+|---|---|---|
+| Livraisons de manioc | Quantités et jours d'arrivée aléatoires | à estimer |
+| Durée de chaque étape | Loi triangulaire (minimum, habituel, maximum) | à estimer |
+| Durée de fermentation | Plage fixe | à estimer |
+| Pannes et coupures | Fréquence et durée | à estimer |
+| Personnel par étape | Fixe, varié d'un scénario à l'autre | à fixer |
+| Dégradation du manioc | Perte selon le temps d'attente | à estimer |
+
+## Ce que le modèle mesure
+
+- la production par jour ;
+- le manioc perdu ;
+- l'attente devant chaque étape ;
+- l'occupation des machines et des personnes ;
+- le coût de chaque scénario.
+
+## Hypothèses et limites
+
+- Les étapes sont décrites une par une ; leur durée réelle sera mesurée sur place.
+- Le modèle ne traite pas la qualité de l'attiéké, seulement les quantités et les temps.
+- Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.

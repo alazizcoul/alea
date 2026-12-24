@@ -260,7 +260,7 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Et si… ? {#et-si .te}
 
-Plusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n'est favorite.
+Plusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée avec le modèle type [Le circuit de taxis](../../modeles/circuit-taxis.qmd), dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n'est favorite.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|

@@ -105,3 +105,7 @@ Chaque sujet a une illustration 16/9 (1200 × 675, JPEG de 100 à 150 Ko) dans `
 Une démonstration peut commencer par une petite question au lecteur, suivie d'un exemple qu'on fait varier avec deux ou trois réglages au plus. Modèle : la Démonstration du sujet petite monnaie. Toujours l'étiqueter « Exemple illustratif ».
 
 Les rubriques vides (vidéo à venir, listes sans publication, sources non publiées) sont masquées automatiquement, avec leur entrée dans le sommaire.
+
+## Modèles types
+
+Les modèles réutilisables sont décrits dans `modeles/` (une fiche par modèle : ce qu'il représente, acteurs, étapes, paramètres et lois, mesures, modules, limites). Chaque sujet renvoie au modèle qu'il utilise dans sa partie « Et si… ? ».

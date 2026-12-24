@@ -1,0 +1,18 @@
+---
+title: "Les modèles"
+description: "Quelques modèles types, construits une fois et réutilisés d'un sujet à l'autre en changeant seulement les règles."
+toc: false
+author: ""
+body-classes: page-sujets
+appendix-style: none
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "title"
+  sort-ui: false
+  filter-ui: false
+  fields: [title, statut, sujets, description]
+  field-display-names: {title: "Modèle", statut: "Statut", sujets: "Sujets", description: "En bref"}
+---
+
+Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu'il mesure, et ses limites. Tant qu'il n'est pas calibré sur le terrain, ses résultats restent des illustrations.

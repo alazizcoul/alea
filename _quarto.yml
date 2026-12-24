@@ -4,6 +4,7 @@ project:
   render:
     - "*.qmd"
     - "sujets/**/*.qmd"
+    - "modeles/*.qmd"
   resources:
     - assets/
 
@@ -24,6 +25,8 @@ website:
     right:
       - text: Sujets
         href: sujets/index.qmd
+      - text: Modèles
+        href: modeles/index.qmd
       - text: Méthode
         href: methode.qmd
       - text: Proposer
