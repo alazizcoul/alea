@@ -3,17 +3,15 @@
     "listing": "/sujets/petite-monnaie/index.html",
     "items": [
       "/sujets/petite-monnaie/ce-que-l-on-cherche.html",
-      "/sujets/petite-monnaie/et-si-guichets.html",
       "/sujets/petite-monnaie/coulisses-commencer-par-une-gare.html"
     ]
   },
   {
-    "listing": "/sujets/modele-de-sujet/index.html",
-    "items": []
-  },
-  {
-    "listing": "/sujets/attieke/index.html",
-    "items": []
+    "listing": "/sujets/index.html",
+    "items": [
+      "/sujets/attieke/index.html",
+      "/sujets/petite-monnaie/index.html"
+    ]
   },
   {
     "listing": "/index.html",
@@ -23,10 +21,11 @@
     ]
   },
   {
-    "listing": "/sujets/index.html",
-    "items": [
-      "/sujets/attieke/index.html",
-      "/sujets/petite-monnaie/index.html"
-    ]
+    "listing": "/sujets/attieke/index.html",
+    "items": []
+  },
+  {
+    "listing": "/sujets/modele-de-sujet/index.html",
+    "items": []
   }
 ]

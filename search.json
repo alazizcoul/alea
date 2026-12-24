@@ -25,14 +25,14 @@
     "href": "sujets/petite-monnaie/index.html#questions-à-explorer",
     "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
     "section": "Questions à explorer",
-    "text": "Questions à explorer\n\n\n\n\nQuestion\nOù en est-on\n\n\n\n\n1\nCombien coûte le manque de monnaie, et à qui ?\nà venir\n\n\n2\nOù passent les pièces mises en circulation ?\nà venir\n\n\n3\nPourquoi certains ne rendent-ils pas la monnaie : pas de pièces, pas les bonnes coupures, réserve gardée, recherche trop coûteuse, autre moyen de paiement préféré ?\nà venir\n\n\n4\nLe paiement mobile remplace-t-il les pièces à la gare ?\nà venir\n\n\n5\nQuelle organisation réduirait le manque : fonds de caisse plus grand, échanges entre transporteurs, guichet en gare, paiement mobile ?\nune première piste, simulation à venir\n\n\n\nD’autres questions pourront s’ajouter en chemin."
+    "text": "Questions à explorer\n\n\n\n\nQuestion\nOù en est-on\n\n\n\n\n1\nCombien coûte le manque de monnaie, et à qui ?\nà venir\n\n\n2\nOù passent les pièces mises en circulation ?\nà venir\n\n\n3\nPourquoi certains ne rendent-ils pas la monnaie : pas de pièces, pas les bonnes coupures, réserve gardée, recherche trop coûteuse, autre moyen de paiement préféré ?\nà venir\n\n\n4\nLe paiement mobile remplace-t-il les pièces à la gare ?\nà venir\n\n\n5\nQuelle organisation réduirait le manque : fonds de caisse plus grand, échanges entre transporteurs, guichet en gare, paiement mobile ?\nscénarios à simuler\n\n\n\nD’autres questions pourront s’ajouter en chemin."
   },
   {
     "objectID": "sujets/petite-monnaie/index.html#démonstration",
     "href": "sujets/petite-monnaie/index.html#démonstration",
     "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
     "section": "Démonstration",
-    "text": "Démonstration\n\nVous êtes chauffeur de woro-woro. La course coûte 200 F, et vous partez avec 1 000 F de pièces. Dix passagers montent. Pourrez-vous rendre la monnaie à tout le monde ?\nOuiNonCela dépend\n\n\n  0 Fbillets\n  \n  1 000 Fpièces\n\n\nExemple illustratif. La suite, dans la démonstration ci-dessous et dans la vidéo.\n\n\n\nPrenons un woro-woro dont la course coûte 200 F, et ses dix premiers passagers de la matinée, soit trois courses environ. Quatre paient l’appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.\nLes quatre premiers apportent 800 F en pièces. Aux trois passagers qui paient avec 500 F, le chauffeur rend 300 F en pièces. Aux trois qui paient avec 1 000 F, il peut rendre un billet de 500 F reçu plus tôt, mais il lui faut encore 300 F en pièces chacun. Il rend donc 1 800 F en pièces et n’en reçoit que 800 F. Tous les dix passagers, sa réserve de pièces baisse d’environ 1 000 F. S’il part avec 1 000 F de pièces, il est à sec avant la fin de la matinée, et encore, seulement si les passagers se présentent dans le bon ordre.\nSa caisse s’enrichit en valeur, mais elle perd sa capacité à rendre la monnaie. Le manque ne tient donc pas seulement à la quantité de pièces en circulation. Il vient du sens dans lequel elles circulent : les billets s’accumulent chez le chauffeur, les pièces repartent avec les passagers et ne reviennent pas au même rythme. Plusieurs organisations pourraient rétablir le circuit. Le sujet les compare, dont la piste des guichets.\n\nIllustration. Chiffres choisis pour illustrer le mécanisme. Les proportions réelles seront mesurées sur le terrain."
+    "text": "Démonstration\n\nVous êtes chauffeur de woro-woro. La course coûte 200 F, et vous partez avec 1 000 F de pièces. Dix passagers montent. Pourrez-vous rendre la monnaie à tout le monde ?\nOuiNonCela dépend\n\n\n  0 Fbillets\n  \n  1 000 Fpièces\n\n\nExemple illustratif. La suite, dans la démonstration ci-dessous et dans la vidéo.\n\n\n\nPrenons un woro-woro dont la course coûte 200 F, et ses dix premiers passagers de la matinée, soit trois courses environ. Quatre paient l’appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.\nLes quatre premiers apportent 800 F en pièces. Aux trois passagers qui paient avec 500 F, le chauffeur rend 300 F en pièces. Aux trois qui paient avec 1 000 F, il peut rendre un billet de 500 F reçu plus tôt, mais il lui faut encore 300 F en pièces chacun. Il rend donc 1 800 F en pièces et n’en reçoit que 800 F. Tous les dix passagers, sa réserve de pièces baisse d’environ 1 000 F. S’il part avec 1 000 F de pièces, il est à sec avant la fin de la matinée, et encore, seulement si les passagers se présentent dans le bon ordre.\nSa caisse s’enrichit en valeur, mais elle perd sa capacité à rendre la monnaie. Le manque ne tient donc pas seulement à la quantité de pièces en circulation. Il vient du sens dans lequel elles circulent : les billets s’accumulent chez le chauffeur, les pièces repartent avec les passagers et ne reviennent pas au même rythme. Plusieurs organisations pourraient rétablir le circuit. Le sujet les compare : voir les scénarios.\n\nIllustration. Chiffres choisis pour illustrer le mécanisme. Les proportions réelles seront mesurées sur le terrain."
   },
   {
     "objectID": "sujets/petite-monnaie/index.html#vidéo",
@@ -40,6 +40,13 @@
     "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
     "section": "Vidéo",
     "text": "Vidéo\n\nVidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses."
+  },
+  {
+    "objectID": "sujets/petite-monnaie/index.html#et-si",
+    "href": "sujets/petite-monnaie/index.html#et-si",
+    "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
+    "section": "Et si… ?",
+    "text": "Et si… ?\nPlusieurs organisations pourraient remettre les pièces en mouvement. Elles seront simulées dans les mêmes conditions, sur plusieurs journées, puis comparées. Aucune n’est favorite : la plus simple peut l’emporter.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS0\nSituation actuelle\nRien : c’est la référence.\nà simuler\n\n\nS1\nPlus de pièces au départ\nChaque chauffeur part avec un fonds de caisse plus grand.\nà simuler\n\n\nS2\nUn fonds mieux composé\nMême montant, mais plus de petites pièces.\nà simuler\n\n\nS3\nÉchanges entre chauffeurs\nCeux qui ont trop de pièces les échangent avec ceux qui en manquent.\nà simuler\n\n\nS4\nUn guichet de monnaie en gare\nLes chauffeurs et commerçantes y déposent et y retirent des pièces.\nà simuler\n\n\nS5\nMise en commun entre gares\nLes gares qui ont trop de pièces approvisionnent les autres.\nà simuler\n\n\nS6\nPlus de paiement mobile\nUne partie des passagers paie par téléphone.\nà simuler\n\n\nS7\nUne combinaison\nLes dispositifs les plus prometteurs ensemble.\nà simuler\n\n\n\nOn comparera, pour chacun : les refus de rendre la monnaie, le temps perdu, les courses manquées, les pièces en circulation, le coût du dispositif, et qui y gagne ou y perd.\n\n\nLe scénario du guichet, en détail\n\n\nPour qui : ceux qui rendent la monnaie, chauffeurs et commerçantes de la gare.\nLe principe : le matin, on retire un kit de pièces (par exemple 1 000 ou 2 000 F) ; au passage suivant, on redépose ses pièces, et l’on retire selon ce que l’on a déposé, les déposants étant servis en priorité.\nLe suivi : un registre des coupures déposées et retirées. Le paiement instantané de la BCEAO (PI-SPI) pourrait servir aux transferts électroniques, pas au suivi des pièces.\nSans intérêt ni pièces nouvelles : le guichet fait circuler les pièces existantes, il ne rémunère pas les dépôts.\nLes limites déjà visibles : le guichet peut lui-même manquer de pièces aux heures de pointe ; réserver les retraits aux déposants écarte les nouveaux venus et peut encourager à garder ses pièces ; le coût, la sécurité et le cadre réglementaire sont à examiner avant tout essai réel."
   },
   {
     "objectID": "sujets/petite-monnaie/index.html#ce-quon-en-tire",
@@ -53,7 +60,7 @@
     "href": "sujets/petite-monnaie/index.html#les-publications",
     "title": "Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?",
     "section": "Les publications",
-    "text": "Les publications\n\n\n\n\n\n\nDate\n\n\n\nPublication\n\n\n\nType\n\n\n\nNature\n\n\n\nEn bref\n\n\n\n\n\n\n\n\n24 déc. 2026\n\n\nLa petite monnaie manque à la gare : ce que l’on cherche à comprendre\n\n\nComprendre, Pourquoi ?\n\n\nHypothèse\n\n\nL’introduction du sujet : les questions explorées, les pistes à vérifier, et ce que l’on ne sait pas encore.\n\n\n\n\n\n\n24 déc. 2026\n\n\nEt si chaque gare avait un guichet de monnaie ?\n\n\nTester, Et si… ?\n\n\nHypothèse\n\n\nUne piste à tester : des guichets de redistribution des pièces dans la chaîne du transport.\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Les publications\n\n\n\n\n\n\nDate\n\n\n\nPublication\n\n\n\nType\n\n\n\nNature\n\n\n\nEn bref\n\n\n\n\n\n\n\n\n24 déc. 2026\n\n\nLa petite monnaie manque à la gare : ce que l’on cherche à comprendre\n\n\nComprendre, Pourquoi ?\n\n\nHypothèse\n\n\nL’introduction du sujet : les questions explorées, les pistes à vérifier, et ce que l’on ne sait pas encore.\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
     "objectID": "sujets/petite-monnaie/index.html#sur-quoi-cela-repose",
@@ -77,11 +84,214 @@
     "text": "Coulisses\n\n\n\n\n\n\nDate\n\n\n\nNote\n\n\n\nEn bref\n\n\n\n\n\n\n\n\n24 déc. 2026\n\n\nPourquoi commencer par une gare\n\n\nLe choix du premier terrain, et ce qu’on décide de ne pas mesurer.\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "sujets/petite-monnaie/coulisses-commencer-par-une-gare.html",
-    "href": "sujets/petite-monnaie/coulisses-commencer-par-une-gare.html",
-    "title": "Pourquoi commencer par une gare",
+    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html",
+    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html",
+    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
     "section": "",
-    "text": "Ce qui a été décidé. Le premier terrain sera une seule gare de taxis. Une gare concentre ce qui nous intéresse : beaucoup de petites sommes, des arrivées de véhicules et de clients au fil de la journée, des paiements en pièces et en mobile money, et des refus de rendre la monnaie qu’on peut observer.\nPourquoi pas tout de suite une enquête large. Elle coûterait cher, et on ne saurait pas encore quelles questions poser. Mieux vaut d’abord comprendre un lieu précis, puis élargir.\nCe qu’on ne mesurera pas. Le contenu exact de la caisse de chaque chauffeur. C’est difficile à observer, et ce n’est pas l’essentiel : ce qui compte, c’est le moment où quelqu’un refuse de rendre, et pourquoi.\nCe qui reste ouvert. Le choix de la gare, l’accord du chef de gare et des chauffeurs, et la liste des informations à relever. Ces points dépendront des premiers entretiens.\nProchaine étape. Préparer les entretiens exploratoires : chauffeurs, chef de gare, clients.\n\n\n\nRéutilisationCC BY 4.0"
+    "text": "À la boutique, au marché, à la gare, la même scène se répète : le client tend un billet, le vendeur n’a pas de quoi rendre. Le paiement mobile a réglé une partie du problème, mais pas partout. Dans le transport, en particulier, les pièces restent indispensables.\nCet article ne donne pas de réponse. Il pose les questions et les pistes qui guideront le travail."
+  },
+  {
+    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-cherche-à-savoir",
+    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-cherche-à-savoir",
+    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
+    "section": "Ce que l’on cherche à savoir",
+    "text": "Ce que l’on cherche à savoir\n\nCombien cela coûte. Combien de ventes perdues, de temps passé à chercher la monnaie, de sommes arrondies, et au détriment de qui ?\nOù passent les pièces. Les pièces mises en circulation circulent-elles, ou s’arrêtent-elles quelque part ?\nPourquoi certains refusent de rendre. Le « y a pas monnaie » peut recouvrir plusieurs cas : pas de pièces du tout, pas les bonnes coupures, une réserve que l’on préfère garder, une recherche de monnaie trop coûteuse, ou un autre moyen de paiement que l’on préfère."
+  },
+  {
+    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#les-pistes-à-vérifier",
+    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#les-pistes-à-vérifier",
+    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
+    "section": "Les pistes à vérifier",
+    "text": "Les pistes à vérifier\nLes pièces se bloquent dans certains circuits. Une bonne partie de l’économie est informelle. Il est possible que des pièces y restent immobilisées, et que celles qui sont mises en circulation n’atteignent pas ceux qui en ont le plus besoin.\nLe transport est un point clé. Les chauffeurs manipulent chaque jour un grand nombre de petites sommes. Ce qui se passe dans une gare peut éclairer le fonctionnement d’ensemble.\nLe refus de rendre est une décision. Garder ses pièces peut être rationnel pour celui qui les détient, même si tout le monde y perd. C’est ce refus qu’il faut comprendre et modéliser, plus que le contenu exact des caisses.\nLe paiement mobile change la donne, en partie. Certains chauffeurs l’acceptent, parfois avec un montant minimum. Il faut mesurer jusqu’où il remplace les pièces."
+  },
+  {
+    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#comment-on-va-sy-prendre",
+    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#comment-on-va-sy-prendre",
+    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
+    "section": "Comment on va s’y prendre",
+    "text": "Comment on va s’y prendre\nD’abord écouter : quelques entretiens avec des chauffeurs, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont des guichets de redistribution des pièces dans les gares."
+  },
+  {
+    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-ne-sait-pas-encore",
+    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-ne-sait-pas-encore",
+    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
+    "section": "Ce que l’on ne sait pas encore",
+    "text": "Ce que l’on ne sait pas encore\nPresque tout ce qui se mesure. Les pistes ci-dessus restent des hypothèses tant qu’elles ne sont pas confrontées au terrain. Les prochaines publications diront ce qui tient, et ce qui ne tient pas."
+  },
+  {
+    "objectID": "sujets/index.html",
+    "href": "sujets/index.html",
+    "title": "Les sujets",
+    "section": "",
+    "text": "Thèmes\n  \n  Aucun sujet dans ce thème pour le moment. Une situation vous vient à l'esprit ? Proposez-la.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n24 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n24 déc. 2026\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "proposer.html",
+    "href": "proposer.html",
+    "title": "Proposer une situation",
+    "section": "",
+    "text": "Décrivez ce que vous avez observé, avec vos mots. Il n’est pas nécessaire d’avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d’étude, menés avec ceux qui les vivent.\nLe formulaire ne demande ni nom ni contact : votre récit reste anonyme. N'y indiquez pas d'informations permettant de vous identifier. Voir Données et vie privée."
+  },
+  {
+    "objectID": "proposer.html#collaborer",
+    "href": "proposer.html#collaborer",
+    "title": "Proposer une situation",
+    "section": "Collaborer",
+    "text": "Collaborer\nVous souhaitez ouvrir un terrain d’étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à Alea (contact)."
+  },
+  {
+    "objectID": "mentions-legales.html",
+    "href": "mentions-legales.html",
+    "title": "Mentions légales",
+    "section": "",
+    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "",
+    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
+  },
+  {
+    "objectID": "index.html#les-sujets-en-cours",
+    "href": "index.html#les-sujets-en-cours",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "Les sujets en cours",
+    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
+  },
+  {
+    "objectID": "corrections.html",
+    "href": "corrections.html",
+    "title": "Corrections",
+    "section": "",
+    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
+  },
+  {
+    "objectID": "corrections.html#corrections-publiées",
+    "href": "corrections.html#corrections-publiées",
+    "title": "Corrections",
+    "section": "Corrections publiées",
+    "text": "Corrections publiées\nAucune pour le moment."
+  },
+  {
+    "objectID": "a-propos.html",
+    "href": "a-propos.html",
+    "title": "À propos",
+    "section": "",
+    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
+  },
+  {
+    "objectID": "a-propos.html#contact",
+    "href": "a-propos.html#contact",
+    "title": "À propos",
+    "section": "Contact",
+    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
+  },
+  {
+    "objectID": "donnees-vie-privee.html",
+    "href": "donnees-vie-privee.html",
+    "title": "Données et vie privée",
+    "section": "",
+    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#ce-site",
+    "href": "donnees-vie-privee.html#ce-site",
+    "title": "Données et vie privée",
+    "section": "Ce site",
+    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "title": "Données et vie privée",
+    "section": "Le formulaire « Proposer une situation »",
+    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "title": "Données et vie privée",
+    "section": "La collecte sur le terrain",
+    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#vos-droits",
+    "href": "donnees-vie-privee.html#vos-droits",
+    "title": "Données et vie privée",
+    "section": "Vos droits",
+    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
+  },
+  {
+    "objectID": "lexique.html",
+    "href": "lexique.html",
+    "title": "Lexique",
+    "section": "",
+    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
+  },
+  {
+    "objectID": "methode.html",
+    "href": "methode.html",
+    "title": "Comment on travaille",
+    "section": "",
+    "text": "Observer. Regarder sur place comment les choses se passent, avant toute mesure.\nMesurer. Collecter des données selon un plan écrit, sur des cycles complets.\nModéliser. Reproduire le fonctionnement observé, avec ses aléas.\nSimuler. Tester d’autres façons de faire et comparer leurs résultats.\nVérifier. Confronter le modèle au réel et en discuter avec les gens du métier."
+  },
+  {
+    "objectID": "methode.html#doù-partent-les-sujets",
+    "href": "methode.html#doù-partent-les-sujets",
+    "title": "Comment on travaille",
+    "section": "D’où partent les sujets",
+    "text": "D’où partent les sujets\nDe tout : une scène observée, un papier de recherche, un rapport, une enquête existante, une situation proposée par un lecteur. Le point de départ change, la démarche reste la même."
+  },
+  {
+    "objectID": "methode.html#le-plus-souvent-une-étude-de-cas",
+    "href": "methode.html#le-plus-souvent-une-étude-de-cas",
+    "title": "Comment on travaille",
+    "section": "Le plus souvent, une étude de cas",
+    "text": "Le plus souvent, une étude de cas\nPlutôt qu’une question posée en général, on suit un cas précis : une gare, un atelier, une boutique, avec les personnes qui y travaillent. Le cas rend le sujet concret et permet de mesurer finement. Le récit peut aussi rester vivant, et parfois amusant : le quotidien ne manque pas de scènes.\nChaque sujet a sa particularité, et la façon de le montrer aussi : un exemple chiffré, un récit, une scène, un schéma, une photo commentée. La forme change d’un sujet à l’autre.\nUn cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs, à vérifier."
+  },
+  {
+    "objectID": "methode.html#les-sources",
+    "href": "methode.html#les-sources",
+    "title": "Comment on travaille",
+    "section": "Les sources",
+    "text": "Les sources\n\nEntretiens. Semi-directifs, menés avec ceux qui vivent la situation. Ils sont retranscrits, et les passages importants sont publiés, sans nom.\nLectures. Articles scientifiques, rapports, enquêtes et données publiques, résumés avec leurs limites.\nObservations et mesures sur le terrain."
+  },
+  {
+    "objectID": "methode.html#les-familles-de-publications",
+    "href": "methode.html#les-familles-de-publications",
+    "title": "Comment on travaille",
+    "section": "Les familles de publications",
+    "text": "Les familles de publications\n\nSources : entretiens, lectures, observations de terrain.\nComprendre : analyses (« Pourquoi ? ») et chiffres commentés (« En chiffres »).\nTester : simulations de scénarios (« Et si… ? »).\nApprendre : leçons d’économie à partir des cas étudiés.\nCoulisses : le travail en cours, ce qui marche et ce qui ne marche pas.\n\nChaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, « Et si… ? », ce qu’on en tire. La partie « Et si… ? » retrace dans un seul tableau les scénarios comparés et l’état de leur simulation. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses."
+  },
+  {
+    "objectID": "methode.html#la-nature-de-ce-qui-est-publié",
+    "href": "methode.html#la-nature-de-ce-qui-est-publié",
+    "title": "Comment on travaille",
+    "section": "La nature de ce qui est publié",
+    "text": "La nature de ce qui est publié\nChaque publication indique la nature de ce qu’elle avance.\n\n\n\n\n\n\n\nNature\nCe que cela veut dire\n\n\n\n\nObservation\nCe qui a été constaté sur le terrain.\n\n\nHypothèse\nCe qui reste à vérifier.\n\n\nIllustration\nUn exemple pour faire comprendre, avec des chiffres choisis.\n\n\nEstimation\nUne valeur calculée à partir de données.\n\n\nSimulation\nUn résultat qui dépend des hypothèses du modèle.\n\n\nExpérimentation\nUne intervention réellement essayée sur le terrain.\n\n\n\nUn sujet peut conclure qu’aucune des solutions envisagées ne vaut mieux que la situation actuelle. C’est aussi un résultat."
+  },
+  {
+    "objectID": "methode.html#on-retrace-tout",
+    "href": "methode.html#on-retrace-tout",
+    "title": "Comment on travaille",
+    "section": "On retrace tout",
+    "text": "On retrace tout\nChaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu’à ce qui l’a nourrie."
+  },
+  {
+    "objectID": "methode.html#la-collecte",
+    "href": "methode.html#la-collecte",
+    "title": "Comment on travaille",
+    "section": "La collecte",
+    "text": "La collecte\nAvant toute collecte ou tout entretien, le but est expliqué et l’accord demandé, y compris pour l’enregistrement et la publication d’extraits. Chacun reste libre de participer. Les extraits publiés et les résultats ne permettent d’identifier personne."
+  },
+  {
+    "objectID": "methode.html#ce-qui-est-publié",
+    "href": "methode.html#ce-qui-est-publié",
+    "title": "Comment on travaille",
+    "section": "Ce qui est publié",
+    "text": "Ce qui est publié\nAvec chaque résultat : le modèle, les données qui peuvent l’être, et ce qu’ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d’une entreprise ou d’un atelier et tout ce qui pourrait permettre de reconnaître quelqu’un ne sont pas publiés."
   },
   {
     "objectID": "sujets/attieke/index.html#constat",
@@ -126,6 +336,13 @@
     "text": "Vidéo\n\nVidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses."
   },
   {
+    "objectID": "sujets/attieke/index.html#et-si",
+    "href": "sujets/attieke/index.html#et-si",
+    "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
+    "section": "Et si… ?",
+    "text": "Et si… ?\nAvant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé sur les mêmes journées, avec les mêmes livraisons, puis comparé à la situation actuelle.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS0\nSituation actuelle\nRien : c’est la référence.\nà simuler\n\n\nS1\nUn autre ordre des lots\nLes lots de manioc les plus anciens passent en premier.\nà simuler\n\n\nS2\nDes horaires décalés\nL’étape la plus lente commence plus tôt que les autres.\nà simuler\n\n\nS3\nDes bras là où ça bloque\nUne partie des transformatrices rejoint l’étape la plus lente aux heures chargées.\nà simuler\n\n\nS4\nDes lots plus petits\nLe manioc avance par petites quantités, sans attendre un gros lot.\nà simuler\n\n\nS5\nDes livraisons plus régulières\nLe manioc arrive par petites quantités tout au long de la semaine.\nà simuler\n\n\nS6\nUne seule petite dépense\nUn équipement simple ajouté à l’étape la plus lente.\nà simuler\n\n\nS7\nUne deuxième broyeuse\nL’achat qui paraît évident, pour vérifier s’il sert vraiment.\nà simuler\n\n\n\nOn comparera, pour chacun : la production par jour, le manioc perdu, l’attente devant chaque étape, l’occupation des machines et des personnes, et le coût."
+  },
+  {
     "objectID": "sujets/attieke/index.html#ce-quon-en-tire",
     "href": "sujets/attieke/index.html#ce-quon-en-tire",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
@@ -161,262 +378,10 @@
     "text": "Coulisses\n\n\n\n\nDate\nNote\nEn bref\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "methode.html",
-    "href": "methode.html",
-    "title": "Comment on travaille",
+    "objectID": "sujets/petite-monnaie/coulisses-commencer-par-une-gare.html",
+    "href": "sujets/petite-monnaie/coulisses-commencer-par-une-gare.html",
+    "title": "Pourquoi commencer par une gare",
     "section": "",
-    "text": "Observer. Regarder sur place comment les choses se passent, avant toute mesure.\nMesurer. Collecter des données selon un plan écrit, sur des cycles complets.\nModéliser. Reproduire le fonctionnement observé, avec ses aléas.\nSimuler. Tester d’autres façons de faire et comparer leurs résultats.\nVérifier. Confronter le modèle au réel et en discuter avec les gens du métier."
-  },
-  {
-    "objectID": "methode.html#doù-partent-les-sujets",
-    "href": "methode.html#doù-partent-les-sujets",
-    "title": "Comment on travaille",
-    "section": "D’où partent les sujets",
-    "text": "D’où partent les sujets\nDe tout : une scène observée, un papier de recherche, un rapport, une enquête existante, une situation proposée par un lecteur. Le point de départ change, la démarche reste la même."
-  },
-  {
-    "objectID": "methode.html#le-plus-souvent-une-étude-de-cas",
-    "href": "methode.html#le-plus-souvent-une-étude-de-cas",
-    "title": "Comment on travaille",
-    "section": "Le plus souvent, une étude de cas",
-    "text": "Le plus souvent, une étude de cas\nPlutôt qu’une question posée en général, on suit un cas précis : une gare, un atelier, une boutique, avec les personnes qui y travaillent. Le cas rend le sujet concret et permet de mesurer finement. Le récit peut aussi rester vivant, et parfois amusant : le quotidien ne manque pas de scènes.\nChaque sujet a sa particularité, et la façon de le montrer aussi : un exemple chiffré, un récit, une scène, un schéma, une photo commentée. La forme change d’un sujet à l’autre.\nUn cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs, à vérifier."
-  },
-  {
-    "objectID": "methode.html#les-sources",
-    "href": "methode.html#les-sources",
-    "title": "Comment on travaille",
-    "section": "Les sources",
-    "text": "Les sources\n\nEntretiens. Semi-directifs, menés avec ceux qui vivent la situation. Ils sont retranscrits, et les passages importants sont publiés, sans nom.\nLectures. Articles scientifiques, rapports, enquêtes et données publiques, résumés avec leurs limites.\nObservations et mesures sur le terrain."
-  },
-  {
-    "objectID": "methode.html#les-familles-de-publications",
-    "href": "methode.html#les-familles-de-publications",
-    "title": "Comment on travaille",
-    "section": "Les familles de publications",
-    "text": "Les familles de publications\n\nSources : entretiens, lectures, observations de terrain.\nComprendre : analyses (« Pourquoi ? ») et chiffres commentés (« En chiffres »).\nTester : simulations de scénarios (« Et si… ? »).\nApprendre : leçons d’économie à partir des cas étudiés.\nCoulisses : le travail en cours, ce qui marche et ce qui ne marche pas.\n\nChaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, ce qu’on en tire. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses."
-  },
-  {
-    "objectID": "methode.html#la-nature-de-ce-qui-est-publié",
-    "href": "methode.html#la-nature-de-ce-qui-est-publié",
-    "title": "Comment on travaille",
-    "section": "La nature de ce qui est publié",
-    "text": "La nature de ce qui est publié\nChaque publication indique la nature de ce qu’elle avance.\n\n\n\n\n\n\n\nNature\nCe que cela veut dire\n\n\n\n\nObservation\nCe qui a été constaté sur le terrain.\n\n\nHypothèse\nCe qui reste à vérifier.\n\n\nIllustration\nUn exemple pour faire comprendre, avec des chiffres choisis.\n\n\nEstimation\nUne valeur calculée à partir de données.\n\n\nSimulation\nUn résultat qui dépend des hypothèses du modèle.\n\n\nExpérimentation\nUne intervention réellement essayée sur le terrain.\n\n\n\nUn sujet peut conclure qu’aucune des solutions envisagées ne vaut mieux que la situation actuelle. C’est aussi un résultat."
-  },
-  {
-    "objectID": "methode.html#on-retrace-tout",
-    "href": "methode.html#on-retrace-tout",
-    "title": "Comment on travaille",
-    "section": "On retrace tout",
-    "text": "On retrace tout\nChaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu’à ce qui l’a nourrie."
-  },
-  {
-    "objectID": "methode.html#la-collecte",
-    "href": "methode.html#la-collecte",
-    "title": "Comment on travaille",
-    "section": "La collecte",
-    "text": "La collecte\nAvant toute collecte ou tout entretien, le but est expliqué et l’accord demandé, y compris pour l’enregistrement et la publication d’extraits. Chacun reste libre de participer. Les extraits publiés et les résultats ne permettent d’identifier personne."
-  },
-  {
-    "objectID": "methode.html#ce-qui-est-publié",
-    "href": "methode.html#ce-qui-est-publié",
-    "title": "Comment on travaille",
-    "section": "Ce qui est publié",
-    "text": "Ce qui est publié\nAvec chaque résultat : le modèle, les données qui peuvent l’être, et ce qu’ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d’une entreprise ou d’un atelier et tout ce qui pourrait permettre de reconnaître quelqu’un ne sont pas publiés."
-  },
-  {
-    "objectID": "lexique.html",
-    "href": "lexique.html",
-    "title": "Lexique",
-    "section": "",
-    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
-  },
-  {
-    "objectID": "donnees-vie-privee.html",
-    "href": "donnees-vie-privee.html",
-    "title": "Données et vie privée",
-    "section": "",
-    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
-  },
-  {
-    "objectID": "donnees-vie-privee.html#ce-site",
-    "href": "donnees-vie-privee.html#ce-site",
-    "title": "Données et vie privée",
-    "section": "Ce site",
-    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
-  },
-  {
-    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "title": "Données et vie privée",
-    "section": "Le formulaire « Proposer une situation »",
-    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
-  },
-  {
-    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "title": "Données et vie privée",
-    "section": "La collecte sur le terrain",
-    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
-  },
-  {
-    "objectID": "donnees-vie-privee.html#vos-droits",
-    "href": "donnees-vie-privee.html#vos-droits",
-    "title": "Données et vie privée",
-    "section": "Vos droits",
-    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
-  },
-  {
-    "objectID": "a-propos.html",
-    "href": "a-propos.html",
-    "title": "À propos",
-    "section": "",
-    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
-  },
-  {
-    "objectID": "a-propos.html#contact",
-    "href": "a-propos.html#contact",
-    "title": "À propos",
-    "section": "Contact",
-    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
-  },
-  {
-    "objectID": "corrections.html",
-    "href": "corrections.html",
-    "title": "Corrections",
-    "section": "",
-    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
-  },
-  {
-    "objectID": "corrections.html#corrections-publiées",
-    "href": "corrections.html#corrections-publiées",
-    "title": "Corrections",
-    "section": "Corrections publiées",
-    "text": "Corrections publiées\nAucune pour le moment."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "",
-    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
-  },
-  {
-    "objectID": "index.html#les-sujets-en-cours",
-    "href": "index.html#les-sujets-en-cours",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "Les sujets en cours",
-    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
-  },
-  {
-    "objectID": "mentions-legales.html",
-    "href": "mentions-legales.html",
-    "title": "Mentions légales",
-    "section": "",
-    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
-  },
-  {
-    "objectID": "proposer.html",
-    "href": "proposer.html",
-    "title": "Proposer une situation",
-    "section": "",
-    "text": "Décrivez ce que vous avez observé, avec vos mots. Il n’est pas nécessaire d’avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d’étude, menés avec ceux qui les vivent.\nLe formulaire ne demande ni nom ni contact : votre récit reste anonyme. N'y indiquez pas d'informations permettant de vous identifier. Voir Données et vie privée."
-  },
-  {
-    "objectID": "proposer.html#collaborer",
-    "href": "proposer.html#collaborer",
-    "title": "Proposer une situation",
-    "section": "Collaborer",
-    "text": "Collaborer\nVous souhaitez ouvrir un terrain d’étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à Alea (contact)."
-  },
-  {
-    "objectID": "sujets/index.html",
-    "href": "sujets/index.html",
-    "title": "Les sujets",
-    "section": "",
-    "text": "Thèmes\n  \n  Aucun sujet dans ce thème pour le moment. Une situation vous vient à l'esprit ? Proposez-la.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n24 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n24 déc. 2026\n\n\n\n\n\n\nAucun article correspondant"
-  },
-  {
-    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html",
-    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html",
-    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
-    "section": "",
-    "text": "À la boutique, au marché, à la gare, la même scène se répète : le client tend un billet, le vendeur n’a pas de quoi rendre. Le paiement mobile a réglé une partie du problème, mais pas partout. Dans le transport, en particulier, les pièces restent indispensables.\nCet article ne donne pas de réponse. Il pose les questions et les pistes qui guideront le travail."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-cherche-à-savoir",
-    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-cherche-à-savoir",
-    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
-    "section": "Ce que l’on cherche à savoir",
-    "text": "Ce que l’on cherche à savoir\n\nCombien cela coûte. Combien de ventes perdues, de temps passé à chercher la monnaie, de sommes arrondies, et au détriment de qui ?\nOù passent les pièces. Les pièces mises en circulation circulent-elles, ou s’arrêtent-elles quelque part ?\nPourquoi certains refusent de rendre. Le « y a pas monnaie » peut recouvrir plusieurs cas : pas de pièces du tout, pas les bonnes coupures, une réserve que l’on préfère garder, une recherche de monnaie trop coûteuse, ou un autre moyen de paiement que l’on préfère."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#les-pistes-à-vérifier",
-    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#les-pistes-à-vérifier",
-    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
-    "section": "Les pistes à vérifier",
-    "text": "Les pistes à vérifier\nLes pièces se bloquent dans certains circuits. Une bonne partie de l’économie est informelle. Il est possible que des pièces y restent immobilisées, et que celles qui sont mises en circulation n’atteignent pas ceux qui en ont le plus besoin.\nLe transport est un point clé. Les chauffeurs manipulent chaque jour un grand nombre de petites sommes. Ce qui se passe dans une gare peut éclairer le fonctionnement d’ensemble.\nLe refus de rendre est une décision. Garder ses pièces peut être rationnel pour celui qui les détient, même si tout le monde y perd. C’est ce refus qu’il faut comprendre et modéliser, plus que le contenu exact des caisses.\nLe paiement mobile change la donne, en partie. Certains chauffeurs l’acceptent, parfois avec un montant minimum. Il faut mesurer jusqu’où il remplace les pièces."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#comment-on-va-sy-prendre",
-    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#comment-on-va-sy-prendre",
-    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
-    "section": "Comment on va s’y prendre",
-    "text": "Comment on va s’y prendre\nD’abord écouter : quelques entretiens avec des chauffeurs, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont des guichets de redistribution des pièces dans les gares."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-ne-sait-pas-encore",
-    "href": "sujets/petite-monnaie/ce-que-l-on-cherche.html#ce-que-lon-ne-sait-pas-encore",
-    "title": "La petite monnaie manque à la gare : ce que l’on cherche à comprendre",
-    "section": "Ce que l’on ne sait pas encore",
-    "text": "Ce que l’on ne sait pas encore\nPresque tout ce qui se mesure. Les pistes ci-dessus restent des hypothèses tant qu’elles ne sont pas confrontées au terrain. Les prochaines publications diront ce qui tient, et ce qui ne tient pas."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html",
-    "href": "sujets/petite-monnaie/et-si-guichets.html",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "",
-    "text": "Si les pièces se bloquent quelque part, une solution est de les faire revenir là où elles manquent. L’idée testée ici : installer, dans les gares, des guichets où ceux qui rendent la monnaie peuvent déposer et retirer des pièces.\nCet article décrit la piste et ce que l’on mesurera. Il ne donne pas encore de résultat. Le guichet n’est qu’un scénario parmi d’autres : il sera comparé à des solutions plus simples, et il peut ne pas être le meilleur."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#le-dispositif-imaginé",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#le-dispositif-imaginé",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Le dispositif imaginé",
-    "text": "Le dispositif imaginé\n\nPour qui. Les guichets sont réservés à ceux qui rendent la monnaie : chauffeurs et commerçantes de la gare.\nLe départ de la journée. Chacun peut retirer un kit de monnaie, par exemple 1 000 ou 2 000 FCFA en pièces et petites coupures, de 50 à 1 000 F.\nLe retour. En fin de journée ou au passage suivant, on redépose ses pièces. On peut ensuite retirer selon ce que l’on a déposé, ceux qui déposent étant servis en priorité.\nLe suivi. Un registre garde la trace des coupures déposées et retirées par chacun. Le système de paiement instantané de la BCEAO (PI-SPI) pourrait servir pour les transferts électroniques liés au guichet, mais pas pour suivre les pièces physiques : cela relève du registre du guichet.\nPas d’intérêt. Les dépôts ne sont pas rémunérés : le guichet rend un service de circulation, pas un placement.\nPas de pièces nouvelles. Le dispositif est dimensionné pour faire circuler les pièces existantes, pas pour en injecter. Il garantit seulement qu’elles reviennent."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#pourquoi-la-chaîne-du-transport",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#pourquoi-la-chaîne-du-transport",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Pourquoi la chaîne du transport",
-    "text": "Pourquoi la chaîne du transport\nUne ligne de transport brasse chaque jour un grand nombre de petites sommes. Si on la considère comme un circuit presque fermé pour les pièces, avec des gares aux deux bouts, un guichet par gare pourrait suffire à remettre les pièces en mouvement sur toute la ligne. Les chauffeurs, qui rendent la monnaie à chaque course, sont au cœur de ce circuit."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#ce-que-lon-mesurera",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#ce-que-lon-mesurera",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Ce que l’on mesurera",
-    "text": "Ce que l’on mesurera\nLa piste sera d’abord testée par simulation, sur une gare, puis sur une ligne entière. On comparera la situation actuelle et plusieurs variantes de guichet sur :\n\nles refus de rendre la monnaie : combien de fois, à quels moments de la journée ;\nle temps perdu par les clients et les chauffeurs à chercher la monnaie ;\nles ventes et trajets perdus faute de monnaie ;\nles pièces en circulation sur la ligne au fil de la journée ;\nle coût du dispositif : personnel, sécurité, transport des pièces, erreurs de caisse, fonds immobilisé ;\nla répartition des gains et des pertes entre passagers, chauffeurs, propriétaires et commerçants."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#les-scénarios-à-comparer",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#les-scénarios-à-comparer",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Les scénarios à comparer",
-    "text": "Les scénarios à comparer\nChaque scénario est soumis aux mêmes conditions de demande, sur plusieurs journées simulées.\n\n\n\n\nScénario\n\n\n\n\nS0\nFonctionnement actuel\n\n\nS1\nFonds de caisse individuel plus grand\n\n\nS2\nFonds de caisse composé autrement (plus de petites coupures)\n\n\nS3\nÉchanges directs entre transporteurs\n\n\nS4\nGuichet de monnaie dans chaque gare\n\n\nS5\nMise en commun entre plusieurs gares\n\n\nS6\nPaiement mobile plus répandu\n\n\nS7\nCombinaison de plusieurs dispositifs"
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#les-variantes-du-guichet",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#les-variantes-du-guichet",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Les variantes du guichet",
-    "text": "Les variantes du guichet\n\nGuichets permanents ou temporaires, aux heures de pointe seulement.\nKit de 1 000 ou de 2 000 FCFA.\nUn guichet par gare, ou seulement aux têtes de ligne."
-  },
-  {
-    "objectID": "sujets/petite-monnaie/et-si-guichets.html#les-limites-déjà-visibles",
-    "href": "sujets/petite-monnaie/et-si-guichets.html#les-limites-déjà-visibles",
-    "title": "Et si chaque gare avait un guichet de monnaie ?",
-    "section": "Les limites déjà visibles",
-    "text": "Les limites déjà visibles\n\nL’approvisionnement du guichet. Si tous les chauffeurs ont besoin de pièces le matin, au même moment, le guichet peut lui-même en manquer. Il faut savoir d’où viendraient ses pièces : commerçants, transporteurs en fin de journée, autres gares, établissements financiers.\nUn cercle fermé. Réserver les retraits à ceux qui déposent écarte les nouveaux venus et ceux qui reçoivent peu de pièces. Cela peut même encourager chacun à garder ses pièces en réserve, l’inverse du but recherché.\nLe coût. Le dispositif peut coûter plus cher que le manque qu’il réduit.\nLe cadre réglementaire. Garder des fonds pour le compte d’autrui peut relever d’une réglementation. Ce point est à examiner avant tout essai réel.\nLa sécurité. Un guichet qui concentre des pièces peut attirer les vols.\nL’adhésion. Le dispositif ne marche que si les chauffeurs et les commerçantes y trouvent leur intérêt. Si garder ses pièces reste plus avantageux, les refus continueront.\nLe terrain. Les hypothèses du modèle devront être confrontées aux pratiques réelles des gares avant toute conclusion."
+    "text": "Ce qui a été décidé. Le premier terrain sera une seule gare de taxis. Une gare concentre ce qui nous intéresse : beaucoup de petites sommes, des arrivées de véhicules et de clients au fil de la journée, des paiements en pièces et en mobile money, et des refus de rendre la monnaie qu’on peut observer.\nPourquoi pas tout de suite une enquête large. Elle coûterait cher, et on ne saurait pas encore quelles questions poser. Mieux vaut d’abord comprendre un lieu précis, puis élargir.\nCe qu’on ne mesurera pas. Le contenu exact de la caisse de chaque chauffeur. C’est difficile à observer, et ce n’est pas l’essentiel : ce qui compte, c’est le moment où quelqu’un refuse de rendre, et pourquoi.\nCe qui reste ouvert. Le choix de la gare, l’accord du chef de gare et des chauffeurs, et la liste des informations à relever. Ces points dépendront des premiers entretiens.\nProchaine étape. Préparer les entretiens exploratoires : chauffeurs, chef de gare, clients.\n\n\n\nRéutilisationCC BY 4.0"
   }
 ]
