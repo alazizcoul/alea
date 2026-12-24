@@ -16,7 +16,7 @@
 <height>76</height>
 <width>144</width>
 </image>
-<generator>quarto-1.6.40</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>La petite monnaie manque à la gare</title>
@@ -155,12 +155,12 @@
 </svg>
 </div>
 <div class="callout callout-style-simple callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Le détail par acteur
+<span class="screen-reader-only">Note</span>Le détail par acteur
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -291,25 +291,32 @@ Le détail par acteur
 <table class="quarto-listing-table table">
 <thead>
 <tr>
+
 <th>
 Date
 </th>
+
 <th>
 Publication
 </th>
+
 <th>
 Type
 </th>
+
 <th>
 Nature
 </th>
+
 <th>
 En bref
 </th>
+
 </tr>
 </thead>
 <tbody class="list">
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798096376211" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798098706168" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -325,8 +332,10 @@ En bref
 <td>
 <span class="listing-description">L’introduction du sujet : les questions explorées, les pistes à vérifier, et ce que l’on ne sait pas encore.</span>
 </td>
+
 </tr>
-<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798096376210" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798098706168" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -342,41 +351,31 @@ En bref
 <td>
 <span class="listing-description">Une piste à tester : des guichets de redistribution des pièces dans la chaîne du transport.</span>
 </td>
+
 </tr>
+
 </tbody>
 </table>
-<div class="listing-no-matching d-none">
-Aucun article correspondant
-</div>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
 </div>
 </section>
 <section id="sur-quoi-cela-repose" class="level2">
 <h2 class="anchored" data-anchor-id="sur-quoi-cela-repose">Sur quoi cela repose</h2>
 <p>Entretiens, lectures et observations sur lesquels s’appuient les analyses et les simulations. Aucune source publiée pour le moment.</p>
 <div id="listing-sources" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table">
+<table class="quarto-listing-table table caption-top">
 <thead>
-<tr>
-<th>
-Date
-</th>
-<th>
-Source
-</th>
-<th>
-Type
-</th>
-<th>
-Ce qu’elle apporte
-</th>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Date</th>
+<th data-quarto-table-cell-role="th">Source</th>
+<th data-quarto-table-cell-role="th">Type</th>
+<th data-quarto-table-cell-role="th">Ce qu'elle apporte</th>
 </tr>
 </thead>
 <tbody class="list">
 </tbody>
 </table>
-<div class="listing-no-matching d-none">
-Aucun article correspondant
-</div>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
 </div>
 </section>
 <section id="partenaires" class="level2">
@@ -389,19 +388,24 @@ Aucun article correspondant
 <table class="quarto-listing-table table">
 <thead>
 <tr>
+
 <th>
 Date
 </th>
+
 <th>
 Note
 </th>
+
 <th>
 En bref
 </th>
+
 </tr>
 </thead>
 <tbody class="list">
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798074865647" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798098706168" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -411,12 +415,12 @@ En bref
 <td>
 <span class="listing-description">Le choix du premier terrain, et ce qu’on décide de ne pas mesurer.</span>
 </td>
+
 </tr>
+
 </tbody>
 </table>
-<div class="listing-no-matching d-none">
-Aucun article correspondant
-</div>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
 </div>
 
 
