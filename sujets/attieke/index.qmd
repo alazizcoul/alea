@@ -1,5 +1,5 @@
 ---
-title: "L'usine d'attiéké peut-elle produire plus sans acheter de machine ?"
+title: "Comment l'usine d'attiéké peut-elle produire plus sans acheter de machine ?"
 description: "Dans une petite unité de transformation, des lots attendent pendant que d'autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d'acheter une machine ?"
 date: 2026-12-24
 categories: [Optimisation des processus, Transformation, Alimentation]
