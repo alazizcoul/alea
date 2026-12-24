@@ -291,3 +291,15 @@ section[id^="questions"] table td:last-child,section[id^="questions"] table th:l
 /* Thèmes repliés */
 .theme.cache{display:none}.themes.tous .theme.cache{display:inline-block}
 .themes-plus{background:none;border:0;color:$sun;font-size:.85rem;cursor:pointer;padding:.1rem .3rem;text-decoration:underline}
+
+.defi .file{display:flex;gap:.45rem;flex-wrap:wrap;margin:.9rem 0 .7rem;min-height:2.4rem}
+.defi .pa{width:2.2rem;height:2.2rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:700;animation:pop .25s ease-out}
+.defi .pa.ok{background:$blue}.defi .pa.ko{background:$sun}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.defi .compteurs{display:flex;gap:2.5rem;margin:.3rem 0 .4rem}
+.defi .compteurs span{display:block;font-family:Caveat,cursive;font-size:2.1rem;font-weight:700;color:$blue;line-height:1}
+.defi .compteurs div:last-child span{color:$sun}
+.defi .compteurs small{color:$soft;font-size:.88rem}
+.defi .bilan{font-size:1.12rem}
+.defi .un-reglage{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.7rem 0 .3rem;font-size:.95rem}
+.defi details.detail{margin-top:.6rem}.defi details summary{cursor:pointer;color:$sun;font-size:.92rem}
