@@ -234,7 +234,7 @@
   <media:content url="https://alazizcoul.github.io/alea/assets/img/sujets/attieke.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
-  <title>La petite monnaie manque à la gare</title>
+  <title>Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?</title>
   <dc:creator>Aléa </dc:creator>
   <link>https://alazizcoul.github.io/alea/sujets/petite-monnaie/</link>
   <description><![CDATA[ 
@@ -484,6 +484,68 @@
 </section>
 <section id="démonstration" class="level2">
 <h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
+<div class="defi" id="defi-monnaie">
+<p class="q">Vous êtes chauffeur de woro-woro. La course coûte 200 F, et vous partez avec 1 000 F de pièces. Dix passagers montent. Pourrez-vous rendre la monnaie à tout le monde ?</p>
+<div class="choix"><button type="button" data-r="oui">Oui</button><button type="button" data-r="non">Non</button><button type="button" data-r="depend">Cela dépend</button></div>
+<div class="suite" hidden="">
+<p class="rep"></p>
+<div class="reglages">
+<label>Pièces au départ : <b class="v-s">1 000 F</b><input type="range" class="r-s" min="0" max="2000" step="100" value="1000"></label>
+<label>Passagers qui paient l'appoint : <b class="v-a">4 sur 10</b><input type="range" class="r-a" min="0" max="10" step="1" value="4"></label>
+<button type="button" class="melanger">Changer l'ordre d'arrivée</button>
+</div>
+
+<table class="table caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Passager</th>
+<th data-quarto-table-cell-role="th">Paie</th>
+<th data-quarto-table-cell-role="th">À rendre</th>
+<th data-quarto-table-cell-role="th">Rendu avec</th>
+<th data-quarto-table-cell-role="th">Pièces restantes</th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+
+<p class="bilan"></p>
+<p class="etiq">Exemple illustratif : chiffres choisis pour montrer le mécanisme. Le chauffeur peut rendre un billet de 500 F reçu plus tôt ; le reste doit être rendu en pièces.</p>
+</div>
+</div>
+<script>
+(function(){
+const R=document.getElementById('defi-monnaie'); if(!R) return;
+const fmt=n=>n.toLocaleString('fr-FR')+' F';
+let ordre=null;
+function passagers(nA){const p=[];for(let i=0;i<10-nA;i++)p.push(i%2?1000:500);for(let i=0;i<nA;i++)p.push(200);
+  // ordre par défaut : appoint et billets alternés
+  const a=p.filter(x=>x===200),b=p.filter(x=>x!==200),o=[];while(a.length||b.length){if(a.length)o.push(a.shift());if(b.length)o.push(b.shift());if(b.length&&o.length%3===2)o.push(b.shift());}return o;}
+function jouer(){
+  const S=+R.querySelector('.r-s').value,nA=+R.querySelector('.r-a').value;
+  R.querySelector('.v-s').textContent=fmt(S);R.querySelector('.v-a').textContent=nA+' sur 10';
+  const p=ordre&&ordre.length===10&&ordre.filter(x=>x===200).length===nA?ordre:passagers(nA);ordre=p;
+  let pieces=S,b500=0,refus=0;const tb=R.querySelector('tbody');tb.innerHTML='';
+  p.forEach((v,i)=>{let rendre=v-200,avec='—',ok=true;
+    if(rendre===0){pieces+=200;avec='appoint'}
+    else if(rendre===300){if(pieces>=300){pieces-=300;b500++;avec='300 F en pièces'}else ok=false}
+    else{ if(b500>0&&pieces>=300){b500--;pieces-=300;avec='billet de 500 F + 300 F en pièces'}
+          else if(pieces>=800){pieces-=800;avec='800 F en pièces'} else ok=false}
+    if(!ok){refus++;avec='y a pas monnaie'}
+    tb.insertAdjacentHTML('beforeend','<tr><td>'+(i+1)+'</td><td>'+fmt(v)+'</td><td>'+fmt(rendre)+'</td><td>'+avec+'</td><td>'+fmt(pieces)+'</td><td class="'+(ok?'ok':'ko')+'">'+(ok?'✓':'✗')+'</td></tr>')});
+  R.querySelector('.bilan').textContent=refus?refus+' passager'+(refus>1?'s':'')+' sur 10 sans monnaie. Pourtant, la caisse contient plus d\'argent qu\'au départ.':'Tout le monde a eu sa monnaie. Essayez avec moins de pièces au départ, ou un autre ordre d\'arrivée.';
+}
+R.querySelectorAll('.choix button').forEach(b=>b.addEventListener('click',()=>{
+  R.querySelectorAll('.choix button').forEach(x=>x.classList.toggle('on',x===b));
+  const m={oui:'Voyons cela.',non:'Voyons pourquoi.',depend:'Bonne intuition : voyons de quoi.'};
+  R.querySelector('.rep').textContent=m[b.dataset.r]+' Voici les dix passagers, dans leur ordre d\'arrivée.';
+  R.querySelector('.suite').hidden=false;jouer();}));
+R.querySelector('.r-s').addEventListener('input',jouer);
+R.querySelector('.r-a').addEventListener('input',()=>{ordre=null;jouer()});
+R.querySelector('.melanger').addEventListener('click',()=>{const p=ordre.slice();for(let i=p.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[p[i],p[k]]=[p[k],p[i]]}ordre=p;jouer()});
+})();
+</script>
 <p>Prenons un woro-woro dont la course coûte 200 F, et ses dix premiers passagers de la matinée, soit trois courses environ. Quatre paient l’appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.</p>
 <p>Les quatre premiers apportent 800 F en pièces. Aux trois passagers qui paient avec 500 F, le chauffeur rend 300 F en pièces. Aux trois qui paient avec 1 000 F, il peut rendre un billet de 500 F reçu plus tôt, mais il lui faut encore 300 F en pièces chacun. Il rend donc 1 800 F en pièces et n’en reçoit que 800 F. Tous les dix passagers, sa réserve de pièces baisse d’environ 1 000 F. S’il part avec 1 000 F de pièces, il est à sec avant la fin de la matinée, et encore, seulement si les passagers se présentent dans le bon ordre.</p>
 <p>Sa caisse s’enrichit en valeur, mais elle perd sa capacité à rendre la monnaie. Le manque ne tient donc pas seulement à la quantité de pièces en circulation. Il vient du sens dans lequel elles circulent : les billets s’accumulent chez le chauffeur, les pièces repartent avec les passagers et ne reviennent pas au même rythme. Plusieurs organisations pourraient rétablir le circuit. Le sujet les compare, dont <a href="../../sujets/petite-monnaie/et-si-guichets.html">la piste des guichets</a>.</p>
@@ -532,7 +594,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798115985371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798116715807" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -551,7 +613,7 @@ En bref
 
 </tr>
 
-<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798115985371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="714" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798116715807" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="714" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -621,7 +683,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798115985371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798116715807" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>

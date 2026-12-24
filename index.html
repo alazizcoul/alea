@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2cb82f51ac2d116a3ac6443f8ef10605.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-23c937c1cde40477ac588fb62c2de059.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -215,7 +215,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="les-sujets-en-cours">Les sujets en cours</h2>
 <div id="listing-derniers-sujets" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="T3B0aW1pc2F0aW9uJTIwZGVzJTIwcHJvY2Vzc3VzJTJDVHJhbnNmb3JtYXRpb24lMkNBbGltZW50YXRpb24=" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798115985371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="613">
+<div class="g-col-1" data-index="0" data-categories="T3B0aW1pc2F0aW9uJTIwZGVzJTIwcHJvY2Vzc3VzJTJDVHJhbnNmb3JtYXRpb24lMkNBbGltZW50YXRpb24=" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798116715806" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="613">
 <a href="./sujets/attieke/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -240,7 +240,7 @@ Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine 
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="TW9ubmFpZSUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798115985371" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1245">
+<div class="g-col-1" data-index="1" data-categories="TW9ubmFpZSUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798116715807" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1513">
 <a href="./sujets/petite-monnaie/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -248,7 +248,7 @@ Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine 
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-La petite monnaie manque à la gare
+Pourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?
 </h5>
 <div class="listing-categories">
 
@@ -258,7 +258,7 @@ La petite monnaie manque à la gare
 
 </div>
 <div class="card-text listing-description">
-<p>Un ensemble de questions d’exploration autour d’un même constat : à la gare, la monnaie manque.</p>
+<p>Chaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?</p>
 </div>
 </div>
 </div></a>
@@ -418,6 +418,20 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
     }
   });
 },300)});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  if(!document.body.classList.contains('sujet-hub')) return;
+  const hide=sec=>{if(!sec) return; sec.style.display='none';
+    const id=sec.id; document.querySelectorAll('#TOC a').forEach(a=>{try{if(decodeURIComponent(a.getAttribute('href')).endsWith('#'+id)) a.closest('li').style.display='none'}catch(e){}})};
+  document.querySelectorAll('main section.level2').forEach(sec=>{
+    if(sec.querySelector('.video-attente')) return hide(sec);
+    const lst=sec.querySelector('.quarto-listing');
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && ![...sec.children].some(c=>c.tagName==='P'&&!c.classList.contains('vide'))) return hide(sec);
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && /Aucune source publiée/.test(sec.textContent)) return hide(sec);
+  });
+},350)});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

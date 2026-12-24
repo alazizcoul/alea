@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2bfe425acf75c4c14580de449434a807.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-173ec1b39f950c13e98c66961d0c32fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -370,6 +370,20 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
     }
   });
 },300)});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  if(!document.body.classList.contains('sujet-hub')) return;
+  const hide=sec=>{if(!sec) return; sec.style.display='none';
+    const id=sec.id; document.querySelectorAll('#TOC a').forEach(a=>{try{if(decodeURIComponent(a.getAttribute('href')).endsWith('#'+id)) a.closest('li').style.display='none'}catch(e){}})};
+  document.querySelectorAll('main section.level2').forEach(sec=>{
+    if(sec.querySelector('.video-attente')) return hide(sec);
+    const lst=sec.querySelector('.quarto-listing');
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && ![...sec.children].some(c=>c.tagName==='P'&&!c.classList.contains('vide'))) return hide(sec);
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && /Aucune source publiée/.test(sec.textContent)) return hide(sec);
+  });
+},350)});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
