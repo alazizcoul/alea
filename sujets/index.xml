@@ -485,77 +485,43 @@
 <section id="démonstration" class="level2">
 <h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
 <div class="defi" id="defi-monnaie">
-<p class="q">Vous êtes chauffeur de woro-woro. La course coûte 200&nbsp;F, et vous partez avec 1 000&nbsp;F de pièces. Dix passagers montent. Pourrez-vous rendre la monnaie à tout le monde ?</p>
+<p class="q">Vous êtes chauffeur de woro-woro. La course coûte 200&nbsp;F, et vous partez avec 1 000&nbsp;F de pièces. Dix passagers montent. Pourrez-vous rendre la monnaie à tout le monde&nbsp;?</p>
 <div class="choix"><button type="button" data-r="oui">Oui</button><button type="button" data-r="non">Non</button><button type="button" data-r="depend">Cela dépend</button></div>
 <div class="suite" hidden="">
-
-<div class="compteurs"><div><span class="c-caisse">0 F</span><small>dans la caisse</small></div><div><span class="c-pieces">0 F</span><small>en pièces pour rendre</small></div></div>
-<p class="bilan"></p>
-<label class="un-reglage">Et avec plus de pièces au départ ? <b class="v-s">1 000 F</b><input type="range" class="r-s" min="0" max="2000" step="100" value="1000"></label>
-<details class="detail"><summary>Voir le détail des dix passagers</summary>
-<div class="reglages">
-<label>Passagers qui paient l'appoint : <b class="v-a">4 sur 10</b><input type="range" class="r-a" min="0" max="10" step="1" value="4"></label>
-<button type="button" class="melanger">Changer l'ordre d'arrivée</button>
+<div class="scene">
+  <div class="bocal b-billets"><div class="niv"></div><span class="val">0 F</span><small>billets</small></div>
+  
+  <div class="bocal b-pieces"><div class="niv"></div><span class="val">1 000 F</span><small>pièces</small></div>
 </div>
-
-<table class="table caption-top">
-<thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Passager</th>
-<th data-quarto-table-cell-role="th">Paie</th>
-<th data-quarto-table-cell-role="th">À rendre</th>
-<th data-quarto-table-cell-role="th">Rendu avec</th>
-<th data-quarto-table-cell-role="th">Pièces restantes</th>
-<th data-quarto-table-cell-role="th"></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-</details>
-<p class="etiq">Exemple illustratif, avec des chiffres choisis pour montrer le mécanisme.</p>
+<p class="bilan"></p>
+<p class="etiq">Exemple illustratif. La suite, dans la démonstration ci-dessous et dans la vidéo.</p>
 </div>
 </div>
 <script>
 (function(){
 const R=document.getElementById('defi-monnaie'); if(!R) return;
 const fmt=n=>n.toLocaleString('fr-FR')+' F';
-let ordre=null,timer=null;
-function passagers(nA){const p=[];for(let i=0;i<10-nA;i++)p.push(i%2?1000:500);for(let i=0;i<nA;i++)p.push(200);
-  const a=p.filter(x=>x===200),b=p.filter(x=>x!==200),o=[];while(a.length||b.length){if(a.length)o.push(a.shift());if(b.length)o.push(b.shift());if(b.length&&o.length%3===2)o.push(b.shift());}return o;}
-function calc(){
-  const S=+R.querySelector('.r-s').value,nA=+R.querySelector('.r-a').value;
-  const p=ordre&&ordre.length===10&&ordre.filter(x=>x===200).length===nA?ordre:passagers(nA);ordre=p;
-  let pieces=S,b500=0,caisse=S;const lignes=[];
-  p.forEach((v,i)=>{let rendre=v-200,avec='—',ok=true;
-    if(rendre===0){pieces+=200;avec='appoint'}
-    else if(rendre===300){if(pieces>=300){pieces-=300;b500++;avec='300 F en pièces'}else ok=false}
-    else{ if(b500>0&&pieces>=300){b500--;pieces-=300;avec='billet de 500 F + 300 F en pièces'}
-          else if(pieces>=800){pieces-=800;avec='800 F en pièces'} else ok=false}
-    if(ok) caisse+=200; else avec='y a pas monnaie';
-    lignes.push({i:i+1,v,rendre,avec,ok,pieces,caisse})});
-  return {S,nA,lignes};
-}
-function afficher(anim){
-  const {S,nA,lignes}=calc();
-  R.querySelector('.v-s').textContent=fmt(S);R.querySelector('.v-a').textContent=nA+' sur 10';
-  const tb=R.querySelector('tbody');tb.innerHTML='';
-  lignes.forEach(l=>tb.insertAdjacentHTML('beforeend','<tr><td>'+l.i+'</td><td>'+fmt(l.v)+'</td><td>'+fmt(l.rendre)+'</td><td>'+l.avec+'</td><td>'+fmt(l.pieces)+'</td><td class="'+(l.ok?'ok':'ko')+'">'+(l.ok?'✓':'✗')+'</td></tr>'));
-  const F=R.querySelector('.file'),cc=R.querySelector('.c-caisse'),cp=R.querySelector('.c-pieces'),bl=R.querySelector('.bilan');
-  F.innerHTML='';bl.textContent='';clearInterval(timer);
-  const fin=()=>{const ko=lignes.filter(l=>!l.ok);const L=lignes[lignes.length-1];
-    cc.textContent=fmt(L.caisse);cp.textContent=fmt(L.pieces);
-    bl.textContent=ko.length?(ko.length===1?'Le '+ko[0].i+'ᵉ passager':ko.length+' passagers')+' sans monnaie… alors que la caisse s\'est remplie.':'Tout le monde a eu sa monnaie. Essayez avec moins de pièces au départ.'};
-  let k=0;const step=()=>{const l=lignes[k];const d=document.createElement('span');d.className='pa '+(l.ok?'ok':'ko');d.textContent=l.ok?'✓':'✗';F.appendChild(d);cc.textContent=fmt(l.caisse);cp.textContent=fmt(l.pieces);k++;if(k>=lignes.length){clearInterval(timer);fin()}};
-  if(anim){cc.textContent=fmt(S);cp.textContent=fmt(S);timer=setInterval(step,260)} else {while(k<lignes.length)step()}
+const P=[200,500,1000,200,500,1000,200,500,1000,200], S=1000;
+function etapes(){let pieces=S,b500=0,billets=0;const out=[];
+  P.forEach((v,i)=>{let ok=true;
+    if(v===200){pieces+=200}
+    else if(v===500){if(pieces>=300){pieces-=300;b500++;billets+=500}else ok=false}
+    else{if(b500>0&&pieces>=300){b500--;billets-=500;pieces-=300;billets+=1000}else if(pieces>=800){pieces-=800;billets+=1000}else ok=false}
+    out.push({i:i+1,v,ok,pieces,billets})});return out}
+let timer=null;
+function jouer(){
+  const E=etapes(), max=Math.max(...E.map(e=>Math.max(e.pieces,e.billets)),S);
+  const pa=R.querySelector('.passants'),bl=R.querySelector('.bilan');pa.innerHTML='';bl.textContent='';
+  const set=(cls,v)=>{const j=R.querySelector(cls);j.querySelector('.niv').style.height=(8+92*v/max)+'%';j.querySelector('.val').textContent=fmt(v)};
+  set('.b-billets',0);set('.b-pieces',S);clearInterval(timer);let k=0;
+  timer=setInterval(()=>{const e=E[k];const d=document.createElement('span');d.className='jeton '+(e.ok?(e.v===200?'app':'bil'):'ko');d.textContent=e.ok?(e.v===200?'200':e.v===500?'500':'1000'):'✗';pa.appendChild(d);
+    set('.b-billets',e.billets);set('.b-pieces',e.pieces);k++;
+    if(k>=E.length){clearInterval(timer);const ko=E.filter(x=>!x.ok);
+      bl.innerHTML=ko.length?'Le '+ko[0].i+'<sup>e</sup> passager repart sans sa monnaie. La caisse s\'est remplie de billets, mais elle s\'est vidée de pièces.':'Tout le monde a eu sa monnaie, de justesse.'}},420);
 }
 R.querySelectorAll('.choix button').forEach(b=>b.addEventListener('click',()=>{
   R.querySelectorAll('.choix button').forEach(x=>x.classList.toggle('on',x===b));
-  R.querySelector('.suite').hidden=false;afficher(true);}));
-R.querySelector('.r-s').addEventListener('input',()=>afficher(false));
-R.querySelector('.r-a').addEventListener('input',()=>{ordre=null;afficher(false)});
-R.querySelector('.melanger').addEventListener('click',()=>{const p=ordre.slice();for(let i=p.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[p[i],p[k]]=[p[k],p[i]]}ordre=p;afficher(true)});
+  R.querySelector('.suite').hidden=false;jouer();}));
 })();
 </script>
 <p>Prenons un woro-woro dont la course coûte 200 F, et ses dix premiers passagers de la matinée, soit trois courses environ. Quatre paient l’appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.</p>
@@ -606,7 +572,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117007111" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117160923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -625,7 +591,7 @@ En bref
 
 </tr>
 
-<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117007111" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="714" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117160924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="714" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -695,7 +661,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117007111" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798117160924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
