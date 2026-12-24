@@ -2,6 +2,8 @@
 title: "Les sujets"
 description: "Chaque sujet suit le plus souvent un cas précis, et rassemble tout ce qui est produit autour : articles, vidéos, données, partenaires."
 toc: false
+citation: false
+appendix-style: none
 author: ""
 body-classes: page-sujets
 listing:
@@ -11,7 +13,8 @@ listing:
   categories: false
   sort-ui: false
   filter-ui: false
-  fields: [title, description, categories, date]
+  fields: [image, title, description, categories, date]
+  image-height: 160px
   feed: true
   grid-columns: 3
 ---

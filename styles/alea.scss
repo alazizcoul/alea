@@ -251,3 +251,7 @@ table{font-variant-numeric:tabular-nums lining-nums}
 
 /* Cartes de listing : texte aligné à gauche */
 .quarto-grid-item p, .quarto-grid-item .listing-description, .card-text{text-align:left!important;hyphens:manual}
+
+/* Illustration des sujets */
+img.sujet-illu{width:100%;max-width:560px;border-radius:12px;margin:.2rem 0 .6rem;display:block}
+.quarto-grid-item .card-img-top img,.quarto-grid-item img.card-img-top{object-fit:cover;aspect-ratio:16/9}

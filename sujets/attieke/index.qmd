@@ -6,7 +6,7 @@ categories: [Optimisation des processus, Transformation, Alimentation]
 body-classes: sujet-hub
 citation: false
 statut: "En préparation"
-image: ../../assets/img/apercu.png
+image: ../../assets/img/sujets/attieke.png
 listing:
   - id: sources
     contents: ["*.qmd", "!index.qmd"]
@@ -36,6 +36,8 @@ listing:
     fields: [date, title, description]
     field-display-names: {date: "Date", title: "Note", description: "En bref"}
 ---
+
+![](../../assets/img/sujets/attieke.png){.sujet-illu fig-alt="Illustration du sujet"}
 
 ## Constat
 

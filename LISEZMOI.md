@@ -95,3 +95,7 @@ La famille vient en premier : c'est elle qui range le document dans la bonne par
 ## Nature de chaque publication
 
 Dans l'en-tête de chaque article, indiquer `nature:` parmi Observation, Hypothèse, Illustration, Estimation, Simulation, Expérimentation. Elle s'affiche dans la liste des publications du sujet.
+
+## Illustration de chaque sujet
+
+Chaque sujet a une illustration 16/9 (800 × 450) dans `assets/img/sujets/`, indiquée par `image:` dans son en-tête. Elle s'affiche en haut de la fiche et sur sa carte. Utiliser uniquement des dessins originaux ou des photos libres de droits.

@@ -9,7 +9,8 @@ listing:
   type: grid
   sort: "date desc"
   max-items: 6
-  fields: [title, description, categories]
+  fields: [image, title, description, categories]
+  image-height: 160px
   grid-columns: 3
 pagetitle: "Aléa - l’économie du quotidien"
 ---
