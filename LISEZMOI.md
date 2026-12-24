@@ -37,7 +37,7 @@ Chaque article affiche automatiquement « Pour citer ce travail » et sa licence
 
 1. Copier le dossier `sujets/modele-de-sujet/` et le renommer, par exemple `sujets/files-d-attente/`.
 2. Dans `index.qmd` du nouveau dossier : changer le titre, la question (`description`), les thèmes (`categories`), le statut et la date.
-3. Remplir dans l'ordre : Constat, Problèmes, Acteurs, Questions à explorer, Démonstration, Vidéo, Ce qu'on en tire, puis Publications, Sources, Partenaires et Coulisses. La démonstration n'a pas de forme imposée : exemple chiffré, récit, scène, schéma, photo commentée, jeu… On varie pour éviter la répétition. La vidéo anime toute la démonstration, avec les simulations et, si utile, quelques extraits des coulisses.
+3. Remplir dans l'ordre : Constat, Problèmes, Acteurs, Questions à explorer, Démonstration, Vidéo, Et si… ? (le tableau des scénarios, pas d'article séparé), Ce qu'on en tire, puis Publications, Sources, Partenaires et Coulisses. La démonstration n'a pas de forme imposée : exemple chiffré, récit, scène, schéma, photo commentée, jeu… On varie pour éviter la répétition. La vidéo anime toute la démonstration, avec les simulations et, si utile, quelques extraits des coulisses.
 4. Choisir les thèmes du sujet (`categories:`) dans la liste de la page Sujets ; un thème nouveau s'y ajoute tout seul.
 
 ## Ajouter un article, une leçon, une note

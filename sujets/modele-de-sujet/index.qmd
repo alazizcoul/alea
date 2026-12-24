@@ -86,6 +86,15 @@ La démonstration animée : le mécanisme, les simulations et, si utile, quelque
 
 {{</* video https://www.youtube.com/watch?v=IDENTIFIANT */>}}
 
+## Et si… ? {#et-si .te}
+
+Les scénarios comparés, dans un seul tableau : ce qui change, et où en est la simulation.
+
+| | Scénario | Ce qui change | État |
+|---|---|---|---|
+| S0 | Situation actuelle | Référence. | à simuler |
+| S1 | … | … | à simuler |
+
 ## Ce qu'on en tire
 
 Les réponses aux questions, avec leurs limites : ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs. Se remplit au fil des publications.

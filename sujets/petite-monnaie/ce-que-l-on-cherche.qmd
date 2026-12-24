@@ -28,7 +28,7 @@ Cet article ne donne pas de réponse. Il pose les questions et les pistes qui gu
 
 ## Comment on va s'y prendre
 
-D'abord écouter : quelques entretiens avec des chauffeurs, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont [des guichets de redistribution des pièces dans les gares](et-si-guichets.qmd).
+D'abord écouter : quelques entretiens avec des chauffeurs, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont [des guichets de redistribution des pièces dans les gares](index.qmd#et-si).
 
 ## Ce que l'on ne sait pas encore
 

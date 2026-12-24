@@ -105,6 +105,23 @@ Améliorer une usine, ce n'est donc pas accélérer partout. C'est trouver l'ét
 Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.
 :::
 
+## Et si… ? {#et-si .te}
+
+Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement. Chaque scénario sera simulé sur les mêmes journées, avec les mêmes livraisons, puis comparé à la situation actuelle.
+
+| | Scénario | Ce qui change | État |
+|---|---|---|---|
+| S0 | Situation actuelle | Rien : c'est la référence. | à simuler |
+| S1 | Un autre ordre des lots | Les lots de manioc les plus anciens passent en premier. | à simuler |
+| S2 | Des horaires décalés | L'étape la plus lente commence plus tôt que les autres. | à simuler |
+| S3 | Des bras là où ça bloque | Une partie des transformatrices rejoint l'étape la plus lente aux heures chargées. | à simuler |
+| S4 | Des lots plus petits | Le manioc avance par petites quantités, sans attendre un gros lot. | à simuler |
+| S5 | Des livraisons plus régulières | Le manioc arrive par petites quantités tout au long de la semaine. | à simuler |
+| S6 | Une seule petite dépense | Un équipement simple ajouté à l'étape la plus lente. | à simuler |
+| S7 | Une deuxième broyeuse | L'achat qui paraît évident, pour vérifier s'il sert vraiment. | à simuler |
+
+On comparera, pour chacun : la production par jour, le manioc perdu, l'attente devant chaque étape, l'occupation des machines et des personnes, et le coût.
+
 ## Ce qu'on en tire
 
 Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l'usine étudiée et ce qui pourrait valoir pour d'autres usines.

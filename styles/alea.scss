@@ -316,3 +316,9 @@ section[id^="questions"] table td:last-child,section[id^="questions"] table th:l
 .defi .jeton.bil{background:#9fb3ba;color:$ink}
 .defi .jeton.ko{background:$sun;color:#fff}
 @media(max-width:600px){.defi .scene{grid-template-columns:72px 1fr 72px}.defi .bocal{height:130px}.defi .bocal .val{font-size:1.15rem}.defi .q{hyphens:manual}}
+
+section#et-si table{table-layout:auto}section#et-si col{width:auto!important}
+section#et-si table th:first-child,section#et-si table td:first-child{width:2.5rem;white-space:nowrap}
+section#et-si table td:last-child,section#et-si table th:last-child{width:7rem;white-space:nowrap}
+section#et-si table td:nth-child(2){font-weight:600;width:28%}
+section#et-si details{margin-top:.8rem}section#et-si summary{cursor:pointer;color:$sun}

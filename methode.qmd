@@ -35,7 +35,7 @@ Un cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étu
 - **Apprendre** : leçons d'économie à partir des cas étudiés.
 - **Coulisses** : le travail en cours, ce qui marche et ce qui ne marche pas.
 
-Chaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, ce qu'on en tire. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses.
+Chaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, « Et si… ? », ce qu'on en tire. La partie « Et si… ? » retrace dans un seul tableau les scénarios comparés et l'état de leur simulation. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses.
 
 ## La nature de ce qui est publié
 
