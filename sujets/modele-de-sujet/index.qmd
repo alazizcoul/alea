@@ -88,11 +88,10 @@ La démonstration animée : le mécanisme, les simulations et, si utile, quelque
 
 ## Et si… ? {#et-si .te}
 
-Les scénarios comparés, dans un seul tableau : ce qui change, et où en est la simulation.
+Les scénarios comparés à la situation actuelle, dans un seul tableau. Ne garder que ceux dont le résultat n'est pas évident d'avance.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|
-| S0 | Situation actuelle | Référence. | à simuler |
 | S1 | … | … | à simuler |
 
 ## Ce qu'on en tire

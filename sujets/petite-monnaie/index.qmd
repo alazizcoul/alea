@@ -260,18 +260,14 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Et si… ? {#et-si .te}
 
-Plusieurs organisations pourraient remettre les pièces en mouvement. Elles seront simulées dans les mêmes conditions, sur plusieurs journées, puis comparées. Aucune n'est favorite : la plus simple peut l'emporter.
+Plusieurs organisations pourraient remettre les pièces en mouvement. Chacune sera simulée dans les mêmes conditions, sur plusieurs journées, et comparée à la situation actuelle. Aucune n'est favorite.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|
-| S0 | Situation actuelle | Rien : c'est la référence. | à simuler |
-| S1 | Plus de pièces au départ | Chaque chauffeur part avec un fonds de caisse plus grand. | à simuler |
-| S2 | Un fonds mieux composé | Même montant, mais plus de petites pièces. | à simuler |
-| S3 | Échanges entre chauffeurs | Ceux qui ont trop de pièces les échangent avec ceux qui en manquent. | à simuler |
-| S4 | Un guichet de monnaie en gare | Les chauffeurs et commerçantes y déposent et y retirent des pièces. | à simuler |
-| S5 | Mise en commun entre gares | Les gares qui ont trop de pièces approvisionnent les autres. | à simuler |
-| S6 | Plus de paiement mobile | Une partie des passagers paie par téléphone. | à simuler |
-| S7 | Une combinaison | Les dispositifs les plus prometteurs ensemble. | à simuler |
+| S1 | Échanges entre chauffeurs | Ceux qui ont trop de pièces les échangent avec ceux qui en manquent. | à simuler |
+| S2 | Un guichet de monnaie en gare | Les chauffeurs et commerçantes y déposent et y retirent des pièces. | à simuler |
+| S3 | Mise en commun entre gares | Les gares qui ont trop de pièces approvisionnent les autres. | à simuler |
+| S4 | Un tarif qui demande moins de monnaie | Le prix de la course est fixé pour que les paiements courants tombent plus souvent juste. | à simuler |
 
 On comparera, pour chacun : les refus de rendre la monnaie, le temps perdu, les courses manquées, les pièces en circulation, le coût du dispositif, et qui y gagne ou y perd.
 
