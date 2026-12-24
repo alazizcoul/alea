@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Aléa - l’économie du quotidien</title>
+<link>https://alazizcoul.github.io/alea/sujets/</link>
+<atom:link href="https://alazizcoul.github.io/alea/sujets/index.xml" rel="self" type="application/rss+xml"/>
+<description>Chaque sujet suit le plus souvent un cas précis, et rassemble tout ce qui est produit autour : articles, vidéos, données, partenaires.</description>
+<image>
+<url>https://alazizcoul.github.io/alea/assets/img/apercu.png</url>
+<title>Aléa - l’économie du quotidien</title>
+<link>https://alazizcoul.github.io/alea/sujets/</link>
+<height>76</height>
+<width>144</width>
+</image>
+<generator>quarto-1.6.40</generator>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>La petite monnaie manque à la gare</title>
+  <dc:creator>Aléa </dc:creator>
+  <link>https://alazizcoul.github.io/alea/sujets/petite-monnaie/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="constat" class="level2">
+<h2 class="anchored" data-anchor-id="constat">Constat</h2>
+<div class="fiche-q">
+<p>À la gare, la petite monnaie manque au moment où l’on en a besoin.</p>
+</div>
+<p><span class="statut">Statut : En préparation</span></p>
+<div class="cas">
+<p><strong>Le cas étudié</strong></p>
+<ul>
+<li><strong>Lieu :</strong> une gare routière, à choisir pour la première étude.</li>
+<li><strong>Activité :</strong> le transport en gbaka et en woro-woro.</li>
+<li><strong>Avec :</strong> apprentis, chauffeurs, passagers et commerçants de la gare.</li>
+<li><strong>Durée :</strong> quelques journées complètes d’observation, à venir.</li>
+</ul>
+</div>
+<p>« Y a pas monnaie. » La phrase revient chaque jour, au moment de payer le transport. <a href="../../sujets/petite-monnaie/ce-que-l-on-cherche.html">Lire l’introduction</a>.</p>
+</section>
+<section id="problèmes" class="level2">
+<h2 class="anchored" data-anchor-id="problèmes">Problèmes</h2>
+<ul>
+<li>Le client arrondit, attend, renonce ou paie plus qu’il ne doit.</li>
+<li>Le chauffeur ou l’apprenti perd des clients et du temps à chercher la monnaie.</li>
+<li>Certains refusent de rendre la monnaie, ce qui crée des disputes.</li>
+<li>On ne sait pas encore mesurer ce que cela coûte : temps perdu, trajets abandonnés, sommes arrondies. Ni comment les pièces circulent entre les acteurs.</li>
+</ul>
+</section>
+<section id="acteurs" class="level2">
+<h2 class="anchored" data-anchor-id="acteurs">Acteurs</h2>
+<p>Qui touche aux pièces à la gare, et dans quel sens elles circulent. Première carte, à compléter sur le terrain.</p>
+<div class="carte-wrap">
+<svg class="carte-acteurs" viewbox="0 0 900 550" aria-labelledby="ca-t ca-d" xmlns="http://www.w3.org/2000/svg">
+<title id="ca-t">Carte des acteurs de la petite monnaie à la gare</title>
+<desc id="ca-d">Les passagers paient les apprentis en pièces ou en billets, et les apprentis rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les apprentis. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
+<defs>
+ <marker id="ah-o" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9612f"></path></marker>
+ <marker id="ah-b" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f3f4f"></path></marker>
+ <marker id="ah-g" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7378"></path></marker>
+</defs>
+<style>
+ .ca-zone{fill:#efe7d9;stroke:#d8cbb6;stroke-width:1.5}
+ .ca-n{fill:#fffaf2;stroke:#12303b;stroke-width:1.4}
+ .ca-c{fill:#0f3f4f}
+ .ca-x{fill:#f6f0e6;stroke:#6b7378;stroke-width:1.2;stroke-dasharray:5 4}
+ .ca-t{font-family:"Source Sans 3",sans-serif;font-size:15px;font-weight:600;fill:#12303b;text-anchor:middle}
+ .ca-tc{fill:#f6f0e6}
+ .ca-l{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:#566870}
+ .ca-h{font-family:"Caveat",cursive;font-size:30px;font-weight:700;fill:#12303b}
+ .ca-o{stroke:#d9612f;stroke-width:2.6;fill:none}
+ .ca-b{stroke:#0f3f4f;stroke-width:2.6;fill:none}
+ .ca-g{stroke:#6b7378;stroke-width:2;fill:none;stroke-dasharray:6 5}
+ .ca-q{font-family:"Caveat",cursive;font-size:30px;font-weight:700;fill:#d9612f}
+</style>
+<!-- zone gare -->
+<rect class="ca-zone" x="180" y="82" width="530" height="358" rx="18"></rect>
+<text class="ca-h" x="200" y="118">La gare</text>
+<text class="ca-l" x="690" y="112" text-anchor="end">organisée par le chef de gare et les syndicats</text>
+
+<!-- ailleurs -->
+<text class="ca-l" x="440" y="22" text-anchor="middle" font-style="italic">Maisons, marchés, autres trajets</text>
+<path class="ca-o" d="M440,124 L440,34" stroke-dasharray="6 5" marker-end="url(#ah-o)"></path>
+<text class="ca-q" x="452" y="66">?</text>
+<text class="ca-l" x="470" y="62">des pièces repartent</text>
+<text class="ca-l" x="470" y="78">avec les passagers</text>
+
+<!-- passagers -->
+<rect class="ca-n" x="355" y="126" width="170" height="48" rx="24"></rect>
+<text class="ca-t" x="440" y="155">Passagers</text>
+
+<!-- apprentis -->
+<rect class="ca-c" x="330" y="258" width="220" height="62" rx="12"></rect>
+<text class="ca-t ca-tc" x="440" y="285">Apprentis</text>
+<text class="ca-t ca-tc" x="440" y="304">et chauffeurs</text>
+
+<!-- passagers <-> apprentis -->
+<path class="ca-o" d="M398,176 L398,254" marker-end="url(#ah-o)"></path>
+<path class="ca-b" d="M418,176 L418,254" marker-end="url(#ah-b)"></path>
+<text class="ca-l" x="388" y="210" text-anchor="end">paient : pièces (appoint)</text>
+<text class="ca-l" x="388" y="226" text-anchor="end">ou billets</text>
+<path class="ca-o" d="M480,256 L480,178" marker-end="url(#ah-o)"></path>
+<text class="ca-l" x="490" y="210">rendent la monnaie</text>
+<text class="ca-l" x="490" y="226">en pièces</text>
+
+<!-- commerçants -->
+<rect class="ca-n" x="200" y="368" width="170" height="52" rx="12"></rect>
+<text class="ca-t" x="285" y="390">Commerçants</text>
+<text class="ca-t" x="285" y="408">de la gare</text>
+<path class="ca-o" d="M318,364 L352,324" marker-start="url(#ah-o)" marker-end="url(#ah-o)"></path>
+<text class="ca-l" x="300" y="336" text-anchor="end">échanges de pièces</text>
+
+<!-- échangeurs -->
+<rect class="ca-n" x="510" y="368" width="170" height="52" rx="12"></rect>
+<text class="ca-t" x="595" y="390">Échangeurs</text>
+<text class="ca-t" x="595" y="408">de monnaie</text>
+<path class="ca-o" d="M560,364 L530,324" marker-end="url(#ah-o)"></path>
+<path class="ca-b" d="M548,322 L578,362" marker-end="url(#ah-b)"></path>
+<text class="ca-l" x="590" y="336">pièces contre billets</text>
+<text class="ca-l" x="590" y="352">(commission ?)</text>
+
+<!-- propriétaires -->
+<rect class="ca-n" x="745" y="258" width="145" height="62" rx="12"></rect>
+<text class="ca-t" x="817" y="285">Propriétaires</text>
+<text class="ca-t" x="817" y="304">de véhicules</text>
+<path class="ca-b" d="M552,289 L741,289" marker-end="url(#ah-b)"></path>
+<text class="ca-l" x="562" y="280">recette, surtout en billets</text>
+
+<!-- banques -->
+<rect class="ca-n" x="12" y="368" width="128" height="52" rx="12"></rect>
+<text class="ca-t" x="76" y="390">Banques</text>
+<text class="ca-t" x="76" y="408">et BCEAO</text>
+<path class="ca-o" d="M142,394 L196,394" marker-end="url(#ah-o)"></path>
+<text class="ca-l" x="76" y="440" text-anchor="middle">mettent les pièces</text>
+<text class="ca-l" x="76" y="456" text-anchor="middle">en circulation</text>
+
+<!-- mobile money -->
+<rect class="ca-x" x="330" y="476" width="220" height="48" rx="24"></rect>
+<text class="ca-t" x="440" y="505">Agents de paiement mobile</text>
+<path class="ca-g" d="M440,472 L440,324" marker-end="url(#ah-g)"></path>
+<text class="ca-l" x="450" y="452">paiement mobile, avec frais</text>
+
+<!-- légende -->
+<g transform="translate(600,480)">
+ <line class="ca-o" x1="0" y1="8" x2="34" y2="8"></line><text class="ca-l" x="42" y="12">pièces</text>
+ <line class="ca-b" x1="110" y1="8" x2="144" y2="8"></line><text class="ca-l" x="152" y="12">billets</text>
+ <line class="ca-g" x1="0" y1="36" x2="34" y2="36"></line><text class="ca-l" x="42" y="40">paiement mobile</text>
+</g>
+</svg>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Le détail par acteur
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Acteur</th>
+<th>Rôle dans la circulation des pièces</th>
+<th>Ce qui est en jeu pour lui</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passagers</td>
+<td>Paient l’appoint ou avec un billet ; certains gardent leurs pièces pour le transport.</td>
+<td>Temps, sommes arrondies, trajets manqués.</td>
+</tr>
+<tr class="even">
+<td>Apprentis et chauffeurs</td>
+<td>Encaissent et rendent la monnaie à chaque trajet.</td>
+<td>Clients perdus, disputes, départs retardés.</td>
+</tr>
+<tr class="odd">
+<td>Propriétaires de véhicules</td>
+<td>Reçoivent la recette, souvent en billets.</td>
+<td>Recette perdue faute de monnaie.</td>
+</tr>
+<tr class="even">
+<td>Chefs de gare et syndicats</td>
+<td>Organisent la gare et les départs.</td>
+<td>Fluidité de la gare.</td>
+</tr>
+<tr class="odd">
+<td>Commerçants de la gare</td>
+<td>Vendent aux passagers et échangent parfois des pièces avec les apprentis.</td>
+<td>Ventes perdues, réserve de pièces.</td>
+</tr>
+<tr class="even">
+<td>Échangeurs de monnaie</td>
+<td>Revendent des pièces, parfois avec une commission (à vérifier).</td>
+<td>Marge sur la monnaie.</td>
+</tr>
+<tr class="odd">
+<td>Agents de paiement mobile</td>
+<td>Proposent un autre moyen de paiement, avec des frais.</td>
+<td>Volume de transactions.</td>
+</tr>
+<tr class="even">
+<td>Banques et BCEAO</td>
+<td>Émettent et distribuent les pièces.</td>
+<td>Coût de la monnaie fiduciaire.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section id="questions-à-explorer" class="level2">
+<h2 class="anchored" data-anchor-id="questions-à-explorer">Questions à explorer</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>Question</th>
+<th>Où en est-on</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Combien coûte le manque de monnaie, et à qui ?</td>
+<td>à venir</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Où passent les pièces mises en circulation ?</td>
+<td>à venir</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Pourquoi certains ne rendent-ils pas la monnaie : pas de pièces, pas les bonnes coupures, réserve gardée, recherche trop coûteuse, autre moyen de paiement préféré ?</td>
+<td>à venir</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Le paiement mobile remplace-t-il les pièces à la gare ?</td>
+<td>à venir</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Quelle organisation réduirait le manque : fonds de caisse plus grand, échanges entre transporteurs, guichet en gare, paiement mobile ?</td>
+<td><a href="../../sujets/petite-monnaie/et-si-guichets.html">une première piste</a>, simulation à venir</td>
+</tr>
+</tbody>
+</table>
+<p>D’autres questions pourront s’ajouter en chemin.</p>
+</section>
+<section id="démonstration" class="level2">
+<h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
+<p>Prenons un gbaka dont le trajet coûte 200 F, et dix passagers. Quatre paient l’appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.</p>
+<p>Les quatre premiers apportent 800 F en pièces. Aux trois passagers qui paient avec 500 F, le chauffeur rend 300 F en pièces. Aux trois qui paient avec 1 000 F, il peut rendre un billet de 500 F reçu plus tôt, mais il lui faut encore 300 F en pièces chacun. Il rend donc 1 800 F en pièces et n’en reçoit que 800 F. À chaque trajet, sa réserve de pièces baisse d’environ 1 000 F. S’il part avec 1 000 F de pièces, il est à sec à la fin du premier trajet, et encore, seulement si les passagers se présentent dans le bon ordre.</p>
+<p>Sa caisse s’enrichit en valeur, mais elle perd sa capacité à rendre la monnaie. Le manque ne tient donc pas seulement à la quantité de pièces en circulation. Il vient du sens dans lequel elles circulent : les billets s’accumulent chez le chauffeur, les pièces repartent avec les passagers et ne reviennent pas au même rythme. Plusieurs organisations pourraient rétablir le circuit. Le sujet les compare, dont <a href="../../sujets/petite-monnaie/et-si-guichets.html">la piste des guichets</a>.</p>
+<div class="note">
+<p><strong>Illustration.</strong> Chiffres choisis pour illustrer le mécanisme. Les proportions réelles seront mesurées sur le terrain.</p>
+</div>
+</section>
+<section id="vidéo" class="level2">
+<h2 class="anchored" data-anchor-id="vidéo">Vidéo</h2>
+<div class="video-attente">
+<p>Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.</p>
+</div>
+</section>
+<section id="ce-quon-en-tire" class="level2">
+<h2 class="anchored" data-anchor-id="ce-quon-en-tire">Ce qu’on en tire</h2>
+<p>Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour la gare étudiée et ce qui pourrait valoir pour d’autres gares.</p>
+</section>
+<section id="les-publications" class="level2">
+<h2 class="anchored" data-anchor-id="les-publications">Les publications</h2>
+<div id="listing-publications" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+<th>
+Date
+</th>
+<th>
+Publication
+</th>
+<th>
+Type
+</th>
+<th>
+Nature
+</th>
+<th>
+En bref
+</th>
+</tr>
+</thead>
+<tbody class="list">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798096376211" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<td>
+<span class="listing-date">24 déc. 2026</span>
+</td>
+<td>
+<a href="../../sujets/petite-monnaie/ce-que-l-on-cherche.html" class="title listing-title">La petite monnaie manque à la gare : ce que l’on cherche à comprendre</a>
+</td>
+<td>
+<span class="listing-categories">Comprendre, Pourquoi ?</span>
+</td>
+<td>
+<span class="listing-nature">Hypothèse</span>
+</td>
+<td>
+<span class="listing-description">L’introduction du sujet : les questions explorées, les pistes à vérifier, et ce que l’on ne sait pas encore.</span>
+</td>
+</tr>
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798096376210" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+<td>
+<span class="listing-date">24 déc. 2026</span>
+</td>
+<td>
+<a href="../../sujets/petite-monnaie/et-si-guichets.html" class="title listing-title">Et si chaque gare avait un guichet de monnaie ?</a>
+</td>
+<td>
+<span class="listing-categories">Tester, Et si… ?</span>
+</td>
+<td>
+<span class="listing-nature">Hypothèse</span>
+</td>
+<td>
+<span class="listing-description">Une piste à tester : des guichets de redistribution des pièces dans la chaîne du transport.</span>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">
+Aucun article correspondant
+</div>
+</div>
+</section>
+<section id="sur-quoi-cela-repose" class="level2">
+<h2 class="anchored" data-anchor-id="sur-quoi-cela-repose">Sur quoi cela repose</h2>
+<p>Entretiens, lectures et observations sur lesquels s’appuient les analyses et les simulations. Aucune source publiée pour le moment.</p>
+<div id="listing-sources" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+<th>
+Date
+</th>
+<th>
+Source
+</th>
+<th>
+Type
+</th>
+<th>
+Ce qu’elle apporte
+</th>
+</tr>
+</thead>
+<tbody class="list">
+</tbody>
+</table>
+<div class="listing-no-matching d-none">
+Aucun article correspondant
+</div>
+</div>
+</section>
+<section id="partenaires" class="level2">
+<h2 class="anchored" data-anchor-id="partenaires">Partenaires</h2>
+<p>Les chauffeurs, apprentis, chefs de gare, clients ou structures qui accepteront d’expliquer comment la monnaie circule sont les bienvenus. <a href="../../proposer.html">Proposer de participer</a>.</p>
+</section>
+<section id="coulisses" class="level2">
+<h2 class="anchored" data-anchor-id="coulisses">Coulisses</h2>
+<div id="listing-coulisses" class="quarto-listing quarto-listing-container-table">
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+<th>
+Date
+</th>
+<th>
+Note
+</th>
+<th>
+En bref
+</th>
+</tr>
+</thead>
+<tbody class="list">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798074865647" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<td>
+<span class="listing-date">24 déc. 2026</span>
+</td>
+<td>
+<a href="../../sujets/petite-monnaie/coulisses-commencer-par-une-gare.html" class="title listing-title">Pourquoi commencer par une gare</a>
+</td>
+<td>
+<span class="listing-description">Le choix du premier terrain, et ce qu’on décide de ne pas mesurer.</span>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">
+Aucun article correspondant
+</div>
+</div>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Réutilisation</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr_fr">CC BY 4.0</a></div></div></section></div> ]]></description>
+  <category>Monnaie</category>
+  <category>Transport</category>
+  <guid>https://alazizcoul.github.io/alea/sujets/petite-monnaie/</guid>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://alazizcoul.github.io/alea/assets/img/apercu.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+</channel>
+</rss>
