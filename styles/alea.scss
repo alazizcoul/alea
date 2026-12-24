@@ -268,3 +268,26 @@ section[id^="questions"] table th:first-child,section[id^="questions"] table td:
 section[id^="questions"] table td:last-child,section[id^="questions"] table th:last-child{width:9rem}
 .vide{color:$soft;font-style:italic;margin:.2rem 0 0}
 .sujet-hub .quarto-categories{margin-bottom:.4rem}
+
+/* Accueil plus compact : actions visibles sans défiler */
+.band.dark:has(.hero){padding:clamp(1.6rem,3.5vw,2.6rem) 0}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem)!important;margin:.1rem 0 .7rem}
+.hero p{margin-bottom:.7rem}
+#galton{max-height:300px}
+/* Défi interactif */
+.defi{background:$panel;border:1px solid $line;border-radius:12px;padding:1.1rem 1.3rem;margin:1rem 0 1.4rem}
+.defi .q{font-family:Caveat,cursive;font-size:1.55rem;color:$blue;margin:0 0 .5rem;line-height:1.25}
+.defi .choix{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 .2rem}
+.defi button{border:1.5px solid $blue;background:#fffaf2;color:$blue;border-radius:999px;padding:.25rem 1rem;font-weight:600;cursor:pointer}
+.defi button:hover{border-color:$sun;color:$sun}
+.defi button.on{background:$blue;color:$cream}
+.defi .reglages{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin:.9rem 0 .6rem}
+.defi .reglages label{font-size:.95rem;display:flex;flex-direction:column}
+.defi input[type=range]{accent-color:$sun;width:210px}
+.defi table{font-size:.92rem;margin:.4rem 0}
+.defi td.ko{color:$sun;font-weight:700}.defi td.ok{color:#5d7458;font-weight:700}
+.defi .bilan{font-weight:600;margin:.5rem 0 0;text-align:left!important}
+.defi .etiq{font-size:.82rem;color:$soft;margin:.6rem 0 0;text-align:left!important}
+/* Thèmes repliés */
+.theme.cache{display:none}.themes.tous .theme.cache{display:inline-block}
+.themes-plus{background:none;border:0;color:$sun;font-size:.85rem;cursor:pointer;padding:.1rem .3rem;text-decoration:underline}

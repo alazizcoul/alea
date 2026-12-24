@@ -34,9 +34,12 @@ function init(){
   const L=document.getElementById('themes-l'),V=document.getElementById('themes-vide');if(!L)return;
   const count={};items.forEach(it=>cats(it).forEach(c=>count[c]=(count[c]||0)+1));
   const all=[...TH,...Object.keys(count).filter(c=>!TH.includes(c))];
-  function chip(label,n,key){const b=document.createElement('button');b.type='button';b.className='theme'+(n?'':' zero');b.dataset.k=key;b.innerHTML=label+' <span>'+n+'</span>';L.appendChild(b);return b}
+  function chip(label,n,key){const b=document.createElement('button');b.type='button';b.className='theme'+(n?'':' zero cache');b.dataset.k=key;b.innerHTML=label+' <span>'+n+'</span>';L.appendChild(b);return b}
   chip('Tous',items.length,'');
   all.forEach(c=>chip(c,count[c]||0,c));
+  const nz=all.filter(c=>!count[c]).length;
+  if(nz){const m=document.createElement('button');m.type='button';m.className='themes-plus';m.textContent='Tous les thèmes ('+all.length+')';
+    m.addEventListener('click',()=>{const box=document.getElementById('themes');box.classList.toggle('tous');m.textContent=box.classList.contains('tous')?'Moins de thèmes':'Tous les thèmes ('+all.length+')'});L.appendChild(m);}
   function pick(k){L.querySelectorAll('.theme').forEach(b=>b.classList.toggle('active',b.dataset.k===k));
     let shown=0;items.forEach(it=>{const ok=!k||cats(it).includes(k);it.style.display=ok?'':'none';if(ok)shown++});
     V.hidden=shown>0;

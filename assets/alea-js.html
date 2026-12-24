@@ -138,3 +138,17 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
   });
 },300)});
 </script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
+  if(!document.body.classList.contains('sujet-hub')) return;
+  const hide=sec=>{if(!sec) return; sec.style.display='none';
+    const id=sec.id; document.querySelectorAll('#TOC a').forEach(a=>{try{if(decodeURIComponent(a.getAttribute('href')).endsWith('#'+id)) a.closest('li').style.display='none'}catch(e){}})};
+  document.querySelectorAll('main section.level2').forEach(sec=>{
+    if(sec.querySelector('.video-attente')) return hide(sec);
+    const lst=sec.querySelector('.quarto-listing');
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && ![...sec.children].some(c=>c.tagName==='P'&&!c.classList.contains('vide'))) return hide(sec);
+    if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && /Aucune source publiée/.test(sec.textContent)) return hide(sec);
+  });
+},350)});
+</script>

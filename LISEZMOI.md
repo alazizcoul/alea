@@ -99,3 +99,9 @@ Dans l'en-tête de chaque article, indiquer `nature:` parmi Observation, Hypoth�
 ## Illustration de chaque sujet
 
 Chaque sujet a une illustration 16/9 (1200 × 675, JPEG de 100 à 150 Ko) dans `assets/img/sujets/`, indiquée par `image:` dans son en-tête. Elle s'affiche en haut de la fiche et sur sa carte. Utiliser uniquement des dessins originaux ou des photos libres de droits.
+
+## Défi interactif (facultatif)
+
+Une démonstration peut commencer par une petite question au lecteur, suivie d'un exemple qu'on fait varier avec deux ou trois réglages au plus. Modèle : la Démonstration du sujet petite monnaie. Toujours l'étiqueter « Exemple illustratif ».
+
+Les rubriques vides (vidéo à venir, listes sans publication, sources non publiées) sont masquées automatiquement, avec leur entrée dans le sommaire.
