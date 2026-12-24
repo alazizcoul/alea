@@ -1,5 +1,5 @@
 ---
-title: "L'atelier d'attiéké peut-il produire plus sans acheter de machine ?"
+title: "L'usine d'attiéké peut-elle produire plus sans acheter de machine ?"
 description: "Dans une petite unité de transformation, des lots attendent pendant que d'autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d'acheter une machine ?"
 date: 2026-12-24
 categories: [Optimisation des processus, Transformation, Alimentation]
@@ -40,7 +40,7 @@ listing:
 ## Constat
 
 ::: {.fiche-q}
-À l'atelier d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?
+À l'usine d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?
 :::
 
 [Statut : {{< meta statut >}}]{.statut}
@@ -70,7 +70,7 @@ listing:
 | Fournisseurs de manioc | Livrent les tubercules, à un rythme irrégulier. | Prix, régularité des achats. |
 | Transformatrices | Épluchent, pressent, émiettent, cuisent. | Temps de travail, pénibilité, revenu. |
 | Gérante | Organise la journée, achète, vend. | Volume produit, pertes, marge. |
-| Prestataire de broyage | Broie le manioc, parfois pour plusieurs ateliers. | Occupation de sa machine. |
+| Prestataire de broyage | Broie le manioc, parfois pour plusieurs usines. | Occupation de sa machine. |
 | Acheteuses | Achètent l'attiéké pour le revendre. | Qualité, régularité, prix. |
 
 ## Questions à explorer
@@ -81,17 +81,17 @@ listing:
 | 2 | Où se forme l'attente, et combien coûte-t-elle en pertes et en heures de travail ? | à venir |
 | 3 | Comment l'irrégularité des livraisons de manioc pèse-t-elle sur la production ? | à venir |
 | 4 | Que gagne-t-on en réorganisant seulement : ordre des lots, horaires, répartition des tâches ? | à venir |
-| 5 | Si l'atelier pouvait faire une seule petite dépense, laquelle rapporterait le plus ? | à venir |
+| 5 | Si l'usine pouvait faire une seule petite dépense, laquelle rapporterait le plus ? | à venir |
 
 D'autres questions pourront s'ajouter en chemin.
 
 ## Démonstration
 
-Imaginons un atelier où l'épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.
+Imaginons une usine où l'épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.
 
-L'atelier ne produira jamais plus de 60 kg par heure : c'est le rythme de la cuisson, l'étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s'abîme.
+L'usine ne produira jamais plus de 60 kg par heure : c'est le rythme de la cuisson, l'étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s'abîme.
 
-Améliorer un atelier, ce n'est donc pas accélérer partout. C'est trouver l'étape qui limite, et organiser le reste autour d'elle. Dans la réalité, cette étape peut changer d'un jour à l'autre, avec les livraisons, les pannes ou les absences : c'est là que la simulation devient utile.
+Améliorer une usine, ce n'est donc pas accélérer partout. C'est trouver l'étape qui limite, et organiser le reste autour d'elle. Dans la réalité, cette étape peut changer d'un jour à l'autre, avec les livraisons, les pannes ou les absences : c'est là que la simulation devient utile.
 
 ::: {.note}
 **Illustration.** Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.
@@ -105,7 +105,7 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Ce qu'on en tire
 
-Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l'atelier étudié et ce qui pourrait valoir pour d'autres ateliers.
+Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l'usine étudiée et ce qui pourrait valoir pour d'autres usines.
 
 ## Les publications
 
@@ -121,7 +121,7 @@ Entretiens, lectures et observations sur lesquels s'appuient les analyses et les
 
 ## Partenaires
 
-Les ateliers, transformatrices et coopératives qui accepteront d'ouvrir leurs portes le temps de quelques journées d'observation sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+Les usines, transformatrices et coopératives qui accepteront d'ouvrir leurs portes le temps de quelques journées d'observation sont les bienvenus. [Proposer de participer](../../proposer.qmd).
 
 ## Coulisses
 
