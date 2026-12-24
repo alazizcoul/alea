@@ -5,7 +5,7 @@ date: 2026-12-24
 categories: [Thème]           # thèmes libres, ex. [Transport, Prix]
 body-classes: sujet-hub
 citation: false
-image: ../../assets/img/sujets/NOM-DU-SUJET.png   # illustration 16/9 (800 × 450), aussi affichée sur la carte
+image: ../../assets/img/sujets/NOM-DU-SUJET.jpg   # illustration 16/9 (1200 × 675, JPEG compressé), aussi affichée sur la carte
 statut: "En préparation"      # En préparation, En cours ou Publié
 draft: true
 listing:

@@ -98,4 +98,4 @@ Dans l'en-tête de chaque article, indiquer `nature:` parmi Observation, Hypoth�
 
 ## Illustration de chaque sujet
 
-Chaque sujet a une illustration 16/9 (800 × 450) dans `assets/img/sujets/`, indiquée par `image:` dans son en-tête. Elle s'affiche en haut de la fiche et sur sa carte. Utiliser uniquement des dessins originaux ou des photos libres de droits.
+Chaque sujet a une illustration 16/9 (1200 × 675, JPEG de 100 à 150 Ko) dans `assets/img/sujets/`, indiquée par `image:` dans son en-tête. Elle s'affiche en haut de la fiche et sur sa carte. Utiliser uniquement des dessins originaux ou des photos libres de droits.

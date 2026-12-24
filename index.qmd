@@ -44,9 +44,9 @@ pagetitle: "Aléa - l’économie du quotidien"
 
 
 ```{=html}
-<section class="band panel full"><div class="inner">
+<section class="band panel full"><div class="inner proposer-grid"><div>
 <h2>Proposer une situation</h2>
 <p class="lead">Une situation, dans votre activité ou dans votre quotidien, vous coûte du temps ou de l'argent sans que la cause soit claire&nbsp;? Décrivez-la simplement : il n'est pas nécessaire d'avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d'étude, menés avec ceux qui les vivent.</p>
 <p><a class="btn-alea" href="proposer.html">Proposer une situation</a></p>
-</div></section>
+</div><img class="proposer-illu" src="assets/img/sujets/accueil.jpg" alt="Une scène de rue : des passants, un woro-woro, une vendeuse qui rend la monnaie."></div></section>
 ```

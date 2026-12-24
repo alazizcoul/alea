@@ -255,3 +255,8 @@ table{font-variant-numeric:tabular-nums lining-nums}
 /* Illustration des sujets */
 img.sujet-illu{width:100%;max-width:560px;border-radius:12px;margin:.2rem 0 .6rem;display:block}
 .quarto-grid-item .card-img-top img,.quarto-grid-item img.card-img-top{object-fit:cover;aspect-ratio:16/9}
+
+/* Accueil : illustration du bloc Proposer */
+.proposer-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:2.2rem;align-items:center}
+.proposer-illu{width:100%;border-radius:14px;display:block}
+@media(max-width:820px){.proposer-grid{grid-template-columns:1fr}}
