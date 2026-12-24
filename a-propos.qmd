@@ -1,0 +1,26 @@
+---
+title: "À propos"
+---
+
+<span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.
+
+**La démarche.** Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d'autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. [En savoir plus](methode.qmd).
+
+**La collecte.** Le but est expliqué et l'accord demandé avant toute collecte. Les résultats ne permettent d'identifier personne. [Détails](donnees-vie-privee.qmd).
+
+::: {.columns}
+::: {.column width="70%"}
+**Qui.** <span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> est porté par COULIBALY Al Aziz N'golo, ingénieur statisticien économiste formé à l'ENSEA. <span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span>, c'est le hasard qu'on cherche à comprendre. C'est aussi Al, l'Économie et l'Afrique.
+:::
+::: {.column width="30%"}
+[Al e<sup>az</sup>]{.sig role="img" aria-label="Signature : Al e puissance az"}
+:::
+:::
+
+## Contact {#contact}
+
+Pour décrire une situation, utilisez le [formulaire](proposer.qmd). Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.
+
+::: {.note}
+**Contact à venir.**
+:::

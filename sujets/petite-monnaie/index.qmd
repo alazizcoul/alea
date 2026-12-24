@@ -1,0 +1,239 @@
+---
+title: "La petite monnaie manque à la gare"
+description: "Un ensemble de questions d'exploration autour d'un même constat : à la gare, la monnaie manque."
+date: 2026-12-24
+categories: [Monnaie, Transport]
+body-classes: sujet-hub
+citation: false
+statut: "En préparation"
+image: ../../assets/img/apercu.png
+listing:
+  - id: sources
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Sources"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, description]
+    field-display-names: {date: "Date", title: "Source", categories: "Type", description: "Ce qu'elle apporte"}
+  - id: publications
+    contents: ["*.qmd", "!index.qmd"]
+    exclude: {categories: ["Sources", "Coulisses"]}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, nature, description]
+    field-display-names: {date: "Date", title: "Publication", categories: "Type", nature: "Nature", description: "En bref"}
+  - id: coulisses
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Coulisses"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date desc"
+    fields: [date, title, description]
+    field-display-names: {date: "Date", title: "Note", description: "En bref"}
+---
+
+## Constat
+
+::: {.fiche-q}
+À la gare, la petite monnaie manque au moment où l'on en a besoin.
+:::
+
+[Statut : {{< meta statut >}}]{.statut}
+
+::: {.cas}
+**Le cas étudié**
+
+- **Lieu :** une gare routière, à choisir pour la première étude.
+- **Activité :** le transport en gbaka et en woro-woro.
+- **Avec :** apprentis, chauffeurs, passagers et commerçants de la gare.
+- **Durée :** quelques journées complètes d'observation, à venir.
+:::
+
+« Y a pas monnaie. » La phrase revient chaque jour, au moment de payer le transport. [Lire l'introduction](ce-que-l-on-cherche.qmd).
+
+## Problèmes
+
+- Le client arrondit, attend, renonce ou paie plus qu'il ne doit.
+- Le chauffeur ou l'apprenti perd des clients et du temps à chercher la monnaie.
+- Certains refusent de rendre la monnaie, ce qui crée des disputes.
+- On ne sait pas encore mesurer ce que cela coûte : temps perdu, trajets abandonnés, sommes arrondies. Ni comment les pièces circulent entre les acteurs.
+
+## Acteurs
+
+Qui touche aux pièces à la gare, et dans quel sens elles circulent. Première carte, à compléter sur le terrain.
+
+```{=html}
+<div class="carte-wrap">
+<svg class="carte-acteurs" viewBox="0 0 900 550" role="img" aria-labelledby="ca-t ca-d" xmlns="http://www.w3.org/2000/svg">
+<title id="ca-t">Carte des acteurs de la petite monnaie à la gare</title>
+<desc id="ca-d">Les passagers paient les apprentis en pièces ou en billets, et les apprentis rendent la monnaie en pièces. Les commerçants et les échangeurs de monnaie échangent des pièces avec les apprentis. La recette part chez les propriétaires, surtout en billets. Les banques et la BCEAO mettent les pièces en circulation. Le paiement mobile passe par des agents, avec des frais. Une partie des pièces repart avec les passagers hors de la gare.</desc>
+<defs>
+ <marker id="ah-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9612f"/></marker>
+ <marker id="ah-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f3f4f"/></marker>
+ <marker id="ah-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7378"/></marker>
+</defs>
+<style>
+ .ca-zone{fill:#efe7d9;stroke:#d8cbb6;stroke-width:1.5}
+ .ca-n{fill:#fffaf2;stroke:#12303b;stroke-width:1.4}
+ .ca-c{fill:#0f3f4f}
+ .ca-x{fill:#f6f0e6;stroke:#6b7378;stroke-width:1.2;stroke-dasharray:5 4}
+ .ca-t{font-family:"Source Sans 3",sans-serif;font-size:15px;font-weight:600;fill:#12303b;text-anchor:middle}
+ .ca-tc{fill:#f6f0e6}
+ .ca-l{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:#566870}
+ .ca-h{font-family:"Caveat",cursive;font-size:30px;font-weight:700;fill:#12303b}
+ .ca-o{stroke:#d9612f;stroke-width:2.6;fill:none}
+ .ca-b{stroke:#0f3f4f;stroke-width:2.6;fill:none}
+ .ca-g{stroke:#6b7378;stroke-width:2;fill:none;stroke-dasharray:6 5}
+ .ca-q{font-family:"Caveat",cursive;font-size:30px;font-weight:700;fill:#d9612f}
+</style>
+<!-- zone gare -->
+<rect class="ca-zone" x="180" y="82" width="530" height="358" rx="18"/>
+<text class="ca-h" x="200" y="118">La gare</text>
+<text class="ca-l" x="690" y="112" text-anchor="end">organisée par le chef de gare et les syndicats</text>
+
+<!-- ailleurs -->
+<text class="ca-l" x="440" y="22" text-anchor="middle" font-style="italic">Maisons, marchés, autres trajets</text>
+<path class="ca-o" d="M440,124 L440,34" stroke-dasharray="6 5" marker-end="url(#ah-o)"/>
+<text class="ca-q" x="452" y="66">?</text>
+<text class="ca-l" x="470" y="62">des pièces repartent</text>
+<text class="ca-l" x="470" y="78">avec les passagers</text>
+
+<!-- passagers -->
+<rect class="ca-n" x="355" y="126" width="170" height="48" rx="24"/>
+<text class="ca-t" x="440" y="155">Passagers</text>
+
+<!-- apprentis -->
+<rect class="ca-c" x="330" y="258" width="220" height="62" rx="12"/>
+<text class="ca-t ca-tc" x="440" y="285">Apprentis</text>
+<text class="ca-t ca-tc" x="440" y="304">et chauffeurs</text>
+
+<!-- passagers <-> apprentis -->
+<path class="ca-o" d="M398,176 L398,254" marker-end="url(#ah-o)"/>
+<path class="ca-b" d="M418,176 L418,254" marker-end="url(#ah-b)"/>
+<text class="ca-l" x="388" y="210" text-anchor="end">paient : pièces (appoint)</text>
+<text class="ca-l" x="388" y="226" text-anchor="end">ou billets</text>
+<path class="ca-o" d="M480,256 L480,178" marker-end="url(#ah-o)"/>
+<text class="ca-l" x="490" y="210">rendent la monnaie</text>
+<text class="ca-l" x="490" y="226">en pièces</text>
+
+<!-- commerçants -->
+<rect class="ca-n" x="200" y="368" width="170" height="52" rx="12"/>
+<text class="ca-t" x="285" y="390">Commerçants</text>
+<text class="ca-t" x="285" y="408">de la gare</text>
+<path class="ca-o" d="M318,364 L352,324" marker-start="url(#ah-o)" marker-end="url(#ah-o)"/>
+<text class="ca-l" x="300" y="336" text-anchor="end">échanges de pièces</text>
+
+<!-- échangeurs -->
+<rect class="ca-n" x="510" y="368" width="170" height="52" rx="12"/>
+<text class="ca-t" x="595" y="390">Échangeurs</text>
+<text class="ca-t" x="595" y="408">de monnaie</text>
+<path class="ca-o" d="M560,364 L530,324" marker-end="url(#ah-o)"/>
+<path class="ca-b" d="M548,322 L578,362" marker-end="url(#ah-b)"/>
+<text class="ca-l" x="590" y="336">pièces contre billets</text>
+<text class="ca-l" x="590" y="352">(commission ?)</text>
+
+<!-- propriétaires -->
+<rect class="ca-n" x="745" y="258" width="145" height="62" rx="12"/>
+<text class="ca-t" x="817" y="285">Propriétaires</text>
+<text class="ca-t" x="817" y="304">de véhicules</text>
+<path class="ca-b" d="M552,289 L741,289" marker-end="url(#ah-b)"/>
+<text class="ca-l" x="562" y="280">recette, surtout en billets</text>
+
+<!-- banques -->
+<rect class="ca-n" x="12" y="368" width="128" height="52" rx="12"/>
+<text class="ca-t" x="76" y="390">Banques</text>
+<text class="ca-t" x="76" y="408">et BCEAO</text>
+<path class="ca-o" d="M142,394 L196,394" marker-end="url(#ah-o)"/>
+<text class="ca-l" x="76" y="440" text-anchor="middle">mettent les pièces</text>
+<text class="ca-l" x="76" y="456" text-anchor="middle">en circulation</text>
+
+<!-- mobile money -->
+<rect class="ca-x" x="330" y="476" width="220" height="48" rx="24"/>
+<text class="ca-t" x="440" y="505">Agents de paiement mobile</text>
+<path class="ca-g" d="M440,472 L440,324" marker-end="url(#ah-g)"/>
+<text class="ca-l" x="450" y="452">paiement mobile, avec frais</text>
+
+<!-- légende -->
+<g transform="translate(600,480)">
+ <line class="ca-o" x1="0" y1="8" x2="34" y2="8"/><text class="ca-l" x="42" y="12">pièces</text>
+ <line class="ca-b" x1="110" y1="8" x2="144" y2="8"/><text class="ca-l" x="152" y="12">billets</text>
+ <line class="ca-g" x1="0" y1="36" x2="34" y2="36"/><text class="ca-l" x="42" y="40">paiement mobile</text>
+</g>
+</svg>
+</div>
+```
+
+::: {.callout-note collapse="true" appearance="minimal"}
+## Le détail par acteur
+
+| Acteur | Rôle dans la circulation des pièces | Ce qui est en jeu pour lui |
+|---|---|---|
+| Passagers | Paient l'appoint ou avec un billet ; certains gardent leurs pièces pour le transport. | Temps, sommes arrondies, trajets manqués. |
+| Apprentis et chauffeurs | Encaissent et rendent la monnaie à chaque trajet. | Clients perdus, disputes, départs retardés. |
+| Propriétaires de véhicules | Reçoivent la recette, souvent en billets. | Recette perdue faute de monnaie. |
+| Chefs de gare et syndicats | Organisent la gare et les départs. | Fluidité de la gare. |
+| Commerçants de la gare | Vendent aux passagers et échangent parfois des pièces avec les apprentis. | Ventes perdues, réserve de pièces. |
+| Échangeurs de monnaie | Revendent des pièces, parfois avec une commission (à vérifier). | Marge sur la monnaie. |
+| Agents de paiement mobile | Proposent un autre moyen de paiement, avec des frais. | Volume de transactions. |
+| Banques et BCEAO | Émettent et distribuent les pièces. | Coût de la monnaie fiduciaire. |
+:::
+
+## Questions à explorer
+
+| | Question | Où en est-on |
+|---|---|---|
+| 1 | Combien coûte le manque de monnaie, et à qui ? | à venir |
+| 2 | Où passent les pièces mises en circulation ? | à venir |
+| 3 | Pourquoi certains ne rendent-ils pas la monnaie : pas de pièces, pas les bonnes coupures, réserve gardée, recherche trop coûteuse, autre moyen de paiement préféré ? | à venir |
+| 4 | Le paiement mobile remplace-t-il les pièces à la gare ? | à venir |
+| 5 | Quelle organisation réduirait le manque : fonds de caisse plus grand, échanges entre transporteurs, guichet en gare, paiement mobile ? | [une première piste](et-si-guichets.qmd), simulation à venir |
+
+D'autres questions pourront s'ajouter en chemin.
+
+## Démonstration
+
+Prenons un gbaka dont le trajet coûte 200 F, et dix passagers. Quatre paient l'appoint, trois donnent un billet de 500 F, trois un billet de 1 000 F.
+
+Les quatre premiers apportent 800 F en pièces. Aux trois passagers qui paient avec 500 F, le chauffeur rend 300 F en pièces. Aux trois qui paient avec 1 000 F, il peut rendre un billet de 500 F reçu plus tôt, mais il lui faut encore 300 F en pièces chacun. Il rend donc 1 800 F en pièces et n'en reçoit que 800 F. À chaque trajet, sa réserve de pièces baisse d'environ 1 000 F. S'il part avec 1 000 F de pièces, il est à sec à la fin du premier trajet, et encore, seulement si les passagers se présentent dans le bon ordre.
+
+Sa caisse s'enrichit en valeur, mais elle perd sa capacité à rendre la monnaie. Le manque ne tient donc pas seulement à la quantité de pièces en circulation. Il vient du sens dans lequel elles circulent : les billets s'accumulent chez le chauffeur, les pièces repartent avec les passagers et ne reviennent pas au même rythme. Plusieurs organisations pourraient rétablir le circuit. Le sujet les compare, dont [la piste des guichets](et-si-guichets.qmd).
+
+::: {.note}
+**Illustration.** Chiffres choisis pour illustrer le mécanisme. Les proportions réelles seront mesurées sur le terrain.
+:::
+
+## Vidéo
+
+::: {.video-attente}
+Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.
+:::
+
+## Ce qu'on en tire
+
+Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour la gare étudiée et ce qui pourrait valoir pour d'autres gares.
+
+## Les publications
+
+::: {#publications}
+:::
+
+## Sur quoi cela repose
+
+Entretiens, lectures et observations sur lesquels s'appuient les analyses et les simulations. Aucune source publiée pour le moment.
+
+::: {#sources}
+:::
+
+## Partenaires
+
+Les chauffeurs, apprentis, chefs de gare, clients ou structures qui accepteront d'expliquer comment la monnaie circule sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+
+## Coulisses
+
+::: {#coulisses}
+:::

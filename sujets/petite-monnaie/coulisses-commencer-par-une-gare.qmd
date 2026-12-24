@@ -1,0 +1,16 @@
+---
+title: "Pourquoi commencer par une gare"
+description: "Le choix du premier terrain, et ce qu'on décide de ne pas mesurer."
+date: 2026-12-24
+categories: [Coulisses]
+---
+
+**Ce qui a été décidé.** Le premier terrain sera une seule gare de taxis. Une gare concentre ce qui nous intéresse : beaucoup de petites sommes, des arrivées de véhicules et de clients au fil de la journée, des paiements en pièces et en mobile money, et des refus de rendre la monnaie qu'on peut observer.
+
+**Pourquoi pas tout de suite une enquête large.** Elle coûterait cher, et on ne saurait pas encore quelles questions poser. Mieux vaut d'abord comprendre un lieu précis, puis élargir.
+
+**Ce qu'on ne mesurera pas.** Le contenu exact de la caisse de chaque chauffeur. C'est difficile à observer, et ce n'est pas l'essentiel : ce qui compte, c'est le moment où quelqu'un refuse de rendre, et pourquoi.
+
+**Ce qui reste ouvert.** Le choix de la gare, l'accord du chef de gare et des chauffeurs, et la liste des informations à relever. Ces points dépendront des premiers entretiens.
+
+**Prochaine étape.** Préparer les entretiens exploratoires : chauffeurs, apprentis, chef de gare, clients.

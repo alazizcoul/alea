@@ -1,0 +1,35 @@
+---
+title: "La petite monnaie manque à la gare : ce que l'on cherche à comprendre"
+description: "L'introduction du sujet : les questions explorées, les pistes à vérifier, et ce que l'on ne sait pas encore."
+date: 2026-12-24
+categories: [Comprendre, "Pourquoi ?"]
+nature: "Hypothèse"
+---
+
+À la boutique, au marché, à la gare, la même scène se répète : le client tend un billet, le vendeur n'a pas de quoi rendre. Le paiement mobile a réglé une partie du problème, mais pas partout. Dans le transport, en particulier, les pièces restent indispensables.
+
+Cet article ne donne pas de réponse. Il pose les questions et les pistes qui guideront le travail.
+
+## Ce que l'on cherche à savoir
+
+1. **Combien cela coûte.** Combien de ventes perdues, de temps passé à chercher la monnaie, de sommes arrondies, et au détriment de qui ?
+2. **Où passent les pièces.** Les pièces mises en circulation circulent-elles, ou s'arrêtent-elles quelque part ?
+3. **Pourquoi certains refusent de rendre.** Le « y a pas monnaie » peut recouvrir plusieurs cas : pas de pièces du tout, pas les bonnes coupures, une réserve que l'on préfère garder, une recherche de monnaie trop coûteuse, ou un autre moyen de paiement que l'on préfère.
+
+## Les pistes à vérifier
+
+**Les pièces se bloquent dans certains circuits.** Une bonne partie de l'économie est informelle. Il est possible que des pièces y restent immobilisées, et que celles qui sont mises en circulation n'atteignent pas ceux qui en ont le plus besoin.
+
+**Le transport est un point clé.** Chauffeurs et apprentis manipulent chaque jour un grand nombre de petites sommes. Ce qui se passe dans une gare peut éclairer le fonctionnement d'ensemble.
+
+**Le refus de rendre est une décision.** Garder ses pièces peut être rationnel pour celui qui les détient, même si tout le monde y perd. C'est ce refus qu'il faut comprendre et modéliser, plus que le contenu exact des caisses.
+
+**Le paiement mobile change la donne, en partie.** Certains chauffeurs l'acceptent, parfois avec un montant minimum. Il faut mesurer jusqu'où il remplace les pièces.
+
+## Comment on va s'y prendre
+
+D'abord écouter : quelques entretiens avec des chauffeurs, des apprentis, un chef de gare et des clients, pour comprendre comment la monnaie circule. Ensuite observer une seule gare, sur des journées complètes. Enfin reproduire ce fonctionnement dans un modèle, et comparer plusieurs organisations qui pourraient réduire le manque, dont [des guichets de redistribution des pièces dans les gares](et-si-guichets.qmd).
+
+## Ce que l'on ne sait pas encore
+
+Presque tout ce qui se mesure. Les pistes ci-dessus restent des hypothèses tant qu'elles ne sont pas confrontées au terrain. Les prochaines publications diront ce qui tient, et ce qui ne tient pas.

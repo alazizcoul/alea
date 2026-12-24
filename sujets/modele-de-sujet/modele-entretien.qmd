@@ -1,0 +1,37 @@
+---
+title: "Entretien avec … (fonction, lieu)"
+description: "Ce que l'entretien apporte au sujet, en une phrase."
+date: 2026-12-24
+categories: [Sources, Entretien]
+draft: true
+---
+
+**Qui.** Fonction et contexte, sans nom ni détail permettant d'identifier la personne.
+**Quand et où.** Date, type de lieu.
+**Comment.** Entretien semi-directif, durée, accord obtenu pour l'enregistrement et la publication d'extraits.
+
+## Les thèmes abordés
+
+1. …
+2. …
+
+## Extraits
+
+> « Citation importante, retranscrite fidèlement. »
+
+Ce que cela montre : une ou deux phrases.
+
+> « Autre passage. »
+
+## Ce que l'on retient
+
+- Un fait observé, une pratique, un chiffre donné par la personne.
+- Une surprise, une contradiction avec ce que l'on pensait.
+
+## Ce que cela change pour le modèle
+
+| Élément du modèle | Ce que dit l'entretien | Utilisé comme |
+|---|---|---|
+| Hypothèse ou paramètre | Extrait ou fait | Valeur, règle, ou point à vérifier |
+
+*La retranscription complète est conservée de façon anonyme et n'est pas publiée.*

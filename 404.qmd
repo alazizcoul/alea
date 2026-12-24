@@ -1,0 +1,7 @@
+---
+title: "Page introuvable"
+---
+
+Cette page n'existe pas, ou plus. Un aléa, sans doute.
+
+[Retour à l'accueil](index.qmd) · [Voir les sujets](sujets/index.qmd)

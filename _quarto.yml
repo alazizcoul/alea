@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "sujets/**/*.qmd"
+  resources:
+    - assets/
+
+website:
+  title: "Aléa - l’économie du quotidien"
+  description: "L'économie du quotidien. Pourquoi ? Et si… ?"
+  site-url: "https://alazizcoul.github.io/alea"   # à remplacer par le nom de domaine quand il existera
+  favicon: assets/img/alea-icone.png
+  image: assets/img/apercu.png
+  open-graph: true
+  twitter-card: true
+  search: true
+  page-navigation: true
+  navbar:
+    logo: assets/img/alea-logo.svg
+    logo-alt: "Aléa, l'économie du quotidien"
+    title: false
+    right:
+      - text: Sujets
+        href: sujets/index.qmd
+      - text: Méthode
+        href: methode.qmd
+      - text: Proposer
+        href: proposer.qmd
+      - text: À propos
+        href: a-propos.qmd
+  page-footer:
+    left: '<span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> · 2026 · Textes et données sous licence CC BY 4.0'
+    center:
+      - text: Méthode
+        href: methode.qmd
+      - text: Lexique
+        href: lexique.qmd
+      - text: Corrections
+        href: corrections.qmd
+      - text: Données et vie privée
+        href: donnees-vie-privee.qmd
+      - text: Mentions légales
+        href: mentions-legales.qmd
+    right:
+      - icon: rss
+        href: sujets/index.xml
+
+lang: fr-FR
+language:
+  title-block-author-single: "Par"
+  title-block-published: "Publié le"
+  appendix-attribution-cite-as: "Pour citer ce travail :"
+  appendix-attribution-bibtex: "BibTeX"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/alea.scss]
+    css: styles/fonts.css
+    include-after-body: assets/alea-js.html
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true

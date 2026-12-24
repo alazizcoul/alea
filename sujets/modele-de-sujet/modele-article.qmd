@@ -1,0 +1,18 @@
+---
+title: "Modèle d'article"
+description: "Une ou deux phrases de résumé."
+date: 2026-12-24
+categories: [Comprendre, "Pourquoi ?"]   # famille puis format : [Comprendre, "Pourquoi ?"], [Comprendre, "En chiffres"], [Tester, "Et si… ?"], [Apprendre, Leçons]
+nature: "Hypothèse"   # Observation, Hypothèse, Illustration, Estimation, Simulation ou Expérimentation
+draft: true
+---
+
+Le texte s'écrit simplement. Une ligne vide sépare deux paragraphes.
+
+## Un intertitre
+
+On peut ajouter une image, un tableau, une formule ($\bar{x} = \frac{1}{n}\sum x_i$), du code R ou Python et ses graphiques, ou une vidéo.
+
+::: {.note}
+**À retenir.** Un encadré pour la conclusion ou les limites.
+:::

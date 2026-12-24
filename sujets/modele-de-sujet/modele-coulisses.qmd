@@ -1,0 +1,15 @@
+---
+title: "Modèle de note de coulisses"
+description: "Ce qui a été fait, ce qui a été appris."
+date: 2026-12-24
+categories: [Coulisses]
+draft: true
+---
+
+**Ce qui a été fait.** Une visite, un essai de collecte, une première version du modèle.
+
+**Ce qui a été appris.** Ce qui a surpris, ce qui a changé dans la façon de mesurer.
+
+**Ce qui n'a pas marché.** Et ce qui sera fait autrement la prochaine fois.
+
+**Prochaine étape.**

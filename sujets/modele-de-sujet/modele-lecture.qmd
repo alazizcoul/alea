@@ -1,0 +1,28 @@
+---
+title: "Lecture : titre du document"
+description: "Ce que ce papier, rapport ou enquête apporte au sujet."
+date: 2026-12-24
+categories: [Sources, Lecture]
+draft: true
+---
+
+**Référence.** Auteurs, titre, année, éditeur ou revue, lien.
+**Type.** Article scientifique, rapport, enquête, données publiques…
+
+## Ce que dit le document
+
+Le propos principal, en quelques phrases, avec ses propres mots résumés.
+
+## Ce que l'on retient pour le sujet
+
+- Un résultat, un chiffre, une méthode utile.
+
+## Limites
+
+Ce que le document ne dit pas, ou ce qui ne s'applique pas tel quel ici.
+
+## Ce que cela change pour le modèle
+
+| Élément du modèle | Ce que dit le document | Utilisé comme |
+|---|---|---|
+| Hypothèse ou paramètre | Résultat ou chiffre | Valeur de départ, fourchette, ou point à vérifier |

@@ -1,0 +1,25 @@
+---
+title: "Données et vie privée"
+---
+
+::: {.note}
+**Page à relire et compléter** avant la mise en ligne. Les passages entre crochets sont à remplir.
+:::
+
+## Ce site
+
+Ce site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d'audience est ajoutée, préciser ici laquelle et ce qu'elle enregistre.]
+
+## La collecte sur le terrain
+
+- Avant toute collecte, le but de l'étude est expliqué et l'accord des participants est demandé. Chacun reste libre de participer ou d'arrêter.
+- Seules les informations utiles à la question étudiée sont relevées.
+- Les données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d'identifier personne.
+- Les entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.
+- Les données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]
+
+## Vos droits
+
+Toute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].
+
+En Côte d'Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L'autorité compétente est l'ARTCI.

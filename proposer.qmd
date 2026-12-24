@@ -1,0 +1,41 @@
+---
+title: "Proposer une situation"
+description: "Décrivez simplement une situation qui vous coûte du temps ou de l'argent."
+---
+
+Une situation, dans votre activité ou dans votre quotidien, vous coûte du temps ou de l'argent sans que la cause soit claire ? Décrivez ce que vous avez observé, avec vos mots. Il n'est pas nécessaire d'avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d'étude, menés avec ceux qui les vivent.
+
+```{=html}
+<!-- RÉGLAGE : remplacer FORMULAIRE_A_CONFIGURER par l'adresse fournie par Formspree (ex. https://formspree.io/f/abcdwxyz) -->
+<form id="form-situation" class="alea-form" action="FORMULAIRE_A_CONFIGURER" method="POST">
+  <label>Votre situation <span class="req">*</span>
+    <textarea name="situation" rows="7" required maxlength="4000" placeholder="Que se passe-t-il ? Où, à quel moment, combien de fois ? Qu'avez-vous déjà essayé ?"></textarea>
+  </label>
+  <div class="two">
+    <label>Activité ou lieu
+      <input name="activite" maxlength="120" placeholder="Boutique, atelier, transport, ménage…">
+    </label>
+    <label>Ville ou commune
+      <input name="ville" maxlength="80">
+    </label>
+  </div>
+  <label class="ck"><input type="checkbox" name="accord" required> J'accepte qu'<span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> utilise ce récit, pour choisir et préparer ses sujets d'étude. <span class="req">*</span></label>
+  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p><button type="submit" class="btn-alea">Envoyer</button></p>
+  <p id="form-msg" role="status" class="form-msg"></p>
+</form>
+<p class="small-note">Le formulaire ne demande ni nom ni contact : votre récit reste anonyme. N'y indiquez pas d'informations permettant de vous identifier. Voir <a href="donnees-vie-privee.html">Données et vie privée</a>.</p>
+<script>
+(()=>{const f=document.getElementById('form-situation'),m=document.getElementById('form-msg');if(!f)return;
+const ready=/^https:\/\//.test(f.getAttribute('action'));
+if(!ready){m.textContent="Le formulaire sera actif très bientôt.";f.querySelector('button').disabled=true;}
+f.addEventListener('submit',async e=>{e.preventDefault();if(!ready)return;const b=f.querySelector('button');b.disabled=true;m.textContent='Envoi…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(r.ok){f.reset();m.textContent="Merci. Votre situation a bien été reçue.";}else{m.textContent="L'envoi n'a pas abouti. Réessayez dans un moment.";}}
+catch(err){m.textContent="Pas de connexion. Réessayez dans un moment.";}b.disabled=false});})();
+</script>
+```
+
+## Collaborer
+
+Vous souhaitez ouvrir un terrain d'étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à <span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> ([contact](a-propos.qmd#contact)).

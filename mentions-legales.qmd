@@ -1,0 +1,15 @@
+---
+title: "Mentions légales"
+---
+
+::: {.note}
+**Page à compléter** avant la mise en ligne.
+:::
+
+**Publication.** <span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span>, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N'golo. Contact : [adresse de contact].
+
+**Hébergement.** GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
+
+**Licence.** Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr) : vous pouvez les reprendre et les adapter, à condition de citer <span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> et de donner le lien vers la source. Le code des simulations est sous licence [MIT](https://opensource.org/license/mit).
+
+**Responsabilité.** Les analyses publiées reflètent l'état des données et des modèles au moment de la publication, avec leurs limites. Voir la page [Corrections](corrections.qmd).

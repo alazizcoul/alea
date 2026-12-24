@@ -1,0 +1,16 @@
+---
+title: "Corrections"
+description: "Quand une erreur est trouvée, elle est corrigée et signalée."
+---
+
+Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c'est le cas :
+
+1. l'erreur est corrigée dans l'article ;
+2. une note en bas de l'article indique la date, ce qui a changé et pourquoi ;
+3. si la correction change la conclusion, elle est aussi signalée ci-dessous.
+
+Vous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l'article et le passage.
+
+## Corrections publiées
+
+Aucune pour le moment.

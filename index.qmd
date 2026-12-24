@@ -1,0 +1,51 @@
+---
+page-layout: full
+title-block-style: none
+body-classes: accueil
+description: "Comprendre le quotidien, puis faire mieux. Aléa explore des phénomènes économiques ordinaires par l'observation, la mesure et la simulation."
+listing:
+  id: derniers-sujets
+  contents: "sujets/*/index.qmd"
+  type: grid
+  sort: "date desc"
+  max-items: 6
+  fields: [title, description, categories]
+  grid-columns: 3
+pagetitle: "Aléa - l’économie du quotidien"
+---
+
+```{=html}
+<section class="band dark full"><div class="inner hero">
+<div>
+<p class="devise">Pourquoi&nbsp;? Et si…&nbsp;?</p>
+<h1>Comprendre le quotidien, puis faire mieux</h1>
+<p>Pourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres&nbsp;? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin&nbsp;?</p>
+<p><span class="marque" title="Aléa"><span class="m-al">Al</span><span class="m-e">e<i aria-hidden="true"></i></span>a</span> part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.</p>
+<p><a class="btn-alea" href="proposer.html">Proposer une situation</a><a class="btn-alea ghost" href="sujets/index.html">Voir les sujets</a></p>
+</div>
+<div aria-hidden="true"><canvas id="galton"></canvas></div>
+</div></section>
+
+
+```
+
+::: {.band .full}
+::: {.inner}
+## Les sujets en cours
+
+::: {#derniers-sujets}
+:::
+
+[Tous les sujets →](sujets/index.qmd)
+:::
+:::
+
+
+
+```{=html}
+<section class="band panel full"><div class="inner">
+<h2>Proposer une situation</h2>
+<p class="lead">Une situation, dans votre activité ou dans votre quotidien, vous coûte du temps ou de l'argent sans que la cause soit claire&nbsp;? Décrivez-la simplement : il n'est pas nécessaire d'avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d'étude, menés avec ceux qui les vivent.</p>
+<p><a class="btn-alea" href="proposer.html">Proposer une situation</a></p>
+</div></section>
+```

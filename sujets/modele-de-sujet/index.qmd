@@ -1,0 +1,113 @@
+---
+title: "Modèle de sujet"
+description: "Le constat de départ, en une phrase."
+date: 2026-12-24
+categories: [Thème]           # thèmes libres, ex. [Transport, Prix]
+body-classes: sujet-hub
+citation: false
+statut: "En préparation"      # En préparation, En cours ou Publié
+draft: true
+listing:
+  - id: sources
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Sources"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, description]
+    field-display-names: {date: "Date", title: "Source", categories: "Type", description: "Ce qu'elle apporte"}
+  - id: publications
+    contents: ["*.qmd", "!index.qmd"]
+    exclude: {categories: ["Sources", "Coulisses"]}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, nature, description]
+    field-display-names: {date: "Date", title: "Publication", categories: "Type", nature: "Nature", description: "En bref"}
+  - id: coulisses
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Coulisses"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date desc"
+    fields: [date, title, description]
+    field-display-names: {date: "Date", title: "Note", description: "En bref"}
+---
+
+## Constat
+
+::: {.fiche-q}
+Le constat de départ, en une phrase.
+:::
+
+[Statut : {{< meta statut >}}]{.statut}
+
+::: {.cas}
+**Le cas étudié**
+
+- **Lieu :** …
+- **Activité :** …
+- **Avec :** …
+- **Durée :** …
+:::
+
+Un court paragraphe qui décrit la situation.
+
+## Problèmes
+
+- Ce que la situation coûte, et à qui.
+- …
+
+## Acteurs
+
+Une carte : qui intervient et ce qui circule entre eux (voir `assets/img/acteurs-petite-monnaie.svg` comme exemple), puis le détail dans un tableau.
+
+| Acteur | Rôle | Ce qui est en jeu pour lui |
+|---|---|---|
+| … | … | … |
+
+## Questions à explorer
+
+| | Question | Où en est-on |
+|---|---|---|
+| 1 | Première question… | [analyse publiée](modele-article.qmd) |
+
+## Démonstration
+
+Ce qui fait comprendre le mécanisme, sous la forme qui convient au sujet : un exemple chiffré, un petit récit, une scène observée, un schéma, une photo commentée, un jeu de rôle, une comparaison… Varier d'un sujet à l'autre.
+
+## Vidéo
+
+La démonstration animée : le mécanisme, les simulations et, si utile, quelques extraits des coulisses.
+
+{{</* video https://www.youtube.com/watch?v=IDENTIFIANT */>}}
+
+## Ce qu'on en tire
+
+Les réponses aux questions, avec leurs limites : ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs. Se remplit au fil des publications.
+
+## Les publications
+
+::: {#publications}
+:::
+
+## Sur quoi cela repose
+
+Documents marqués `[Sources, Entretien]` ou `[Sources, Lecture]`.
+
+::: {#sources}
+:::
+
+## Partenaires
+
+- **Nom** : rôle.
+
+## Coulisses
+
+Documents marqués `[Coulisses]`.
+
+::: {#coulisses}
+:::

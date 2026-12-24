@@ -1,0 +1,49 @@
+---
+title: "Lexique"
+description: "Les mots d'Aléa, expliqués simplement."
+---
+
+**Aléa**
+: Ce qui dépend du hasard et ne peut pas être prévu avec certitude : l'heure d'arrivée d'un client, la durée d'une tâche, une panne.
+
+**Distribution**
+: La façon dont les valeurs possibles d'une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.
+
+**Loi normale**
+: Une distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s'additionnent, comme dans la planche de Galton de l'accueil.
+
+**Planche de Galton**
+: Un dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.
+
+**Moyenne et médiane**
+: La moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.
+
+**Échantillon**
+: Une partie des situations observées, choisie pour renseigner sur l'ensemble.
+
+**Modèle**
+: Une représentation simplifiée d'un fonctionnement réel, qui garde l'essentiel pour répondre à une question.
+
+**Simulation**
+: Faire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.
+
+**Méthode de Monte-Carlo**
+: Une simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.
+
+**Événements discrets**
+: Une façon de simuler où l'on suit une suite d'événements précis : une arrivée, le début d'un service, une fin de service.
+
+**File d'attente**
+: Des personnes ou des objets qui attendent d'être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.
+
+**Processus de Poisson**
+: Un modèle d'arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.
+
+**Loi exponentielle**
+: La distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.
+
+**Fourchette**
+: L'intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.
+
+**Scénario**
+: Une façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C'est l'objet de la série « Et si… ? ».

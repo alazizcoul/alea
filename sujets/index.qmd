@@ -1,0 +1,45 @@
+---
+title: "Les sujets"
+description: "Chaque sujet suit le plus souvent un cas précis, et rassemble tout ce qui est produit autour : articles, vidéos, données, partenaires."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  sort: "date desc"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  fields: [title, description, categories, date]
+  feed: true
+  grid-columns: 3
+---
+
+```{=html}
+<div class="themes" id="themes" aria-label="Thèmes">
+  <p class="themes-t">Thèmes</p>
+  <div class="themes-l" id="themes-l"></div>
+  <p class="themes-vide" id="themes-vide" hidden>Aucun sujet dans ce thème pour le moment. Une situation vous vient à l'esprit ? <a href="../proposer.html">Proposez-la</a>.</p>
+</div>
+<script>
+(function(){
+const TH=["Monnaie", "Paiement", "Prix", "Épargne", "Crédit", "Assurance", "Commerce", "Marchés", "Consommation", "Transport", "Logistique", "Files d'attente", "Alimentation", "Agriculture", "Transformation", "Artisanat", "Énergie", "Eau", "Logement", "Ville", "Santé", "Éducation", "Emploi", "Ménages", "Entreprises", "Informel", "Numérique", "Environnement", "Déchets", "Temps"];
+function cats(el){try{return decodeURIComponent(atob(el.dataset.categories||'')).split(',').map(s=>s.trim()).filter(Boolean)}catch(e){return []}}
+function init(){
+  const items=[...document.querySelectorAll('[data-categories]')];
+  const L=document.getElementById('themes-l'),V=document.getElementById('themes-vide');if(!L)return;
+  const count={};items.forEach(it=>cats(it).forEach(c=>count[c]=(count[c]||0)+1));
+  const all=[...TH,...Object.keys(count).filter(c=>!TH.includes(c))];
+  function chip(label,n,key){const b=document.createElement('button');b.type='button';b.className='theme'+(n?'':' zero');b.dataset.k=key;b.innerHTML=label+' <span>'+n+'</span>';L.appendChild(b);return b}
+  chip('Tous',items.length,'');
+  all.forEach(c=>chip(c,count[c]||0,c));
+  function pick(k){L.querySelectorAll('.theme').forEach(b=>b.classList.toggle('active',b.dataset.k===k));
+    let shown=0;items.forEach(it=>{const ok=!k||cats(it).includes(k);it.style.display=ok?'':'none';if(ok)shown++});
+    V.hidden=shown>0;
+    history.replaceState(null,'',k?'#theme='+encodeURIComponent(k):location.pathname)}
+  L.addEventListener('click',e=>{const b=e.target.closest('.theme');if(b)pick(b.dataset.k)});
+  const h=decodeURIComponent((location.hash.match(/theme=([^&]+)/)||[])[1]||'');pick(h);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+```

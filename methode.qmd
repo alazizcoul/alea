@@ -1,0 +1,65 @@
+---
+title: "Comment on travaille"
+description: "La même démarche, quel que soit le sujet."
+---
+
+1. **Observer.** Regarder sur place comment les choses se passent, avant toute mesure.
+2. **Mesurer.** Collecter des données selon un plan écrit, sur des cycles complets.
+3. **Modéliser.** Reproduire le fonctionnement observé, avec ses aléas.
+4. **Simuler.** Tester d'autres façons de faire et comparer leurs résultats.
+5. **Vérifier.** Confronter le modèle au réel et en discuter avec les gens du métier.
+
+## D'où partent les sujets
+
+De tout : une scène observée, un papier de recherche, un rapport, une enquête existante, une situation proposée par un lecteur. Le point de départ change, la démarche reste la même.
+
+## Le plus souvent, une étude de cas
+
+Plutôt qu'une question posée en général, on suit un cas précis : une gare, un atelier, une boutique, avec les personnes qui y travaillent. Le cas rend le sujet concret et permet de mesurer finement. Le récit peut aussi rester vivant, et parfois amusant : le quotidien ne manque pas de scènes.
+
+Chaque sujet a sa particularité, et la façon de le montrer aussi : un exemple chiffré, un récit, une scène, un schéma, une photo commentée. La forme change d'un sujet à l'autre.
+
+Un cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs, à vérifier.
+
+## Les sources
+
+- **Entretiens.** Semi-directifs, menés avec ceux qui vivent la situation. Ils sont retranscrits, et les passages importants sont publiés, sans nom.
+- **Lectures.** Articles scientifiques, rapports, enquêtes et données publiques, résumés avec leurs limites.
+- **Observations et mesures** sur le terrain.
+
+## Les familles de publications
+
+- **Sources** : entretiens, lectures, observations de terrain.
+- **Comprendre** : analyses (« Pourquoi ? ») et chiffres commentés (« En chiffres »).
+- **Tester** : simulations de scénarios (« Et si… ? »).
+- **Apprendre** : leçons d'économie à partir des cas étudiés.
+- **Coulisses** : le travail en cours, ce qui marche et ce qui ne marche pas.
+
+Chaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, ce qu'on en tire. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses.
+
+## La nature de ce qui est publié
+
+Chaque publication indique la nature de ce qu'elle avance.
+
+| Nature | Ce que cela veut dire |
+|---|---|
+| Observation | Ce qui a été constaté sur le terrain. |
+| Hypothèse | Ce qui reste à vérifier. |
+| Illustration | Un exemple pour faire comprendre, avec des chiffres choisis. |
+| Estimation | Une valeur calculée à partir de données. |
+| Simulation | Un résultat qui dépend des hypothèses du modèle. |
+| Expérimentation | Une intervention réellement essayée sur le terrain. |
+
+Un sujet peut conclure qu'aucune des solutions envisagées ne vaut mieux que la situation actuelle. C'est aussi un résultat.
+
+## On retrace tout
+
+Chaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu'à ce qui l'a nourrie.
+
+## La collecte
+
+Avant toute collecte ou tout entretien, le but est expliqué et l'accord demandé, y compris pour l'enregistrement et la publication d'extraits. Chacun reste libre de participer. Les extraits publiés et les résultats ne permettent d'identifier personne.
+
+## Ce qui est publié
+
+Avec chaque résultat : le modèle, les données qui peuvent l'être, et ce qu'ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d'une entreprise ou d'un atelier et tout ce qui pourrait permettre de reconnaître quelqu'un ne sont pas publiés.
