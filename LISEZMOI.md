@@ -29,10 +29,9 @@ Chaque article affiche automatiquement « Pour citer ce travail » et sa licence
 
 ## Activer le formulaire « Proposer une situation »
 
-1. Créer un compte gratuit sur formspree.io avec l'e-mail d'Aléa.
-2. Créer un formulaire : Formspree donne une adresse du type `https://formspree.io/f/abcdwxyz`.
-3. Dans `proposer.qmd`, remplacer `FORMULAIRE_A_CONFIGURER` par cette adresse.
-4. Les récits arrivent alors par e-mail (50 par mois dans l'offre gratuite).
+1. Sur web3forms.com, entrer l'e-mail qui doit recevoir les récits : une clé d'accès arrive par e-mail (pas de compte à créer).
+2. Dans `proposer.qmd`, remplacer les deux `CLE_WEB3FORMS` par cette clé.
+3. Les récits arrivent alors par e-mail.
 
 ## Ajouter un sujet
 

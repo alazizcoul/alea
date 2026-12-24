@@ -10,6 +10,10 @@ title: "Données et vie privée"
 
 Ce site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d'audience est ajoutée, préciser ici laquelle et ce qu'elle enregistre.]
 
+## Le formulaire « Proposer une situation »
+
+Le formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d'étude, et ne sont jamais publiés tels quels.
+
 ## La collecte sur le terrain
 
 - Avant toute collecte, le but de l'étude est expliqué et l'accord des participants est demandé. Chacun reste libre de participer ou d'arrêter.
