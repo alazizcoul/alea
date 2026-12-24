@@ -19,7 +19,7 @@
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>L’atelier d’attiéké peut-il produire plus sans acheter de machine ?</title>
+  <title>L’usine d’attiéké peut-elle produire plus sans acheter de machine ?</title>
   <dc:creator>Aléa </dc:creator>
   <link>https://alazizcoul.github.io/alea/sujets/attieke/</link>
   <description><![CDATA[ 
@@ -30,7 +30,7 @@
 <section id="constat" class="level2">
 <h2 class="anchored" data-anchor-id="constat">Constat</h2>
 <div class="fiche-q">
-<p>À l’atelier d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?</p>
+<p>À l’usine d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?</p>
 </div>
 <p><span class="statut">Statut : En préparation</span></p>
 <div class="cas">
@@ -86,7 +86,7 @@
 </tr>
 <tr class="even">
 <td>Prestataire de broyage</td>
-<td>Broie le manioc, parfois pour plusieurs ateliers.</td>
+<td>Broie le manioc, parfois pour plusieurs usines.</td>
 <td>Occupation de sa machine.</td>
 </tr>
 <tr class="odd">
@@ -135,7 +135,7 @@
 </tr>
 <tr class="odd">
 <td>5</td>
-<td>Si l’atelier pouvait faire une seule petite dépense, laquelle rapporterait le plus ?</td>
+<td>Si l’usine pouvait faire une seule petite dépense, laquelle rapporterait le plus ?</td>
 <td>à venir</td>
 </tr>
 </tbody>
@@ -144,9 +144,9 @@
 </section>
 <section id="démonstration" class="level2">
 <h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
-<p>Imaginons un atelier où l’épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.</p>
-<p>L’atelier ne produira jamais plus de 60 kg par heure : c’est le rythme de la cuisson, l’étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s’abîme.</p>
-<p>Améliorer un atelier, ce n’est donc pas accélérer partout. C’est trouver l’étape qui limite, et organiser le reste autour d’elle. Dans la réalité, cette étape peut changer d’un jour à l’autre, avec les livraisons, les pannes ou les absences : c’est là que la simulation devient utile.</p>
+<p>Imaginons une usine où l’épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.</p>
+<p>L’usine ne produira jamais plus de 60 kg par heure : c’est le rythme de la cuisson, l’étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s’abîme.</p>
+<p>Améliorer une usine, ce n’est donc pas accélérer partout. C’est trouver l’étape qui limite, et organiser le reste autour d’elle. Dans la réalité, cette étape peut changer d’un jour à l’autre, avec les livraisons, les pannes ou les absences : c’est là que la simulation devient utile.</p>
 <div class="note">
 <p><strong>Illustration.</strong> Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.</p>
 </div>
@@ -159,7 +159,7 @@
 </section>
 <section id="ce-quon-en-tire" class="level2">
 <h2 class="anchored" data-anchor-id="ce-quon-en-tire">Ce qu’on en tire</h2>
-<p>Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l’atelier étudié et ce qui pourrait valoir pour d’autres ateliers.</p>
+<p>Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l’usine étudiée et ce qui pourrait valoir pour d’autres usines.</p>
 </section>
 <section id="les-publications" class="level2">
 <h2 class="anchored" data-anchor-id="les-publications">Les publications</h2>
@@ -201,7 +201,7 @@
 </section>
 <section id="partenaires" class="level2">
 <h2 class="anchored" data-anchor-id="partenaires">Partenaires</h2>
-<p>Les ateliers, transformatrices et coopératives qui accepteront d’ouvrir leurs portes le temps de quelques journées d’observation sont les bienvenus. <a href="../../proposer.html">Proposer de participer</a>.</p>
+<p>Les usines, transformatrices et coopératives qui accepteront d’ouvrir leurs portes le temps de quelques journées d’observation sont les bienvenus. <a href="../../proposer.html">Proposer de participer</a>.</p>
 </section>
 <section id="coulisses" class="level2">
 <h2 class="anchored" data-anchor-id="coulisses">Coulisses</h2>
@@ -530,7 +530,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114424992" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114494958" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="384" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -549,7 +549,7 @@ En bref
 
 </tr>
 
-<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114424993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
+<tr data-index="1" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114494958" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="713" data-listing-title-sort="Et si chaque gare avait un guichet de monnaie ?" data-listing-filename-sort="et-si-guichets.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -619,7 +619,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114424993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798114494958" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
