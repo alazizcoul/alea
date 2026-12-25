@@ -56,14 +56,17 @@ listing:
 - **Durée :** quelques journées complètes d'observation, à venir.
 :::
 
-Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l'attiéké passe par une longue chaîne d'étapes. Chacune a son rythme, et le manioc qui attend s'abîme.
+Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l'attiéké passe par une longue chaîne d'étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s'abîme.
+
+Deux façons de s'organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d'autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus ?
 
 ## Problèmes
 
 - Des lots attendent devant certaines étapes, pendant que d'autres postes restent inoccupés.
+- Quand plusieurs lots sortent de fermentation en même temps, le second jour s'embouteille : presses saturées le matin, foyers à vide, cuisson repoussée.
 - Le manioc s'abîme vite après la récolte : chaque heure d'attente peut se traduire en pertes.
 - La production varie d'un jour à l'autre, selon les arrivées de manioc, les pannes ou les coupures d'électricité.
-- On ne sait pas toujours quelle étape limite vraiment la production, ni quel investissement rapporterait le plus.
+- Le séchage dépend du soleil, et l'attiéké frais ne se garde que quelques jours : on ne peut ni stocker longtemps en amont, ni produire trop en avance.
 
 ## Acteurs
 
@@ -79,21 +82,23 @@ listing:
 
 | | Question | Où en est-on |
 |---|---|---|
-| 1 | Quelle étape limite la production, et change-t-elle d'un jour à l'autre ? | à venir |
-| 2 | Où se forme l'attente, et combien coûte-t-elle en pertes et en heures de travail ? | à venir |
-| 3 | Comment l'irrégularité des livraisons de manioc pèse-t-elle sur la production ? | à venir |
-| 4 | Que gagne-t-on en réorganisant seulement : ordre des lots, horaires, répartition des tâches ? | à venir |
-| 5 | Si l'usine pouvait faire une seule petite dépense, laquelle rapporterait le plus ? | à venir |
+| 1 | Chacune son lot, ou chacune son poste : quelle organisation tient le mieux face aux imprévus ? | à venir |
+| 2 | Où et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ? | à venir |
+| 3 | Vaut-il mieux lancer tout le manioc d'un coup, ou échelonner les lots dans la journée ? | à venir |
+| 4 | Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ? | à venir |
+| 5 | Une deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l'embouteillage ? | à venir |
 
 D'autres questions pourront s'ajouter en chemin.
 
 ## Démonstration
 
-Imaginons une usine où l'épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.
+Un après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l'aube, les trois sont prêts en même temps.
 
-L'usine ne produira jamais plus de 60 kg par heure : c'est le rythme de la cuisson, l'étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s'abîme.
+Il n'y a qu'une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n'ont rien à cuire avant le milieu de la matinée, puis tout arrive d'un coup, quand le soleil est déjà haut pour le séchage. Le dernier lot est cuit en fin de journée, et une partie de la commande part en retard.
 
-Améliorer une usine, ce n'est donc pas accélérer partout. C'est trouver l'étape qui limite, et organiser le reste autour d'elle. Dans la réalité, cette étape peut changer d'un jour à l'autre, avec les livraisons, les pannes ou les absences : c'est là que la simulation devient utile.
+Si les mêmes lots avaient été broyés à deux heures d'intervalle, ils seraient sortis de fermentation l'un après l'autre. La presse aurait tourné sans arrêt, la cuisson aurait commencé plus tôt, et la journée se serait terminée avant la nuit. Même manioc, mêmes femmes, mêmes machines : seule l'heure de lancement a changé.
+
+Dans la réalité, les livraisons, les durées de fermentation et les absences varient d'un jour à l'autre. Trouver la bonne organisation demande alors de rejouer des centaines de journées : c'est le rôle de la simulation.
 
 ::: {.note}
 **Illustration.** Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.
@@ -107,17 +112,19 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Et si… ? {#et-si .te}
 
-Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement. Chaque scénario sera simulé avec le modèle type [La chaîne d'atelier](../../modeles/chaine-atelier.qmd), sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
+Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario sera simulé avec le modèle type [La chaîne d'atelier](../../modeles/chaine-atelier.qmd), sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|
-| S1 | Des bras là où ça bloque | Une partie des transformatrices rejoint l'étape la plus lente aux heures chargées. | à simuler |
-| S2 | Des horaires décalés | L'étape la plus lente commence plus tôt que les autres. | à simuler |
-| S3 | Des lots plus petits | Le manioc avance par petites quantités, sans attendre un gros lot. | à simuler |
-| S4 | Des livraisons plus régulières | Le manioc arrive en petites quantités tout au long de la semaine. | à simuler |
-| S5 | Une deuxième broyeuse | L'achat qui paraît évident, pour vérifier s'il sert vraiment. | à simuler |
+| S1 | Chacune son lot | Chaque transformatrice traite son lot du début à la fin, comme dans les coopératives. | à simuler |
+| S2 | Chacune son poste | Le travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson… | à simuler |
+| S3 | Des postes et des polyvalentes | Postes fixes, plus deux ou trois personnes qui vont là où la file s'allonge. | à simuler |
+| S4 | Des lots échelonnés | Le manioc est broyé par petits lots, à intervalles réguliers, au lieu de tout lancer à l'arrivée du camion. | à simuler |
+| S5 | Une deuxième broyeuse | L'achat qui paraît évident, pour voir s'il aide ou s'il déplace l'embouteillage. | à simuler |
 
-On comparera, pour chacun : la production par jour, le manioc perdu, l'attente devant chaque étape, l'occupation des machines et des personnes, et le coût.
+Chaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), sur des centaines de journées où les livraisons, les durées et les absences varient.
+
+On comparera, pour chacun : la production par semaine, le manioc perdu, l'attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard.
 
 ## Ce qu'on en tire
 

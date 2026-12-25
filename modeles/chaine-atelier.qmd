@@ -1,55 +1,93 @@
 ---
 title: "La chaîne d'atelier"
-description: "Une suite d'étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque."
+description: "Une suite d'étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s'organiser face aux imprévus."
 statut: "En construction"
 sujets: "Usine d'attiéké"
-version: "0.1"
+version: "0.2"
 ---
 
 ::: {.cas}
 **Fiche du modèle**
 
 - **Version :** {{< meta version >}} · {{< meta statut >}}
-- **Type :** simulation à événements discrets (files d'attente en série)
-- **Outils :** prototype en Python (SimPy) ; animation dans AnyLogic
-- **Sujets :** [l'usine d'attiéké](../sujets/attieke/index.qmd)
+- **Type :** simulation à événements discrets (files d'attente en série, ressources partagées, fenêtres horaires)
+- **Outil :** AnyLogic (bibliothèque *Process Modeling*)
+- **Sujet :** [l'usine d'attiéké](../sujets/attieke/index.qmd)
 :::
 
-## Ce que le modèle représente
+## La question
 
-Une petite unité de production : des lots arrivent, passent par une suite d'étapes, et attendent quand l'étape suivante est occupée. Le modèle montre où se forme l'attente, ce qu'elle coûte, et ce qui la réduit.
+Chacune son lot, ou chacune son poste : quelle organisation du travail, et quel rythme de lancement des lots, tiennent le mieux face aux imprévus ? On ne cherche pas l'étape la plus lente, qu'un calcul simple suffit à trouver. On cherche comment l'unité fonctionne au fil des jours, quand les livraisons, les durées et les présences varient.
+
+## Le cycle représenté
+
+Un cycle transforme une livraison de manioc en attiéké, sur deux jours.
+
+| Jour | Étapes | Contrainte de temps |
+|---|---|---|
+| Jour 1 | Réception, épluchage, lavage, broyage avec le ferment | Le manioc doit être transformé dans les 48 h après la récolte |
+| Nuit | Fermentation | Durée minimale avant de pouvoir presser |
+| Jour 2 | Pressage, émottage, semoule, séchage, tamisage, vannage, cuisson | Le séchage se fait au soleil, de jour seulement |
+| Ensuite | Ensachage, vente | L'attiéké frais ne se garde que quelques jours ; on travaille à la commande |
 
 ## Les éléments
 
-| Élément | Pour l'usine d'attiéké |
+| Élément | Dans le modèle |
 |---|---|
-| Étapes | Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson, ensachage |
-| Lots | Lots de manioc, qui s'abîment s'ils attendent trop |
-| Ressources | Machines (broyeuse, presse, foyers) et transformatrices |
-| Aléa | Livraisons de manioc, durées de traitement, pannes, absences, coupures d'électricité |
-| Règles | Ordre de passage des lots, taille des lots, horaires, répartition du personnel |
+| Lots | Une livraison est découpée en lots ; chaque lot avance d'étape en étape |
+| Personnes | Les transformatrices, avec leurs horaires et leurs absences |
+| Machines | La râpeuse (souvent celle d'un prestataire), les presses |
+| Équipements | Bassines de fermentation, bâches de séchage, foyers et couscoussiers |
+| Aléa | Jour et quantité des livraisons, durées de chaque étape, durée de fermentation, absences, pannes, commandes |
+
+## Les règles comparées
+
+**L'organisation du travail**
+
+1. **Chacune son lot** : une transformatrice prend un lot et le suit de l'épluchage à la cuisson ; seules les machines sont partagées.
+2. **Chacune son poste** : chaque transformatrice reste à son poste ; les lots passent de poste en poste.
+3. **Postes et polyvalentes** : postes fixes, plus quelques personnes qui rejoignent la file la plus longue.
+
+**Le lancement des lots**
+
+- **Tout d'un coup** : tout le manioc est épluché et broyé dès l'arrivée de la livraison.
+- **Échelonné** : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.
 
 ## Les paramètres
 
-| Paramètre | Loi envisagée | Valeur |
+Les premières valeurs viennent des rapports publiés. Elles servent à construire et à tester le modèle, et seront remplacées par des mesures de terrain.
+
+| Paramètre | Valeur de départ | Source |
 |---|---|---|
-| Livraisons de manioc | Quantités et jours d'arrivée aléatoires | à estimer |
-| Durée de chaque étape | Loi triangulaire (minimum, habituel, maximum) | à estimer |
-| Durée de fermentation | Plage fixe | à estimer |
-| Pannes et coupures | Fréquence et durée | à estimer |
-| Personnel par étape | Fixe, varié d'un scénario à l'autre | à fixer |
-| Dégradation du manioc | Perte selon le temps d'attente | à estimer |
+| Quantité par cycle | Environ 2 à 2,2 t de racines pour environ 1 t d'attiéké | VCA4D 2017, p. 45-46 |
+| Délai racines | Transformation dans les 48 h après la récolte | IITA 2019, p. 14-15 ; VCA4D 2017, p. 35 |
+| Épluchage manuel | Environ 25 kg par personne et par heure | IITA 2019, p. 24 |
+| Râpeuse mécanique | 1 t/h ou plus | IITA 2019, p. 26 |
+| Fermentation | De 12 h à 2 jours selon les unités | IITA 2019, p. 26 ; RTBfoods 2018, p. 22 |
+| Cuisson | Fournées d'environ 20 kg, 35 min chacune | IITA 2019, p. 28-29 |
+| Conservation de l'attiéké frais | Environ 3 à 4 jours | VCA4D 2017, p. 38 ; IITA 2019, p. 30 |
+| Pressage, semoule, séchage, tamisage | à mesurer | — |
+| Effectif | 8 à 10 membres en coopérative ; 10 à 20 en petite unité entrepreneuriale | VCA4D 2017, p. 44-45 |
+
+Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maximum) plutôt que par une seule valeur.
 
 ## Ce que le modèle mesure
 
-- la production par jour ;
+- la production par semaine ;
 - le manioc perdu ;
-- l'attente devant chaque étape ;
-- l'occupation des machines et des personnes ;
-- le coût de chaque scénario.
+- l'attente avant le pressage et avant la cuisson ;
+- le temps où les transformatrices restent sans rien faire ;
+- les commandes livrées en retard ;
+- la durée d'un cycle, de la livraison à la vente.
 
 ## Hypothèses et limites
 
-- Les étapes sont décrites une par une ; leur durée réelle sera mesurée sur place.
-- Le modèle ne traite pas la qualité de l'attiéké, seulement les quantités et les temps.
-- Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.
+- Le modèle traite les quantités et les temps, pas la qualité de l'attiéké.
+- Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l'usine étudiée.
+- Tant que le modèle n'est pas calibré, ses résultats restent des illustrations.
+
+## Sources
+
+- Alamu E.O. et al. (2019). *Report on the Status of Attiéké Production in Côte d'Ivoire*. IITA. [PDF](https://core.ac.uk/download/333541403.pdf)
+- Mendez del Villar P. et al. (2017). *Analyse de la chaîne de valeur du manioc en Côte d'Ivoire*. VCA4D, Union européenne. [PDF](https://capacity4dev.europa.eu/media/95193/download/2ac6d274-049d-4f52-a837-a2ab8ead44a9_en)
+- Ebah Djedji B.C. et al. (2018). *Attiéké in Côte d'Ivoire*. Rapport RTBfoods. [PDF](https://mel.cgiar.org/reporting/download/report_file_id/13319)
