@@ -88,10 +88,14 @@ Les premières valeurs viennent des rapports publiés. Elles servent à construi
 | Délai racines | Transformation dans les 48 h après la récolte | IITA 2019, p. 14-15 ; VCA4D 2017, p. 35 |
 | Épluchage manuel | Environ 25 kg par personne et par heure | IITA 2019, p. 24 |
 | Râpeuse mécanique | 1 t/h ou plus | IITA 2019, p. 26 |
-| Fermentation | De 12 h à 2 jours selon les unités | IITA 2019, p. 26 ; RTBfoods 2018, p. 22 |
-| Cuisson | Fournées d'environ 20 kg, 35 min chacune | IITA 2019, p. 28-29 |
+| Fermentation | 12 à 15 h en moyenne (attiéké traditionnel) ; jusqu'à 6 h pour le garba ; jusqu'à 2 jours ou plus selon les groupes | Assanvo et al. 2019, p. 1115-1116 ; IITA 2019, p. 26 ; RTBfoods 2018, p. 22 |
+| Pressage | 1 à 3 h à la presse à vis | Assanvo et al. 2019, p. 1116 |
+| Séchage | Environ 1 h au soleil ; par temps de pluie, près du feu de cuisson | Assanvo et al. 2019, p. 1117 |
+| Cuisson | Fournées d'environ 20 kg, 20 à 35 min chacune | IITA 2019, p. 28-29 ; Assanvo et al. 2019, p. 1117 |
 | Conservation de l'attiéké frais | Environ 3 à 4 jours | VCA4D 2017, p. 38 ; IITA 2019, p. 30 |
-| Pressage, semoule, séchage, tamisage | à mesurer | — |
+| Semoule (granulation), tamisage, vannage | à mesurer | — |
+| Rendement | Environ 32 à 38 % d'attiéké par rapport au manioc frais selon le type (enquête) ; environ 50 % selon VCA4D : à vérifier | Assanvo et al. 2019, p. 1126 ; VCA4D 2017, p. 38 |
+| Production d'une transformatrice | Environ 30 kg d'attiéké par jour (60 kg pour le garba) | Assanvo et al. 2019, p. 1123-1124 |
 | Effectif | 8 à 10 membres en coopérative ; 10 à 20 en petite unité entrepreneuriale | VCA4D 2017, p. 44-45 |
 
 Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maximum) plutôt que par une seule valeur.
@@ -117,3 +121,4 @@ Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maxim
 - Alamu E.O. et al. (2019). *Report on the Status of Attiéké Production in Côte d'Ivoire*. IITA. [PDF](https://core.ac.uk/download/333541403.pdf)
 - Mendez del Villar P. et al. (2017). *Analyse de la chaîne de valeur du manioc en Côte d'Ivoire*. VCA4D, Union européenne. [PDF](https://capacity4dev.europa.eu/media/95193/download/2ac6d274-049d-4f52-a837-a2ab8ead44a9_en)
 - Ebah Djedji B.C. et al. (2018). *Attiéké in Côte d'Ivoire*. Rapport RTBfoods. [PDF](https://mel.cgiar.org/reporting/download/report_file_id/13319)
+- Assanvo J.B., Agbo G.N., Coulin P., Heuberger C. et Farah Z. (2019). Étude comparative de trois types d'attiéké traditionnels et d'un type commercial (garba). *International Journal of Innovation and Applied Studies*, 26(4), 1108-1133. [PDF](https://issr-journals.org/links/papers.php?application=pdf&article=IJIAS-19-001-03&journal=ijias)
