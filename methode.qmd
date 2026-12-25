@@ -52,6 +52,29 @@ Chaque publication indique la nature de ce qu'elle avance.
 
 Un sujet peut conclure qu'aucune des solutions envisagées ne vaut mieux que la situation actuelle. C'est aussi un résultat.
 
+## Construire un modèle à partir de données publiées
+
+Un modèle n'a pas besoin qu'une simulation existe déjà. Il lui faut une structure et des chiffres. Une étude qui décrit un processus et le mesure (un rapport technique, une thèse, une étude de temps d'attente, un chronométrage) peut servir de matière première, même si elle a été faite ailleurs ou à une autre époque. Le modèle est ensuite adapté au contexte étudié, et ce qui change devient un scénario.
+
+| Ce que demande un modèle | Exemples | Où le trouver |
+|---|---|---|
+| La structure : les étapes, leur ordre, qui fait quoi | Le parcours d'un patient, les étapes de fabrication | Rapports techniques, thèses, guides de procédure |
+| Les arrivées : combien, à quel rythme, selon l'heure | Clients par heure, livraisons par semaine | Études de temps d'attente, registres, comptages publiés |
+| Les durées et leur variabilité | Minutes par consultation, heures de fermentation | Études de temps et de mouvements, chronométrages |
+| Les capacités | Personnes, machines, guichets, places | Rapports d'activité, fiches de projet, annuaires statistiques |
+| Les règles | Priorités, horaires, conditions de départ | Études sociologiques, règlements, reportages |
+| Des résultats observés, pour vérifier le modèle | Attente moyenne, production par jour | La même étude ou une autre |
+
+Quelques règles accompagnent cette démarche :
+
+- vérifier que les unités et les définitions concordent d'une source à l'autre ;
+- noter l'époque et le lieu de chaque chiffre, pour savoir ce qui se transpose ;
+- garder certains résultats observés hors de la construction, pour vérifier ensuite que le modèle les retrouve ;
+- donner une fourchette à chaque paramètre incertain, et tester si le résultat change quand il varie ;
+- annoncer clairement d'où vient chaque chiffre et ce qui a été adapté.
+
+Le terrain reste utile, mais il vient souvent ensuite : il vérifie et précise un modèle qui tourne déjà.
+
 ## On retrace tout
 
 Chaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu'à ce qui l'a nourrie.
