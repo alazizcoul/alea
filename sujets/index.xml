@@ -43,15 +43,17 @@
 <li><strong>Durée :</strong> quelques journées complètes d’observation, à venir.</li>
 </ul>
 </div>
-<p>Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes. Chacune a son rythme, et le manioc qui attend s’abîme.</p>
+<p>Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s’abîme.</p>
+<p>Deux façons de s’organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d’autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus ?</p>
 </section>
 <section id="problèmes" class="level2">
 <h2 class="anchored" data-anchor-id="problèmes">Problèmes</h2>
 <ul>
 <li>Des lots attendent devant certaines étapes, pendant que d’autres postes restent inoccupés.</li>
+<li>Quand plusieurs lots sortent de fermentation en même temps, le second jour s’embouteille : presses saturées le matin, foyers à vide, cuisson repoussée.</li>
 <li>Le manioc s’abîme vite après la récolte : chaque heure d’attente peut se traduire en pertes.</li>
 <li>La production varie d’un jour à l’autre, selon les arrivées de manioc, les pannes ou les coupures d’électricité.</li>
-<li>On ne sait pas toujours quelle étape limite vraiment la production, ni quel investissement rapporterait le plus.</li>
+<li>Le séchage dépend du soleil, et l’attiéké frais ne se garde que quelques jours : on ne peut ni stocker longtemps en amont, ni produire trop en avance.</li>
 </ul>
 </section>
 <section id="acteurs" class="level2">
@@ -116,27 +118,27 @@
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Quelle étape limite la production, et change-t-elle d’un jour à l’autre ?</td>
+<td>Chacune son lot, ou chacune son poste : quelle organisation tient le mieux face aux imprévus ?</td>
 <td>à venir</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td>Où se forme l’attente, et combien coûte-t-elle en pertes et en heures de travail ?</td>
+<td>Où et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ?</td>
 <td>à venir</td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>Comment l’irrégularité des livraisons de manioc pèse-t-elle sur la production ?</td>
+<td>Vaut-il mieux lancer tout le manioc d’un coup, ou échelonner les lots dans la journée ?</td>
 <td>à venir</td>
 </tr>
 <tr class="even">
 <td>4</td>
-<td>Que gagne-t-on en réorganisant seulement : ordre des lots, horaires, répartition des tâches ?</td>
+<td>Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ?</td>
 <td>à venir</td>
 </tr>
 <tr class="odd">
 <td>5</td>
-<td>Si l’usine pouvait faire une seule petite dépense, laquelle rapporterait le plus ?</td>
+<td>Une deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l’embouteillage ?</td>
 <td>à venir</td>
 </tr>
 </tbody>
@@ -145,9 +147,10 @@
 </section>
 <section id="démonstration" class="level2">
 <h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
-<p>Imaginons une usine où l’épluchage traite 100 kg de manioc par heure, le broyage 300 kg, le pressage 80 kg et la cuisson 60 kg.</p>
-<p>L’usine ne produira jamais plus de 60 kg par heure : c’est le rythme de la cuisson, l’étape la plus lente. Acheter une deuxième broyeuse ne changerait rien, sinon allonger la file devant le pressage. Pendant ce temps, les lots attendent et le manioc s’abîme.</p>
-<p>Améliorer une usine, ce n’est donc pas accélérer partout. C’est trouver l’étape qui limite, et organiser le reste autour d’elle. Dans la réalité, cette étape peut changer d’un jour à l’autre, avec les livraisons, les pannes ou les absences : c’est là que la simulation devient utile.</p>
+<p>Un après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l’aube, les trois sont prêts en même temps.</p>
+<p>Il n’y a qu’une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n’ont rien à cuire avant le milieu de la matinée, puis tout arrive d’un coup, quand le soleil est déjà haut pour le séchage. Le dernier lot est cuit en fin de journée, et une partie de la commande part en retard.</p>
+<p>Si les mêmes lots avaient été broyés à deux heures d’intervalle, ils seraient sortis de fermentation l’un après l’autre. La presse aurait tourné sans arrêt, la cuisson aurait commencé plus tôt, et la journée se serait terminée avant la nuit. Même manioc, mêmes femmes, mêmes machines : seule l’heure de lancement a changé.</p>
+<p>Dans la réalité, les livraisons, les durées de fermentation et les absences varient d’un jour à l’autre. Trouver la bonne organisation demande alors de rejouer des centaines de journées : c’est le rôle de la simulation.</p>
 <div class="note">
 <p><strong>Illustration.</strong> Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.</p>
 </div>
@@ -160,7 +163,7 @@
 </section>
 <section id="et-si" class="level2 te">
 <h2 class="te anchored" data-anchor-id="et-si">Et si… ?</h2>
-<p>Avant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement. Chaque scénario sera simulé avec le modèle type <a href="../../modeles/chaine-atelier.html">La chaîne d’atelier</a>, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.</p>
+<p>Avant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario sera simulé avec le modèle type <a href="../../modeles/chaine-atelier.html">La chaîne d’atelier</a>, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -179,37 +182,38 @@
 <tbody>
 <tr class="odd">
 <td>S1</td>
-<td>Des bras là où ça bloque</td>
-<td>Une partie des transformatrices rejoint l’étape la plus lente aux heures chargées.</td>
+<td>Chacune son lot</td>
+<td>Chaque transformatrice traite son lot du début à la fin, comme dans les coopératives.</td>
 <td>à simuler</td>
 </tr>
 <tr class="even">
 <td>S2</td>
-<td>Des horaires décalés</td>
-<td>L’étape la plus lente commence plus tôt que les autres.</td>
+<td>Chacune son poste</td>
+<td>Le travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson…</td>
 <td>à simuler</td>
 </tr>
 <tr class="odd">
 <td>S3</td>
-<td>Des lots plus petits</td>
-<td>Le manioc avance par petites quantités, sans attendre un gros lot.</td>
+<td>Des postes et des polyvalentes</td>
+<td>Postes fixes, plus deux ou trois personnes qui vont là où la file s’allonge.</td>
 <td>à simuler</td>
 </tr>
 <tr class="even">
 <td>S4</td>
-<td>Des livraisons plus régulières</td>
-<td>Le manioc arrive en petites quantités tout au long de la semaine.</td>
+<td>Des lots échelonnés</td>
+<td>Le manioc est broyé par petits lots, à intervalles réguliers, au lieu de tout lancer à l’arrivée du camion.</td>
 <td>à simuler</td>
 </tr>
 <tr class="odd">
 <td>S5</td>
 <td>Une deuxième broyeuse</td>
-<td>L’achat qui paraît évident, pour vérifier s’il sert vraiment.</td>
+<td>L’achat qui paraît évident, pour voir s’il aide ou s’il déplace l’embouteillage.</td>
 <td>à simuler</td>
 </tr>
 </tbody>
 </table>
-<p>On comparera, pour chacun : la production par jour, le manioc perdu, l’attente devant chaque étape, l’occupation des machines et des personnes, et le coût.</p>
+<p>Chaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), sur des centaines de journées où les livraisons, les durées et les absences varient.</p>
+<p>On comparera, pour chacun : la production par semaine, le manioc perdu, l’attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard.</p>
 </section>
 <section id="ce-quon-en-tire" class="level2">
 <h2 class="anchored" data-anchor-id="ce-quon-en-tire">Ce qu’on en tire</h2>
@@ -684,7 +688,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121877004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798235109526" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -754,7 +758,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798121877004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798235109527" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Aléa">
-<meta name="description" content="Une suite d’étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque.">
+<meta name="description" content="Une suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.">
 
 <title>La chaîne d’atelier – Aléa - l’économie du quotidien</title>
 <style>
@@ -82,13 +82,13 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="../styles/fonts.css">
 <meta property="og:title" content="La chaîne d’atelier – Aléa - l’économie du quotidien">
-<meta property="og:description" content="Une suite d’étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque.">
+<meta property="og:description" content="Une suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.">
 <meta property="og:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta property="og:site_name" content="Aléa - l’économie du quotidien">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="La chaîne d’atelier – Aléa - l’économie du quotidien">
-<meta name="twitter:description" content="Une suite d’étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque.">
+<meta name="twitter:description" content="Une suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.">
 <meta name="twitter:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -147,11 +147,14 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul class="collapse">
-  <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link active" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
+  <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
+  <li><a href="#le-cycle-représenté" id="toc-le-cycle-représenté" class="nav-link" data-scroll-target="#le-cycle-représenté">Le cycle représenté</a></li>
   <li><a href="#les-éléments" id="toc-les-éléments" class="nav-link" data-scroll-target="#les-éléments">Les éléments</a></li>
+  <li><a href="#les-règles-comparées" id="toc-les-règles-comparées" class="nav-link" data-scroll-target="#les-règles-comparées">Les règles comparées</a></li>
   <li><a href="#les-paramètres" id="toc-les-paramètres" class="nav-link" data-scroll-target="#les-paramètres">Les paramètres</a></li>
   <li><a href="#ce-que-le-modèle-mesure" id="toc-ce-que-le-modèle-mesure" class="nav-link" data-scroll-target="#ce-que-le-modèle-mesure">Ce que le modèle mesure</a></li>
   <li><a href="#hypothèses-et-limites" id="toc-hypothèses-et-limites" class="nav-link" data-scroll-target="#hypothèses-et-limites">Hypothèses et limites</a></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
   </ul>
 </nav>
     </div>
@@ -165,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Une suite d’étapes, des lots qui attendent, des machines et des personnes. Sert à trouver ce qui limite la production et ce qui la débloque.
+    Une suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.
   </div>
 </div>
 
@@ -191,15 +194,55 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.1 · En construction</li>
-<li><strong>Type :</strong> simulation à événements discrets (files d’attente en série)</li>
-<li><strong>Outils :</strong> prototype en Python (SimPy) ; animation dans AnyLogic</li>
-<li><strong>Sujets :</strong> <a href="../sujets/attieke/index.html">l’usine d’attiéké</a></li>
+<li><strong>Version :</strong> 0.2 · En construction</li>
+<li><strong>Type :</strong> simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)</li>
+<li><strong>Outil :</strong> AnyLogic (bibliothèque <em>Process Modeling</em>)</li>
+<li><strong>Sujet :</strong> <a href="../sujets/attieke/index.html">l’usine d’attiéké</a></li>
 </ul>
 </div>
-<section id="ce-que-le-modèle-représente" class="level2">
-<h2 class="anchored" data-anchor-id="ce-que-le-modèle-représente">Ce que le modèle représente</h2>
-<p>Une petite unité de production : des lots arrivent, passent par une suite d’étapes, et attendent quand l’étape suivante est occupée. Le modèle montre où se forme l’attente, ce qu’elle coûte, et ce qui la réduit.</p>
+<section id="la-question" class="level2">
+<h2 class="anchored" data-anchor-id="la-question">La question</h2>
+<p>Chacune son lot, ou chacune son poste : quelle organisation du travail, et quel rythme de lancement des lots, tiennent le mieux face aux imprévus ? On ne cherche pas l’étape la plus lente, qu’un calcul simple suffit à trouver. On cherche comment l’unité fonctionne au fil des jours, quand les livraisons, les durées et les présences varient.</p>
+</section>
+<section id="le-cycle-représenté" class="level2">
+<h2 class="anchored" data-anchor-id="le-cycle-représenté">Le cycle représenté</h2>
+<p>Un cycle transforme une livraison de manioc en attiéké, sur deux jours.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Jour</th>
+<th>Étapes</th>
+<th>Contrainte de temps</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jour 1</td>
+<td>Réception, épluchage, lavage, broyage avec le ferment</td>
+<td>Le manioc doit être transformé dans les 48 h après la récolte</td>
+</tr>
+<tr class="even">
+<td>Nuit</td>
+<td>Fermentation</td>
+<td>Durée minimale avant de pouvoir presser</td>
+</tr>
+<tr class="odd">
+<td>Jour 2</td>
+<td>Pressage, émottage, semoule, séchage, tamisage, vannage, cuisson</td>
+<td>Le séchage se fait au soleil, de jour seulement</td>
+</tr>
+<tr class="even">
+<td>Ensuite</td>
+<td>Ensachage, vente</td>
+<td>L’attiéké frais ne se garde que quelques jours ; on travaille à la commande</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="les-éléments" class="level2">
 <h2 class="anchored" data-anchor-id="les-éléments">Les éléments</h2>
@@ -211,35 +254,50 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Élément</th>
-<th>Pour l’usine d’attiéké</th>
+<th>Dans le modèle</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Étapes</td>
-<td>Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson, ensachage</td>
-</tr>
-<tr class="even">
 <td>Lots</td>
-<td>Lots de manioc, qui s’abîment s’ils attendent trop</td>
-</tr>
-<tr class="odd">
-<td>Ressources</td>
-<td>Machines (broyeuse, presse, foyers) et transformatrices</td>
+<td>Une livraison est découpée en lots ; chaque lot avance d’étape en étape</td>
 </tr>
 <tr class="even">
-<td>Aléa</td>
-<td>Livraisons de manioc, durées de traitement, pannes, absences, coupures d’électricité</td>
+<td>Personnes</td>
+<td>Les transformatrices, avec leurs horaires et leurs absences</td>
 </tr>
 <tr class="odd">
-<td>Règles</td>
-<td>Ordre de passage des lots, taille des lots, horaires, répartition du personnel</td>
+<td>Machines</td>
+<td>La râpeuse (souvent celle d’un prestataire), les presses</td>
+</tr>
+<tr class="even">
+<td>Équipements</td>
+<td>Bassines de fermentation, bâches de séchage, foyers et couscoussiers</td>
+</tr>
+<tr class="odd">
+<td>Aléa</td>
+<td>Jour et quantité des livraisons, durées de chaque étape, durée de fermentation, absences, pannes, commandes</td>
 </tr>
 </tbody>
 </table>
 </section>
+<section id="les-règles-comparées" class="level2">
+<h2 class="anchored" data-anchor-id="les-règles-comparées">Les règles comparées</h2>
+<p><strong>L’organisation du travail</strong></p>
+<ol type="1">
+<li><strong>Chacune son lot</strong> : une transformatrice prend un lot et le suit de l’épluchage à la cuisson ; seules les machines sont partagées.</li>
+<li><strong>Chacune son poste</strong> : chaque transformatrice reste à son poste ; les lots passent de poste en poste.</li>
+<li><strong>Postes et polyvalentes</strong> : postes fixes, plus quelques personnes qui rejoignent la file la plus longue.</li>
+</ol>
+<p><strong>Le lancement des lots</strong></p>
+<ul>
+<li><strong>Tout d’un coup</strong> : tout le manioc est épluché et broyé dès l’arrivée de la livraison.</li>
+<li><strong>Échelonné</strong> : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.</li>
+</ul>
+</section>
 <section id="les-paramètres" class="level2">
 <h2 class="anchored" data-anchor-id="les-paramètres">Les paramètres</h2>
+<p>Les premières valeurs viennent des rapports publiés. Elles servent à construire et à tester le modèle, et seront remplacées par des mesures de terrain.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -249,60 +307,85 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Paramètre</th>
-<th>Loi envisagée</th>
-<th>Valeur</th>
+<th>Valeur de départ</th>
+<th>Source</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Livraisons de manioc</td>
-<td>Quantités et jours d’arrivée aléatoires</td>
-<td>à estimer</td>
+<td>Quantité par cycle</td>
+<td>Environ 2 à 2,2 t de racines pour environ 1 t d’attiéké</td>
+<td>VCA4D 2017, p.&nbsp;45-46</td>
 </tr>
 <tr class="even">
-<td>Durée de chaque étape</td>
-<td>Loi triangulaire (minimum, habituel, maximum)</td>
-<td>à estimer</td>
+<td>Délai racines</td>
+<td>Transformation dans les 48 h après la récolte</td>
+<td>IITA 2019, p.&nbsp;14-15 ; VCA4D 2017, p.&nbsp;35</td>
 </tr>
 <tr class="odd">
-<td>Durée de fermentation</td>
-<td>Plage fixe</td>
-<td>à estimer</td>
+<td>Épluchage manuel</td>
+<td>Environ 25 kg par personne et par heure</td>
+<td>IITA 2019, p.&nbsp;24</td>
 </tr>
 <tr class="even">
-<td>Pannes et coupures</td>
-<td>Fréquence et durée</td>
-<td>à estimer</td>
+<td>Râpeuse mécanique</td>
+<td>1 t/h ou plus</td>
+<td>IITA 2019, p.&nbsp;26</td>
 </tr>
 <tr class="odd">
-<td>Personnel par étape</td>
-<td>Fixe, varié d’un scénario à l’autre</td>
-<td>à fixer</td>
+<td>Fermentation</td>
+<td>De 12 h à 2 jours selon les unités</td>
+<td>IITA 2019, p.&nbsp;26 ; RTBfoods 2018, p.&nbsp;22</td>
 </tr>
 <tr class="even">
-<td>Dégradation du manioc</td>
-<td>Perte selon le temps d’attente</td>
-<td>à estimer</td>
+<td>Cuisson</td>
+<td>Fournées d’environ 20 kg, 35 min chacune</td>
+<td>IITA 2019, p.&nbsp;28-29</td>
+</tr>
+<tr class="odd">
+<td>Conservation de l’attiéké frais</td>
+<td>Environ 3 à 4 jours</td>
+<td>VCA4D 2017, p.&nbsp;38 ; IITA 2019, p.&nbsp;30</td>
+</tr>
+<tr class="even">
+<td>Pressage, semoule, séchage, tamisage</td>
+<td>à mesurer</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Effectif</td>
+<td>8 à 10 membres en coopérative ; 10 à 20 en petite unité entrepreneuriale</td>
+<td>VCA4D 2017, p.&nbsp;44-45</td>
 </tr>
 </tbody>
 </table>
+<p>Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maximum) plutôt que par une seule valeur.</p>
 </section>
 <section id="ce-que-le-modèle-mesure" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-mesure">Ce que le modèle mesure</h2>
 <ul>
-<li>la production par jour ;</li>
+<li>la production par semaine ;</li>
 <li>le manioc perdu ;</li>
-<li>l’attente devant chaque étape ;</li>
-<li>l’occupation des machines et des personnes ;</li>
-<li>le coût de chaque scénario.</li>
+<li>l’attente avant le pressage et avant la cuisson ;</li>
+<li>le temps où les transformatrices restent sans rien faire ;</li>
+<li>les commandes livrées en retard ;</li>
+<li>la durée d’un cycle, de la livraison à la vente.</li>
 </ul>
 </section>
 <section id="hypothèses-et-limites" class="level2">
 <h2 class="anchored" data-anchor-id="hypothèses-et-limites">Hypothèses et limites</h2>
 <ul>
-<li>Les étapes sont décrites une par une ; leur durée réelle sera mesurée sur place.</li>
-<li>Le modèle ne traite pas la qualité de l’attiéké, seulement les quantités et les temps.</li>
-<li>Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.</li>
+<li>Le modèle traite les quantités et les temps, pas la qualité de l’attiéké.</li>
+<li>Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l’usine étudiée.</li>
+<li>Tant que le modèle n’est pas calibré, ses résultats restent des illustrations.</li>
+</ul>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li>Alamu E.O. et al.&nbsp;(2019). <em>Report on the Status of Attiéké Production in Côte d’Ivoire</em>. IITA. <a href="https://core.ac.uk/download/333541403.pdf">PDF</a></li>
+<li>Mendez del Villar P. et al.&nbsp;(2017). <em>Analyse de la chaîne de valeur du manioc en Côte d’Ivoire</em>. VCA4D, Union européenne. <a href="https://capacity4dev.europa.eu/media/95193/download/2ac6d274-049d-4f52-a837-a2ab8ead44a9_en">PDF</a></li>
+<li>Ebah Djedji B.C. et al.&nbsp;(2018). <em>Attiéké in Côte d’Ivoire</em>. Rapport RTBfoods. <a href="https://mel.cgiar.org/reporting/download/report_file_id/13319">PDF</a></li>
 </ul>
 
 
