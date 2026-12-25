@@ -148,9 +148,12 @@ ul.task-list li input[type="checkbox"] {
    
   <ul class="collapse">
   <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
+  <li><a href="#ce-quest-un-lot" id="toc-ce-quest-un-lot" class="nav-link" data-scroll-target="#ce-quest-un-lot">Ce qu’est un lot</a></li>
   <li><a href="#le-cycle-représenté" id="toc-le-cycle-représenté" class="nav-link" data-scroll-target="#le-cycle-représenté">Le cycle représenté</a></li>
   <li><a href="#les-éléments" id="toc-les-éléments" class="nav-link" data-scroll-target="#les-éléments">Les éléments</a></li>
   <li><a href="#les-règles-comparées" id="toc-les-règles-comparées" class="nav-link" data-scroll-target="#les-règles-comparées">Les règles comparées</a></li>
+  <li><a href="#une-comparaison-équitable" id="toc-une-comparaison-équitable" class="nav-link" data-scroll-target="#une-comparaison-équitable">Une comparaison équitable</a></li>
+  <li><a href="#ce-que-lon-fait-varier" id="toc-ce-que-lon-fait-varier" class="nav-link" data-scroll-target="#ce-que-lon-fait-varier">Ce que l’on fait varier</a></li>
   <li><a href="#les-paramètres" id="toc-les-paramètres" class="nav-link" data-scroll-target="#les-paramètres">Les paramètres</a></li>
   <li><a href="#ce-que-le-modèle-mesure" id="toc-ce-que-le-modèle-mesure" class="nav-link" data-scroll-target="#ce-que-le-modèle-mesure">Ce que le modèle mesure</a></li>
   <li><a href="#hypothèses-et-limites" id="toc-hypothèses-et-limites" class="nav-link" data-scroll-target="#hypothèses-et-limites">Hypothèses et limites</a></li>
@@ -194,7 +197,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.2 · En construction</li>
+<li><strong>Version :</strong> 0.3 · En construction</li>
 <li><strong>Type :</strong> simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)</li>
 <li><strong>Outil :</strong> AnyLogic (bibliothèque <em>Process Modeling</em>)</li>
 <li><strong>Sujet :</strong> <a href="../sujets/attieke/index.html">l’usine d’attiéké</a></li>
@@ -203,6 +206,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="la-question" class="level2">
 <h2 class="anchored" data-anchor-id="la-question">La question</h2>
 <p>Chacune son lot, ou chacune son poste : quelle organisation du travail, et quel rythme de lancement des lots, tiennent le mieux face aux imprévus ? On ne cherche pas l’étape la plus lente, qu’un calcul simple suffit à trouver. On cherche comment l’unité fonctionne au fil des jours, quand les livraisons, les durées et les présences varient.</p>
+</section>
+<section id="ce-quest-un-lot" class="level2">
+<h2 class="anchored" data-anchor-id="ce-quest-un-lot">Ce qu’est un lot</h2>
+<p>Le lot est l’unité de base du modèle. Par défaut, c’est <strong>la quantité de manioc broyée en une fois et mise à fermenter dans une même bassine</strong>. Il garde son identité jusqu’au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d’environ 20 kg. Dans l’organisation « chacune son lot », c’est aussi le manioc d’une transformatrice.</p>
+<p>Cette définition est à confirmer sur le terrain : selon les usines, le lot peut correspondre à un sac, à une bassine ou à la capacité d’une presse.</p>
 </section>
 <section id="le-cycle-représenté" class="level2">
 <h2 class="anchored" data-anchor-id="le-cycle-représenté">Le cycle représenté</h2>
@@ -295,6 +303,24 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Échelonné</strong> : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.</li>
 </ul>
 </section>
+<section id="une-comparaison-équitable" class="level2">
+<h2 class="anchored" data-anchor-id="une-comparaison-équitable">Une comparaison équitable</h2>
+<p>Les organisations sont comparées dans les mêmes conditions : même effectif, mêmes équipements, mêmes livraisons, mêmes commandes, mêmes horaires et mêmes séries de hasard. Seule la règle d’organisation change.</p>
+<p>La spécialisation peut rendre une personne plus rapide à son poste. Ce gain n’est pas connu : il devient un paramètre (<code>gainSpecialisation</code>, de 0 % à environ 20 %), dont on étudie l’effet sur le résultat.</p>
+</section>
+<section id="ce-que-lon-fait-varier" class="level2">
+<h2 class="anchored" data-anchor-id="ce-que-lon-fait-varier">Ce que l’on fait varier</h2>
+<p>Le but n’est pas de désigner une organisation gagnante dans l’absolu, mais de trouver <strong>dans quelles conditions chacune l’emporte</strong>. On fait donc varier :</p>
+<ul>
+<li>la taille de l’usine (effectif, nombre de presses et de foyers) ;</li>
+<li>le volume des commandes ;</li>
+<li>l’irrégularité des livraisons ;</li>
+<li>la variabilité des durées de chaque étape ;</li>
+<li>la disponibilité des équipements (pannes, prestataire de broyage) ;</li>
+<li>le gain de spécialisation.</li>
+</ul>
+<p>Le résultat attendu est une carte : pour chaque combinaison de volume et d’incertitude, l’organisation qui donne le meilleur résultat. Il est possible qu’aucune ne soit meilleure partout.</p>
+</section>
 <section id="les-paramètres" class="level2">
 <h2 class="anchored" data-anchor-id="les-paramètres">Les paramètres</h2>
 <p>Les premières valeurs viennent des rapports publiés. Elles servent à construire et à tester le modèle, et seront remplacées par des mesures de terrain.</p>
@@ -375,7 +401,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="hypothèses-et-limites" class="level2">
 <h2 class="anchored" data-anchor-id="hypothèses-et-limites">Hypothèses et limites</h2>
 <ul>
-<li>Le modèle traite les quantités et les temps, pas la qualité de l’attiéké.</li>
+<li>Le modèle traite les quantités et les temps, pas la qualité de l’attiéké. Les contraintes de qualité (durée de fermentation, humidité de la pâte, séchage) seront ajoutées progressivement à partir du rapport du CNRA, sans modéliser la biochimie.</li>
+<li>Les effets attendus (lots échelonnés, deuxième broyeuse, polyvalence) sont des hypothèses à tester, pas des conclusions.</li>
 <li>Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l’usine étudiée.</li>
 <li>Tant que le modèle n’est pas calibré, ses résultats restent des illustrations.</li>
 </ul>

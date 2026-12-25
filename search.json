@@ -354,7 +354,7 @@
     "href": "modeles/chaine-atelier.html",
     "title": "La chaîne d’atelier",
     "section": "",
-    "text": "Fiche du modèle\n\nVersion : 0.2 · En construction\nType : simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)\nOutil : AnyLogic (bibliothèque Process Modeling)\nSujet : l’usine d’attiéké"
+    "text": "Fiche du modèle\n\nVersion : 0.3 · En construction\nType : simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)\nOutil : AnyLogic (bibliothèque Process Modeling)\nSujet : l’usine d’attiéké"
   },
   {
     "objectID": "modeles/chaine-atelier.html#la-question",
@@ -362,6 +362,13 @@
     "title": "La chaîne d’atelier",
     "section": "La question",
     "text": "La question\nChacune son lot, ou chacune son poste : quelle organisation du travail, et quel rythme de lancement des lots, tiennent le mieux face aux imprévus ? On ne cherche pas l’étape la plus lente, qu’un calcul simple suffit à trouver. On cherche comment l’unité fonctionne au fil des jours, quand les livraisons, les durées et les présences varient."
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#ce-quest-un-lot",
+    "href": "modeles/chaine-atelier.html#ce-quest-un-lot",
+    "title": "La chaîne d’atelier",
+    "section": "Ce qu’est un lot",
+    "text": "Ce qu’est un lot\nLe lot est l’unité de base du modèle. Par défaut, c’est la quantité de manioc broyée en une fois et mise à fermenter dans une même bassine. Il garde son identité jusqu’au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d’environ 20 kg. Dans l’organisation « chacune son lot », c’est aussi le manioc d’une transformatrice.\nCette définition est à confirmer sur le terrain : selon les usines, le lot peut correspondre à un sac, à une bassine ou à la capacité d’une presse."
   },
   {
     "objectID": "modeles/chaine-atelier.html#le-cycle-représenté",
@@ -385,6 +392,20 @@
     "text": "Les règles comparées\nL’organisation du travail\n\nChacune son lot : une transformatrice prend un lot et le suit de l’épluchage à la cuisson ; seules les machines sont partagées.\nChacune son poste : chaque transformatrice reste à son poste ; les lots passent de poste en poste.\nPostes et polyvalentes : postes fixes, plus quelques personnes qui rejoignent la file la plus longue.\n\nLe lancement des lots\n\nTout d’un coup : tout le manioc est épluché et broyé dès l’arrivée de la livraison.\nÉchelonné : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation."
   },
   {
+    "objectID": "modeles/chaine-atelier.html#une-comparaison-équitable",
+    "href": "modeles/chaine-atelier.html#une-comparaison-équitable",
+    "title": "La chaîne d’atelier",
+    "section": "Une comparaison équitable",
+    "text": "Une comparaison équitable\nLes organisations sont comparées dans les mêmes conditions : même effectif, mêmes équipements, mêmes livraisons, mêmes commandes, mêmes horaires et mêmes séries de hasard. Seule la règle d’organisation change.\nLa spécialisation peut rendre une personne plus rapide à son poste. Ce gain n’est pas connu : il devient un paramètre (gainSpecialisation, de 0 % à environ 20 %), dont on étudie l’effet sur le résultat."
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#ce-que-lon-fait-varier",
+    "href": "modeles/chaine-atelier.html#ce-que-lon-fait-varier",
+    "title": "La chaîne d’atelier",
+    "section": "Ce que l’on fait varier",
+    "text": "Ce que l’on fait varier\nLe but n’est pas de désigner une organisation gagnante dans l’absolu, mais de trouver dans quelles conditions chacune l’emporte. On fait donc varier :\n\nla taille de l’usine (effectif, nombre de presses et de foyers) ;\nle volume des commandes ;\nl’irrégularité des livraisons ;\nla variabilité des durées de chaque étape ;\nla disponibilité des équipements (pannes, prestataire de broyage) ;\nle gain de spécialisation.\n\nLe résultat attendu est une carte : pour chaque combinaison de volume et d’incertitude, l’organisation qui donne le meilleur résultat. Il est possible qu’aucune ne soit meilleure partout."
+  },
+  {
     "objectID": "modeles/chaine-atelier.html#les-paramètres",
     "href": "modeles/chaine-atelier.html#les-paramètres",
     "title": "La chaîne d’atelier",
@@ -403,7 +424,7 @@
     "href": "modeles/chaine-atelier.html#hypothèses-et-limites",
     "title": "La chaîne d’atelier",
     "section": "Hypothèses et limites",
-    "text": "Hypothèses et limites\n\nLe modèle traite les quantités et les temps, pas la qualité de l’attiéké.\nLes valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l’usine étudiée.\nTant que le modèle n’est pas calibré, ses résultats restent des illustrations."
+    "text": "Hypothèses et limites\n\nLe modèle traite les quantités et les temps, pas la qualité de l’attiéké. Les contraintes de qualité (durée de fermentation, humidité de la pâte, séchage) seront ajoutées progressivement à partir du rapport du CNRA, sans modéliser la biochimie.\nLes effets attendus (lots échelonnés, deuxième broyeuse, polyvalence) sont des hypothèses à tester, pas des conclusions.\nLes valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l’usine étudiée.\nTant que le modèle n’est pas calibré, ses résultats restent des illustrations."
   },
   {
     "objectID": "modeles/chaine-atelier.html#sources",
@@ -424,7 +445,7 @@
     "href": "sujets/attieke/index.html#constat",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
     "section": "Constat",
-    "text": "Constat\n\nÀ l’usine d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?\n\nStatut : En préparation\n\nLe cas étudié\n\nLieu : une petite unité de transformation d’attiéké, à choisir pour la première étude.\nActivité : la transformation du manioc en attiéké, de la réception des tubercules à l’ensachage.\nAvec : la gérante, les transformatrices, les fournisseurs de manioc et les acheteuses.\nDurée : quelques journées complètes d’observation, à venir.\n\n\nÉpluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s’abîme.\nDeux façons de s’organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d’autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus ?"
+    "text": "Constat\n\nÀ l’usine d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?\n\nStatut : En préparation\n\nLe cas étudié\n\nLieu : une petite unité de transformation d’attiéké, à choisir pour la première étude.\nActivité : la transformation du manioc en attiéké, de la réception des tubercules à l’ensachage.\nAvec : la gérante, les transformatrices, les fournisseurs de manioc et les acheteuses.\nDurée : quelques journées complètes d’observation, à venir.\n\n\nÉpluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s’abîme.\nDeux façons de s’organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d’autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus, et dans quelles conditions ? Derrière cette question d’atelier, il y a une vieille question d’économie : jusqu’où la division du travail est-elle avantageuse quand le quotidien est incertain ?"
   },
   {
     "objectID": "sujets/attieke/index.html#problèmes",
@@ -445,14 +466,14 @@
     "href": "sujets/attieke/index.html#questions-à-explorer",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
     "section": "Questions à explorer",
-    "text": "Questions à explorer\n\n\n\n\n\n\n\n\n\nQuestion\nOù en est-on\n\n\n\n\n1\nChacune son lot, ou chacune son poste : quelle organisation tient le mieux face aux imprévus ?\nà venir\n\n\n2\nOù et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ?\nà venir\n\n\n3\nVaut-il mieux lancer tout le manioc d’un coup, ou échelonner les lots dans la journée ?\nà venir\n\n\n4\nQue change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ?\nà venir\n\n\n5\nUne deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l’embouteillage ?\nà venir\n\n\n\nD’autres questions pourront s’ajouter en chemin."
+    "text": "Questions à explorer\n\n\n\n\n\n\n\n\n\nQuestion\nOù en est-on\n\n\n\n\n1\nChacune son lot, ou chacune son poste : laquelle l’emporte, et à partir de quel volume d’activité et de quel degré d’incertitude ?\nà venir\n\n\n2\nOù et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ?\nà venir\n\n\n3\nVaut-il mieux lancer tout le manioc d’un coup, ou échelonner les lots dans la journée, au risque de manquer le soleil pour le séchage ?\nà venir\n\n\n4\nQue change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ?\nà venir\n\n\n5\nUne deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l’embouteillage ?\nà venir\n\n\n\nD’autres questions pourront s’ajouter en chemin."
   },
   {
     "objectID": "sujets/attieke/index.html#démonstration",
     "href": "sujets/attieke/index.html#démonstration",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
     "section": "Démonstration",
-    "text": "Démonstration\nUn après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l’aube, les trois sont prêts en même temps.\nIl n’y a qu’une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n’ont rien à cuire avant le milieu de la matinée, puis tout arrive d’un coup, quand le soleil est déjà haut pour le séchage. Le dernier lot est cuit en fin de journée, et une partie de la commande part en retard.\nSi les mêmes lots avaient été broyés à deux heures d’intervalle, ils seraient sortis de fermentation l’un après l’autre. La presse aurait tourné sans arrêt, la cuisson aurait commencé plus tôt, et la journée se serait terminée avant la nuit. Même manioc, mêmes femmes, mêmes machines : seule l’heure de lancement a changé.\nDans la réalité, les livraisons, les durées de fermentation et les absences varient d’un jour à l’autre. Trouver la bonne organisation demande alors de rejouer des centaines de journées : c’est le rôle de la simulation.\n\nIllustration. Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain."
+    "text": "Démonstration\nUn après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l’aube, les trois sont prêts en même temps.\nIl n’y a qu’une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n’ont rien à cuire avant le milieu de la matinée, puis tout arrive d’un coup.\nFaut-il alors broyer les lots à deux heures d’intervalle, pour qu’ils sortent de fermentation l’un après l’autre ? La presse tournerait sans arrêt. Mais le dernier lot pourrait arriver au séchage quand le soleil baisse, et attendre le lendemain. Ce qui gagne du temps le matin peut en perdre l’après-midi.\nIl n’y a donc pas de réponse évidente : tout dépend des quantités, des durées, du soleil et de qui fait quoi. Et tout cela varie d’un jour à l’autre. Pour savoir quelle organisation l’emporte, et quand, il faut rejouer des centaines de journées : c’est le rôle de la simulation.\n\nIllustration. Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain."
   },
   {
     "objectID": "sujets/attieke/index.html#vidéo",
@@ -466,7 +487,7 @@
     "href": "sujets/attieke/index.html#et-si",
     "title": "Comment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?",
     "section": "Et si… ?",
-    "text": "Et si… ?\nAvant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario sera simulé avec le modèle type La chaîne d’atelier, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nChacune son lot\nChaque transformatrice traite son lot du début à la fin, comme dans les coopératives.\nà simuler\n\n\nS2\nChacune son poste\nLe travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson…\nà simuler\n\n\nS3\nDes postes et des polyvalentes\nPostes fixes, plus deux ou trois personnes qui vont là où la file s’allonge.\nà simuler\n\n\nS4\nDes lots échelonnés\nLe manioc est broyé par petits lots, à intervalles réguliers, au lieu de tout lancer à l’arrivée du camion.\nà simuler\n\n\nS5\nUne deuxième broyeuse\nL’achat qui paraît évident, pour voir s’il aide ou s’il déplace l’embouteillage.\nà simuler\n\n\n\nChaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), sur des centaines de journées où les livraisons, les durées et les absences varient.\nOn comparera, pour chacun : la production par semaine, le manioc perdu, l’attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard."
+    "text": "Et si… ?\nAvant d’acheter quoi que ce soit, on teste ce que l’usine peut gagner en s’organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario sera simulé avec le modèle type La chaîne d’atelier, sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nChacune son lot\nChaque transformatrice traite son lot du début à la fin, comme dans les coopératives.\nà simuler\n\n\nS2\nChacune son poste\nLe travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson…\nà simuler\n\n\nS3\nDes postes et des polyvalentes\nPostes fixes, plus deux ou trois personnes qui vont là où la file s’allonge.\nà simuler\n\n\nS4\nDes lots échelonnés\nLe manioc est broyé par petits lots, à intervalles réguliers, au lieu de tout lancer à l’arrivée du camion.\nà simuler\n\n\nS5\nUne deuxième broyeuse\nL’achat qui paraît évident : aide-t-il vraiment, ou déplace-t-il l’attente ailleurs ?\nà simuler\n\n\n\nChaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), dans les mêmes conditions (personnel, équipements, livraisons, commandes, horaires), sur des centaines de journées où les livraisons, les durées et les absences varient. On fera aussi varier la taille de l’usine, le volume des commandes et l’irrégularité des livraisons, pour voir dans quelles conditions chaque organisation l’emporte. Ce sont des hypothèses à tester : aucune n’est favorite.\nOn comparera, pour chacun : la production par semaine, le manioc perdu, l’attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard."
   },
   {
     "objectID": "sujets/attieke/index.html#ce-quon-en-tire",

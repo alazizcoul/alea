@@ -329,7 +329,7 @@ window.Quarto = {
 </ul>
 </div>
 <p>Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l’attiéké passe par une longue chaîne d’étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s’abîme.</p>
-<p>Deux façons de s’organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d’autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus ?</p>
+<p>Deux façons de s’organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d’autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus, et dans quelles conditions ? Derrière cette question d’atelier, il y a une vieille question d’économie : jusqu’où la division du travail est-elle avantageuse quand le quotidien est incertain ?</p>
 </section>
 <section id="problèmes" class="level2">
 <h2 class="anchored" data-anchor-id="problèmes">Problèmes</h2>
@@ -403,7 +403,7 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Chacune son lot, ou chacune son poste : quelle organisation tient le mieux face aux imprévus ?</td>
+<td>Chacune son lot, ou chacune son poste : laquelle l’emporte, et à partir de quel volume d’activité et de quel degré d’incertitude ?</td>
 <td>à venir</td>
 </tr>
 <tr class="even">
@@ -413,7 +413,7 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>Vaut-il mieux lancer tout le manioc d’un coup, ou échelonner les lots dans la journée ?</td>
+<td>Vaut-il mieux lancer tout le manioc d’un coup, ou échelonner les lots dans la journée, au risque de manquer le soleil pour le séchage ?</td>
 <td>à venir</td>
 </tr>
 <tr class="even">
@@ -433,9 +433,9 @@ window.Quarto = {
 <section id="démonstration" class="level2">
 <h2 class="anchored" data-anchor-id="démonstration">Démonstration</h2>
 <p>Un après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l’aube, les trois sont prêts en même temps.</p>
-<p>Il n’y a qu’une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n’ont rien à cuire avant le milieu de la matinée, puis tout arrive d’un coup, quand le soleil est déjà haut pour le séchage. Le dernier lot est cuit en fin de journée, et une partie de la commande part en retard.</p>
-<p>Si les mêmes lots avaient été broyés à deux heures d’intervalle, ils seraient sortis de fermentation l’un après l’autre. La presse aurait tourné sans arrêt, la cuisson aurait commencé plus tôt, et la journée se serait terminée avant la nuit. Même manioc, mêmes femmes, mêmes machines : seule l’heure de lancement a changé.</p>
-<p>Dans la réalité, les livraisons, les durées de fermentation et les absences varient d’un jour à l’autre. Trouver la bonne organisation demande alors de rejouer des centaines de journées : c’est le rôle de la simulation.</p>
+<p>Il n’y a qu’une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n’ont rien à cuire avant le milieu de la matinée, puis tout arrive d’un coup.</p>
+<p>Faut-il alors broyer les lots à deux heures d’intervalle, pour qu’ils sortent de fermentation l’un après l’autre ? La presse tournerait sans arrêt. Mais le dernier lot pourrait arriver au séchage quand le soleil baisse, et attendre le lendemain. Ce qui gagne du temps le matin peut en perdre l’après-midi.</p>
+<p>Il n’y a donc pas de réponse évidente : tout dépend des quantités, des durées, du soleil et de qui fait quoi. Et tout cela varie d’un jour à l’autre. Pour savoir quelle organisation l’emporte, et quand, il faut rejouer des centaines de journées : c’est le rôle de la simulation.</p>
 <div class="note">
 <p><strong>Illustration.</strong> Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.</p>
 </div>
@@ -492,12 +492,12 @@ window.Quarto = {
 <tr class="odd">
 <td>S5</td>
 <td>Une deuxième broyeuse</td>
-<td>L’achat qui paraît évident, pour voir s’il aide ou s’il déplace l’embouteillage.</td>
+<td>L’achat qui paraît évident : aide-t-il vraiment, ou déplace-t-il l’attente ailleurs ?</td>
 <td>à simuler</td>
 </tr>
 </tbody>
 </table>
-<p>Chaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), sur des centaines de journées où les livraisons, les durées et les absences varient.</p>
+<p>Chaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), dans les mêmes conditions (personnel, équipements, livraisons, commandes, horaires), sur des centaines de journées où les livraisons, les durées et les absences varient. On fera aussi varier la taille de l’usine, le volume des commandes et l’irrégularité des livraisons, pour voir dans quelles conditions chaque organisation l’emporte. Ce sont des hypothèses à tester : aucune n’est favorite.</p>
 <p>On comparera, pour chacun : la production par semaine, le manioc perdu, l’attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard.</p>
 </section>
 <section id="ce-quon-en-tire" class="level2">
