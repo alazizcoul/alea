@@ -3,7 +3,7 @@ title: "La chaîne d'atelier"
 description: "Une suite d'étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s'organiser face aux imprévus."
 statut: "En construction"
 sujets: "Usine d'attiéké"
-version: "0.2"
+version: "0.3"
 ---
 
 ::: {.cas}
@@ -18,6 +18,12 @@ version: "0.2"
 ## La question
 
 Chacune son lot, ou chacune son poste : quelle organisation du travail, et quel rythme de lancement des lots, tiennent le mieux face aux imprévus ? On ne cherche pas l'étape la plus lente, qu'un calcul simple suffit à trouver. On cherche comment l'unité fonctionne au fil des jours, quand les livraisons, les durées et les présences varient.
+
+## Ce qu'est un lot
+
+Le lot est l'unité de base du modèle. Par défaut, c'est **la quantité de manioc broyée en une fois et mise à fermenter dans une même bassine**. Il garde son identité jusqu'au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d'environ 20 kg. Dans l'organisation « chacune son lot », c'est aussi le manioc d'une transformatrice.
+
+Cette définition est à confirmer sur le terrain : selon les usines, le lot peut correspondre à un sac, à une bassine ou à la capacité d'une presse.
 
 ## Le cycle représenté
 
@@ -53,6 +59,25 @@ Un cycle transforme une livraison de manioc en attiéké, sur deux jours.
 - **Tout d'un coup** : tout le manioc est épluché et broyé dès l'arrivée de la livraison.
 - **Échelonné** : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.
 
+## Une comparaison équitable
+
+Les organisations sont comparées dans les mêmes conditions : même effectif, mêmes équipements, mêmes livraisons, mêmes commandes, mêmes horaires et mêmes séries de hasard. Seule la règle d'organisation change.
+
+La spécialisation peut rendre une personne plus rapide à son poste. Ce gain n'est pas connu : il devient un paramètre (`gainSpecialisation`, de 0 % à environ 20 %), dont on étudie l'effet sur le résultat.
+
+## Ce que l'on fait varier
+
+Le but n'est pas de désigner une organisation gagnante dans l'absolu, mais de trouver **dans quelles conditions chacune l'emporte**. On fait donc varier :
+
+- la taille de l'usine (effectif, nombre de presses et de foyers) ;
+- le volume des commandes ;
+- l'irrégularité des livraisons ;
+- la variabilité des durées de chaque étape ;
+- la disponibilité des équipements (pannes, prestataire de broyage) ;
+- le gain de spécialisation.
+
+Le résultat attendu est une carte : pour chaque combinaison de volume et d'incertitude, l'organisation qui donne le meilleur résultat. Il est possible qu'aucune ne soit meilleure partout.
+
 ## Les paramètres
 
 Les premières valeurs viennent des rapports publiés. Elles servent à construire et à tester le modèle, et seront remplacées par des mesures de terrain.
@@ -82,7 +107,8 @@ Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maxim
 
 ## Hypothèses et limites
 
-- Le modèle traite les quantités et les temps, pas la qualité de l'attiéké.
+- Le modèle traite les quantités et les temps, pas la qualité de l'attiéké. Les contraintes de qualité (durée de fermentation, humidité de la pâte, séchage) seront ajoutées progressivement à partir du rapport du CNRA, sans modéliser la biochimie.
+- Les effets attendus (lots échelonnés, deuxième broyeuse, polyvalence) sont des hypothèses à tester, pas des conclusions.
 - Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l'usine étudiée.
 - Tant que le modèle n'est pas calibré, ses résultats restent des illustrations.
 
