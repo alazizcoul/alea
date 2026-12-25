@@ -3,7 +3,7 @@ title: "La chaîne d'atelier"
 description: "Une suite d'étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s'organiser face aux imprévus."
 statut: "En construction"
 sujets: "Usine d'attiéké"
-version: "0.3"
+version: "0.4"
 ---
 
 ::: {.cas}
@@ -35,6 +35,12 @@ Un cycle transforme une livraison de manioc en attiéké, sur deux jours.
 | Nuit | Fermentation | Durée minimale avant de pouvoir presser |
 | Jour 2 | Pressage, émottage, semoule, séchage, tamisage, vannage, cuisson | Le séchage se fait au soleil, de jour seulement |
 | Ensuite | Ensachage, vente | L'attiéké frais ne se garde que quelques jours ; on travaille à la commande |
+
+## Trois nuances au déroulement
+
+- **Le ferment est une chaîne à part.** Il se prépare 2 à 3 jours à l'avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas broyer : il faut l'anticiper.
+- **Toutes les étapes ne sont pas strictement à la suite.** Pour le garba, le pressage peut commencer avant la fin de la fermentation. Pour l'attiéké traditionnel, on garde une durée minimale de fermentation avant de presser.
+- **La pluie ne bloque pas tout.** Le séchage peut se faire à l'abri, près du feu de cuisson. Il entre alors en concurrence avec la cuisson pour la place près du feu.
 
 ## Les éléments
 
