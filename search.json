@@ -354,7 +354,7 @@
     "href": "modeles/chaine-atelier.html",
     "title": "La chaîne d’atelier",
     "section": "",
-    "text": "Fiche du modèle\n\nVersion : 0.3 · En construction\nType : simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)\nOutil : AnyLogic (bibliothèque Process Modeling)\nSujet : l’usine d’attiéké"
+    "text": "Fiche du modèle\n\nVersion : 0.4 · En construction\nType : simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)\nOutil : AnyLogic (bibliothèque Process Modeling)\nSujet : l’usine d’attiéké"
   },
   {
     "objectID": "modeles/chaine-atelier.html#la-question",
@@ -376,6 +376,13 @@
     "title": "La chaîne d’atelier",
     "section": "Le cycle représenté",
     "text": "Le cycle représenté\nUn cycle transforme une livraison de manioc en attiéké, sur deux jours.\n\n\n\n\n\n\n\n\nJour\nÉtapes\nContrainte de temps\n\n\n\n\nJour 1\nRéception, épluchage, lavage, broyage avec le ferment\nLe manioc doit être transformé dans les 48 h après la récolte\n\n\nNuit\nFermentation\nDurée minimale avant de pouvoir presser\n\n\nJour 2\nPressage, émottage, semoule, séchage, tamisage, vannage, cuisson\nLe séchage se fait au soleil, de jour seulement\n\n\nEnsuite\nEnsachage, vente\nL’attiéké frais ne se garde que quelques jours ; on travaille à la commande"
+  },
+  {
+    "objectID": "modeles/chaine-atelier.html#trois-nuances-au-déroulement",
+    "href": "modeles/chaine-atelier.html#trois-nuances-au-déroulement",
+    "title": "La chaîne d’atelier",
+    "section": "Trois nuances au déroulement",
+    "text": "Trois nuances au déroulement\n\nLe ferment est une chaîne à part. Il se prépare 2 à 3 jours à l’avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas broyer : il faut l’anticiper.\nToutes les étapes ne sont pas strictement à la suite. Pour le garba, le pressage peut commencer avant la fin de la fermentation. Pour l’attiéké traditionnel, on garde une durée minimale de fermentation avant de presser.\nLa pluie ne bloque pas tout. Le séchage peut se faire à l’abri, près du feu de cuisson. Il entre alors en concurrence avec la cuisson pour la place près du feu."
   },
   {
     "objectID": "modeles/chaine-atelier.html#les-éléments",
