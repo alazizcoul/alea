@@ -3,7 +3,7 @@ title: "La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire"
 description: "Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l'attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie."
 statut: "En construction"
 sujets: "Petite monnaie ; transport"
-version: "0.3"
+version: "0.4"
 ---
 
 ::: {.cas}
@@ -30,6 +30,45 @@ La ligne de woro-woro **Saint-Jean – Angré Pétro Ivoire** relie le sud et le
 C'est aussi le tracé de la future ligne 2 du BRT : environ 9 km et 13 stations entre Pétro Ivoire et l'Hôtel Ivoire. Le même modèle servira plus tard à étudier ce que l'arrivée du BRT change pour les woro-woro.
 
 Le boulevard mesure 37 à 44 m de large, avec deux voies par sens et un terre-plein central, et compte 37 carrefours.
+
+## Les arrêts
+
+Les arrêts habituels de la ligne, dans l'ordre, avec le temps et la distance depuis le départ, d'après le relevé du réseau publié en 2021. Les woro-woro s'arrêtent aussi à la demande : ces arrêts sont les plus courants, pas une liste fermée.
+
+:::: {.columns}
+::: {.column width="50%"}
+**Vers le sud (Pétro Ivoire → Saint-Jean), 8,0 km**
+
+| | Arrêt | Temps | Distance |
+|---|---|---:|---:|
+| 1 | Pétro Ivoire Angré | 0 min | 0 km |
+| 2 | Espace Opéra | 8 min | 2,1 km |
+| 3 | 2 Plateaux Mobile | 16 min | 4,0 km |
+| 4 | BMW | 21 min | 5,3 km |
+| 5 | Carrefour la Vie | 24 min | 6,3 km |
+| 6 | PFO Africa | 26 min | 6,7 km |
+| 7 | RTI | 28 min | 7,1 km |
+| 8 | Carrefour Mermoz | 29 min | 7,3 km |
+| 9 | Saint-Jean | 30 min | 7,7 km |
+:::
+::: {.column width="50%"}
+**Vers le nord (Saint-Jean → Pétro Ivoire), 8,0 km**
+
+| | Arrêt | Temps | Distance |
+|---|---|---:|---:|
+| 1 | Saint-Jean | 0 min | 0 km |
+| 2 | La Vie | 5 min | 1,3 km |
+| 3 | Mobile | 13 min | 3,6 km |
+| 4 | SOCOCE 2 Plateaux | 15 min | 4,0 km |
+| 5 | Snedai | 17 min | 4,6 km |
+| 6 | Espace Opéra | 21 min | 5,7 km |
+| 7 | Les Oscars | 25 min | 6,7 km |
+| 8 | SODECI | 26 min | 7,0 km |
+| 9 | Pétro Ivoire Angré | 29 min | 7,8 km |
+:::
+::::
+
+Les distances sont mesurées à vol d'oiseau entre arrêts ; la longueur du tracé est de 8,0 km dans chaque sens. Les temps sont ceux du relevé : environ 30 minutes, ce qui correspond aux heures creuses. Aux heures de pointe, l'article de 2024 donne jusqu'à 56 minutes vers le sud le matin et jusqu'à 117 minutes vers le nord le soir.
 
 ## Ce que le modèle représente
 
@@ -94,11 +133,12 @@ Chaque paramètre incertain prend une valeur de référence, puis varie dans sa 
 
 | Paramètre | Fourchette | Référence | Source |
 |---|---|---|---|
-| Longueur de la ligne | 8 à 9 km | 9 km | Tracé de la ligne 2 du BRT (Kouakou et al., 2024 ; ministère des Transports) |
+| Longueur de la ligne | 8,0 km dans chaque sens | 8,0 km | Relevé du réseau (Jungle Bus, 2021) ; 8 à 9 km pour le tracé du BRT |
 | Durée d'un aller, sens nord-sud | 10 à 56 min le matin ; 20 à 37 min en journée ; 8 à 10 min le soir | selon l'heure | Kouakou et al. (2024) |
 | Durée d'un aller, sens sud-nord | 8 à 14 min le matin ; 17 à 25 min en journée ; 37 à 117 min le soir ; 8 à 16 min la nuit | selon l'heure | Kouakou et al. (2024) |
-| Voitures sur la ligne | 20 à 40 | 30 | Hypothèse. Repères : 265 woro-woro recensés sur le boulevard (AMUGA, 2021, cité par Kouakou et al.) ; 17 à 39 voitures par ligne dans une grande gare (Zirihi, 2015) ; une ligne communale estimée à 30 voitures (Zirihi, 2015) |
+| Voitures sur la ligne | 15 à 40 | 30 | Hypothèse. Repères : 265 woro-woro recensés sur le boulevard (AMUGA, 2021, cité par Kouakou et al.) ; 17 à 39 voitures par ligne dans une grande gare (Zirihi, 2015) ; une ligne communale estimée à 30 voitures (Zirihi, 2015) |
 | Places par voiture | 4 | 4 | Pratique courante |
+| Intervalle entre deux départs | 5 min de 5 h à 22 h | 5 min | Relevé du réseau (Jungle Bus, 2021), valeur indicative à vérifier |
 | Prix de la course | 150 à 350 F (moyenne 200 F en 2019) | 300 F | Nodalis et Transitec (2019), à actualiser |
 | Recette journalière versée au propriétaire | environ 14 000 F | 14 000 F | Le360 (2021), à confirmer pour cette ligne |
 | Chauffeurs par voiture | un titulaire et un second | 2 | Zirihi (2015) |
@@ -124,6 +164,8 @@ Chaque paramètre incertain prend une valeur de référence, puis varie dans sa 
 | 20 h – 22 h | 30 | 100 |
 
 **Un contrôle de cohérence.** Avec une recette de 14 000 F, quatre passagers à 300 F et des allers souvent incomplets, une voiture doit faire au moins une dizaine d'allers par jour pour couvrir la recette et le carburant. Avec des allers de 20 à 60 minutes selon l'heure, il reste peu de temps d'attente en gare aux heures de pointe. Le modèle devra retrouver un équilibre plausible entre recette, nombre d'allers et attente.
+
+**Un second contrôle.** Avec un départ toutes les 5 minutes dans chaque sens et un aller-retour d'environ une heure en heure creuse (deux allers de 30 minutes), une douzaine à une quinzaine de voitures suffiraient en heure creuse. Aux heures de pointe, où un aller peut prendre une heure ou plus, il en faudrait deux à trois fois plus pour garder le même intervalle. L'écart entre ces deux besoins est le cœur de la question : avec une flotte fixe, l'intervalle s'allonge forcément aux heures de pointe, au moment où la demande est la plus forte.
 
 ## Les scénarios
 
@@ -173,5 +215,6 @@ La ligne reste la même ; on ajoute le module qui porte la question.
 - Zirihi Y.J. (2015). *Socio-histoire d'une offre alternative de transport urbain : étude du cas des « woro-woro » de Yopougon*. Thèse de doctorat, Université Alassane Ouattara.
 - Le360 (2021). Les wôrô-wôrô, ces taxis communaux populaires (recette journalière).
 - Nodalis et Transitec (2019). BRT Abidjan, étude de structuration, rapport de diagnostic (parc par commune, tarifs).
+- Jungle Bus (2021). *Abidjan Transport*, données GTFS du réseau de transport (arrêts, tracés, temps et intervalles), établies à partir d'OpenStreetMap. Licence non commerciale.
 - OpenStreetMap, contributeurs. Lignes de woro-woro du boulevard Latrille.
 - Ndibatya I. (2021). *Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency*. Thèse de doctorat, Stellenbosch University.
