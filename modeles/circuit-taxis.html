@@ -149,6 +149,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
   <li><a href="#la-ligne-étudiée" id="toc-la-ligne-étudiée" class="nav-link" data-scroll-target="#la-ligne-étudiée">La ligne étudiée</a></li>
+  <li><a href="#les-arrêts" id="toc-les-arrêts" class="nav-link" data-scroll-target="#les-arrêts">Les arrêts</a></li>
   <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
   <li><a href="#les-acteurs" id="toc-les-acteurs" class="nav-link" data-scroll-target="#les-acteurs">Les acteurs</a></li>
   <li><a href="#ce-qui-se-passe-pas-à-pas" id="toc-ce-qui-se-passe-pas-à-pas" class="nav-link" data-scroll-target="#ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</a></li>
@@ -199,7 +200,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.3 · En construction</li>
+<li><strong>Version :</strong> 0.4 · En construction</li>
 <li><strong>Type :</strong> simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)</li>
 <li><strong>Outils :</strong> AnyLogic (Process Modeling Library et agents)</li>
 <li><strong>Ligne :</strong> woro-woro Saint-Jean – Angré Pétro Ivoire, par le boulevard Latrille (Cocody, Abidjan)</li>
@@ -217,6 +218,150 @@ ul.task-list li input[type="checkbox"] {
 <p>La ligne de woro-woro <strong>Saint-Jean – Angré Pétro Ivoire</strong> relie le sud et le nord de Cocody par le boulevard Latrille. Elle figure, dans les deux sens, parmi les lignes de woro-woro relevées sur la carte collaborative OpenStreetMap. Au nord, Angré est surtout résidentiel ; au sud, Saint-Jean et les Deux-Plateaux concentrent commerces, bureaux et correspondances. Le matin, le flux va donc surtout vers le sud ; le soir, vers le nord.</p>
 <p>C’est aussi le tracé de la future ligne 2 du BRT : environ 9 km et 13 stations entre Pétro Ivoire et l’Hôtel Ivoire. Le même modèle servira plus tard à étudier ce que l’arrivée du BRT change pour les woro-woro.</p>
 <p>Le boulevard mesure 37 à 44 m de large, avec deux voies par sens et un terre-plein central, et compte 37 carrefours.</p>
+</section>
+<section id="les-arrêts" class="level2">
+<h2 class="anchored" data-anchor-id="les-arrêts">Les arrêts</h2>
+<p>Les arrêts habituels de la ligne, dans l’ordre, avec le temps et la distance depuis le départ, d’après le relevé du réseau publié en 2021. Les woro-woro s’arrêtent aussi à la demande : ces arrêts sont les plus courants, pas une liste fermée.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Vers le sud (Pétro Ivoire → Saint-Jean), 8,0 km</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>Arrêt</th>
+<th style="text-align: right;">Temps</th>
+<th style="text-align: right;">Distance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Pétro Ivoire Angré</td>
+<td style="text-align: right;">0 min</td>
+<td style="text-align: right;">0 km</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Espace Opéra</td>
+<td style="text-align: right;">8 min</td>
+<td style="text-align: right;">2,1 km</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>2 Plateaux Mobile</td>
+<td style="text-align: right;">16 min</td>
+<td style="text-align: right;">4,0 km</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>BMW</td>
+<td style="text-align: right;">21 min</td>
+<td style="text-align: right;">5,3 km</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Carrefour la Vie</td>
+<td style="text-align: right;">24 min</td>
+<td style="text-align: right;">6,3 km</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>PFO Africa</td>
+<td style="text-align: right;">26 min</td>
+<td style="text-align: right;">6,7 km</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>RTI</td>
+<td style="text-align: right;">28 min</td>
+<td style="text-align: right;">7,1 km</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Carrefour Mermoz</td>
+<td style="text-align: right;">29 min</td>
+<td style="text-align: right;">7,3 km</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Saint-Jean</td>
+<td style="text-align: right;">30 min</td>
+<td style="text-align: right;">7,7 km</td>
+</tr>
+</tbody>
+</table>
+</div><div class="column" style="width:50%;">
+<p><strong>Vers le nord (Saint-Jean → Pétro Ivoire), 8,0 km</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>Arrêt</th>
+<th style="text-align: right;">Temps</th>
+<th style="text-align: right;">Distance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Saint-Jean</td>
+<td style="text-align: right;">0 min</td>
+<td style="text-align: right;">0 km</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>La Vie</td>
+<td style="text-align: right;">5 min</td>
+<td style="text-align: right;">1,3 km</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Mobile</td>
+<td style="text-align: right;">13 min</td>
+<td style="text-align: right;">3,6 km</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>SOCOCE 2 Plateaux</td>
+<td style="text-align: right;">15 min</td>
+<td style="text-align: right;">4,0 km</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Snedai</td>
+<td style="text-align: right;">17 min</td>
+<td style="text-align: right;">4,6 km</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Espace Opéra</td>
+<td style="text-align: right;">21 min</td>
+<td style="text-align: right;">5,7 km</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Les Oscars</td>
+<td style="text-align: right;">25 min</td>
+<td style="text-align: right;">6,7 km</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>SODECI</td>
+<td style="text-align: right;">26 min</td>
+<td style="text-align: right;">7,0 km</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Pétro Ivoire Angré</td>
+<td style="text-align: right;">29 min</td>
+<td style="text-align: right;">7,8 km</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Les distances sont mesurées à vol d’oiseau entre arrêts ; la longueur du tracé est de 8,0 km dans chaque sens. Les temps sont ceux du relevé : environ 30 minutes, ce qui correspond aux heures creuses. Aux heures de pointe, l’article de 2024 donne jusqu’à 56 minutes vers le sud le matin et jusqu’à 117 minutes vers le nord le soir.</p>
 </section>
 <section id="ce-que-le-modèle-représente" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-représente">Ce que le modèle représente</h2>
@@ -375,9 +520,9 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Longueur de la ligne</td>
-<td>8 à 9 km</td>
-<td>9 km</td>
-<td>Tracé de la ligne 2 du BRT (Kouakou et al., 2024 ; ministère des Transports)</td>
+<td>8,0 km dans chaque sens</td>
+<td>8,0 km</td>
+<td>Relevé du réseau (Jungle Bus, 2021) ; 8 à 9 km pour le tracé du BRT</td>
 </tr>
 <tr class="even">
 <td>Durée d’un aller, sens nord-sud</td>
@@ -393,7 +538,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Voitures sur la ligne</td>
-<td>20 à 40</td>
+<td>15 à 40</td>
 <td>30</td>
 <td>Hypothèse. Repères : 265 woro-woro recensés sur le boulevard (AMUGA, 2021, cité par Kouakou et al.) ; 17 à 39 voitures par ligne dans une grande gare (Zirihi, 2015) ; une ligne communale estimée à 30 voitures (Zirihi, 2015)</td>
 </tr>
@@ -404,54 +549,60 @@ ul.task-list li input[type="checkbox"] {
 <td>Pratique courante</td>
 </tr>
 <tr class="even">
+<td>Intervalle entre deux départs</td>
+<td>5 min de 5 h à 22 h</td>
+<td>5 min</td>
+<td>Relevé du réseau (Jungle Bus, 2021), valeur indicative à vérifier</td>
+</tr>
+<tr class="odd">
 <td>Prix de la course</td>
 <td>150 à 350 F (moyenne 200 F en 2019)</td>
 <td>300 F</td>
 <td>Nodalis et Transitec (2019), à actualiser</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Recette journalière versée au propriétaire</td>
 <td>environ 14 000 F</td>
 <td>14 000 F</td>
 <td>Le360 (2021), à confirmer pour cette ligne</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Chauffeurs par voiture</td>
 <td>un titulaire et un second</td>
 <td>2</td>
 <td>Zirihi (2015)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Ticket de gare</td>
 <td>100 F par jour pour un taxi communal</td>
 <td>100 F</td>
 <td>Zirihi (2015)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Commission au syndicat</td>
 <td>300 à 700 F par jour</td>
 <td>500 F</td>
 <td>ITF (2023)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Patente et vignette</td>
 <td>environ 135 500 F et 35 000 F par an</td>
 <td>—</td>
 <td>Zirihi (2015)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Places de chargement par gare</td>
 <td>1 à 2</td>
 <td>2</td>
 <td>Hypothèse</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Patience des passagers</td>
 <td>à établir</td>
 <td>—</td>
 <td>Hypothèse, à faire varier</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Arrivées de passagers</td>
 <td>voir ci-dessous</td>
 <td>—</td>
@@ -508,6 +659,7 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p><strong>Un contrôle de cohérence.</strong> Avec une recette de 14 000 F, quatre passagers à 300 F et des allers souvent incomplets, une voiture doit faire au moins une dizaine d’allers par jour pour couvrir la recette et le carburant. Avec des allers de 20 à 60 minutes selon l’heure, il reste peu de temps d’attente en gare aux heures de pointe. Le modèle devra retrouver un équilibre plausible entre recette, nombre d’allers et attente.</p>
+<p><strong>Un second contrôle.</strong> Avec un départ toutes les 5 minutes dans chaque sens et un aller-retour d’environ une heure en heure creuse (deux allers de 30 minutes), une douzaine à une quinzaine de voitures suffiraient en heure creuse. Aux heures de pointe, où un aller peut prendre une heure ou plus, il en faudrait deux à trois fois plus pour garder le même intervalle. L’écart entre ces deux besoins est le cœur de la question : avec une flotte fixe, l’intervalle s’allonge forcément aux heures de pointe, au moment où la demande est la plus forte.</p>
 </section>
 <section id="les-scénarios" class="level2">
 <h2 class="anchored" data-anchor-id="les-scénarios">Les scénarios</h2>
@@ -631,6 +783,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Zirihi Y.J. (2015). <em>Socio-histoire d’une offre alternative de transport urbain : étude du cas des « woro-woro » de Yopougon</em>. Thèse de doctorat, Université Alassane Ouattara.</li>
 <li>Le360 (2021). Les wôrô-wôrô, ces taxis communaux populaires (recette journalière).</li>
 <li>Nodalis et Transitec (2019). BRT Abidjan, étude de structuration, rapport de diagnostic (parc par commune, tarifs).</li>
+<li>Jungle Bus (2021). <em>Abidjan Transport</em>, données GTFS du réseau de transport (arrêts, tracés, temps et intervalles), établies à partir d’OpenStreetMap. Licence non commerciale.</li>
 <li>OpenStreetMap, contributeurs. Lignes de woro-woro du boulevard Latrille.</li>
 <li>Ndibatya I. (2021). <em>Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency</em>. Thèse de doctorat, Stellenbosch University.</li>
 </ul>
