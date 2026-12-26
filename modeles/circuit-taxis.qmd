@@ -1,9 +1,9 @@
 ---
-title: "La ligne de woro-woro"
-description: "Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l'attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie."
+title: "La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire"
+description: "Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l'attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie."
 statut: "En construction"
 sujets: "Petite monnaie ; transport"
-version: "0.2"
+version: "0.3"
 ---
 
 ::: {.cas}
@@ -12,7 +12,8 @@ version: "0.2"
 - **Version :** {{< meta version >}} · {{< meta statut >}}
 - **Type :** simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)
 - **Outils :** AnyLogic (Process Modeling Library et agents)
-- **Niveau :** modèle de mécanisme. Les règles établies viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu'ils n'ont pas été comptés.
+- **Ligne :** woro-woro Saint-Jean – Angré Pétro Ivoire, par le boulevard Latrille (Cocody, Abidjan)
+- **Niveau :** modèle de mécanisme sur une ligne réelle. Le tracé, les temps de parcours, les tarifs et l'organisation viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu'ils n'ont pas été comptés.
 - **Sujets :** [la petite monnaie](../sujets/petite-monnaie/index.qmd) ; à venir, l'attente au départ des woro-woro
 :::
 
@@ -21,6 +22,14 @@ version: "0.2"
 Une ligne de woro-woro doit servir trois intérêts qui se contredisent : les passagers veulent partir tout de suite, les chauffeurs veulent partir pleins, et les propriétaires veulent une bonne recette chaque jour. À chaque bout de la ligne se forment deux files qui dépendent l'une de l'autre : des passagers qui attendent des voitures, et des voitures qui attendent des passagers. Le matin, la première s'allonge dans le quartier d'habitation pendant que la seconde s'allonge au quartier d'activités. Le soir, c'est l'inverse.
 
 **Avec les mêmes voitures, quelles règles réduiraient l'attente des passagers sans réduire la recette des chauffeurs ?**
+
+## La ligne étudiée
+
+La ligne de woro-woro **Saint-Jean – Angré Pétro Ivoire** relie le sud et le nord de Cocody par le boulevard Latrille. Elle figure, dans les deux sens, parmi les lignes de woro-woro relevées sur la carte collaborative OpenStreetMap. Au nord, Angré est surtout résidentiel ; au sud, Saint-Jean et les Deux-Plateaux concentrent commerces, bureaux et correspondances. Le matin, le flux va donc surtout vers le sud ; le soir, vers le nord.
+
+C'est aussi le tracé de la future ligne 2 du BRT : environ 9 km et 13 stations entre Pétro Ivoire et l'Hôtel Ivoire. Le même modèle servira plus tard à étudier ce que l'arrivée du BRT change pour les woro-woro.
+
+Le boulevard mesure 37 à 44 m de large, avec deux voies par sens et un terre-plein central, et compte 37 carrefours.
 
 ## Ce que le modèle représente
 
@@ -85,19 +94,24 @@ Chaque paramètre incertain prend une valeur de référence, puis varie dans sa 
 
 | Paramètre | Fourchette | Référence | Source |
 |---|---|---|---|
-| Voitures sur la ligne | 17 à 39 | 25 | Zirihi (2015) : lignes au départ d'une grande gare |
-| Places par voiture | 3 à 5 | 4 | Études sur les woro-woro |
-| Longueur de la ligne | 5 à 8 km | 6 km | Hypothèse |
-| Durée d'un aller | 10 à 60 min selon l'heure et le sens | 20 min en heure creuse | Kouakou et al. (2024), pour l'ordre de grandeur |
-| Kilomètres par jour et par chauffeur | 180 à 300 km | 250 km | Études sur les woro-woro |
-| Places de chargement par gare | 1 à 2 | 2 | Hypothèse |
+| Longueur de la ligne | 8 à 9 km | 9 km | Tracé de la ligne 2 du BRT (Kouakou et al., 2024 ; ministère des Transports) |
+| Durée d'un aller, sens nord-sud | 10 à 56 min le matin ; 20 à 37 min en journée ; 8 à 10 min le soir | selon l'heure | Kouakou et al. (2024) |
+| Durée d'un aller, sens sud-nord | 8 à 14 min le matin ; 17 à 25 min en journée ; 37 à 117 min le soir ; 8 à 16 min la nuit | selon l'heure | Kouakou et al. (2024) |
+| Voitures sur la ligne | 20 à 40 | 30 | Hypothèse. Repères : 265 woro-woro recensés sur le boulevard (AMUGA, 2021, cité par Kouakou et al.) ; 17 à 39 voitures par ligne dans une grande gare (Zirihi, 2015) ; une ligne communale estimée à 30 voitures (Zirihi, 2015) |
+| Places par voiture | 4 | 4 | Pratique courante |
+| Prix de la course | 150 à 350 F (moyenne 200 F en 2019) | 300 F | Nodalis et Transitec (2019), à actualiser |
+| Recette journalière versée au propriétaire | environ 14 000 F | 14 000 F | Le360 (2021), à confirmer pour cette ligne |
+| Chauffeurs par voiture | un titulaire et un second | 2 | Zirihi (2015) |
+| Ticket de gare | 100 F par jour pour un taxi communal | 100 F | Zirihi (2015) |
 | Commission au syndicat | 300 à 700 F par jour | 500 F | ITF (2023) |
-| Prix de la course | à fixer | 300 F | Hypothèse |
-| Versement au propriétaire | à établir | — | À recueillir |
+| Patente et vignette | environ 135 500 F et 35 000 F par an | — | Zirihi (2015) |
+| Places de chargement par gare | 1 à 2 | 2 | Hypothèse |
 | Patience des passagers | à établir | — | Hypothèse, à faire varier |
 | Arrivées de passagers | voir ci-dessous | — | Hypothèse |
 
-**Les arrivées de passagers (hypothèse de départ).** Un quartier d'habitation (A) et un quartier d'activités (B), avec un rythme qui change selon l'heure :
+**Un repère sur la demande.** La ligne 2 du BRT est prévue pour environ 146 600 à 175 000 voyageurs par jour selon les sources, sur le même corridor. Les taxis-compteurs font environ 13 % des déplacements sur le boulevard. Ces chiffres ne disent pas combien de passagers prennent les woro-woro de cette ligne, mais ils fixent l'ordre de grandeur.
+
+**Les arrivées de passagers (hypothèse de départ).** Angré, quartier d'habitation (A), et Saint-Jean, quartier d'activités (B), avec un rythme qui change selon l'heure :
 
 | Période | A vers B (passagers/h) | B vers A (passagers/h) |
 |---|---:|---:|
@@ -109,7 +123,7 @@ Chaque paramètre incertain prend une valeur de référence, puis varie dans sa 
 | 17 h – 20 h | 60 | 250 |
 | 20 h – 22 h | 30 | 100 |
 
-**Un contrôle de cohérence.** 250 km par jour sur une ligne de 6 km font environ 20 allers-retours. Avec des allers de 20 minutes, il ne resterait presque pas de temps d'attente en gare sur une journée de 16 heures. Le modèle devra montrer laquelle des hypothèses est trop optimiste : la durée des trajets, les kilomètres par jour, ou la longueur de la ligne.
+**Un contrôle de cohérence.** Avec une recette de 14 000 F, quatre passagers à 300 F et des allers souvent incomplets, une voiture doit faire au moins une dizaine d'allers par jour pour couvrir la recette et le carburant. Avec des allers de 20 à 60 minutes selon l'heure, il reste peu de temps d'attente en gare aux heures de pointe. Le modèle devra retrouver un équilibre plausible entre recette, nombre d'allers et attente.
 
 ## Les scénarios
 
@@ -155,6 +169,9 @@ La ligne reste la même ; on ajoute le module qui porte la question.
 ## Sources
 
 - ITF (2023). Évaluation de l'impact d'un projet de BRT et de métro sur les travailleurs du transport informel (fonctionnement des gares, chargeurs, commissions).
-- Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). *Revue Ivoirienne de Géographie des Savanes*, n° 17, p. 305-325 (temps de parcours selon l'heure).
-- Zirihi (2015). Mémoire de master sur les woro-woro (lignes et nombre de véhicules au départ d'une gare).
+- Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). Analyse prospective de la contribution de la ligne 2 du BRT à l'amélioration des déplacements entre Hôtel Ivoire et Angré Petro Ivoire à Cocody. *Revue Ivoirienne de Géographie des Savanes*, n° 17, p. 305-325.
+- Zirihi Y.J. (2015). *Socio-histoire d'une offre alternative de transport urbain : étude du cas des « woro-woro » de Yopougon*. Thèse de doctorat, Université Alassane Ouattara.
+- Le360 (2021). Les wôrô-wôrô, ces taxis communaux populaires (recette journalière).
+- Nodalis et Transitec (2019). BRT Abidjan, étude de structuration, rapport de diagnostic (parc par commune, tarifs).
+- OpenStreetMap, contributeurs. Lignes de woro-woro du boulevard Latrille.
 - Ndibatya I. (2021). *Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency*. Thèse de doctorat, Stellenbosch University.

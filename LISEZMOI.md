@@ -109,3 +109,8 @@ Les rubriques vides (vidéo à venir, listes sans publication, sources non publi
 ## Modèles types
 
 Les modèles réutilisables sont décrits dans `modeles/` (une fiche par modèle : ce qu'il représente, acteurs, étapes, paramètres et lois, mesures, modules, limites). Chaque sujet renvoie au modèle qu'il utilise dans sa partie « Et si… ? ».
+
+
+## Nommer les lieux
+
+On nomme les lieux quand le sujet repose sur eux (une ville, un quartier, un boulevard, une ligne). On ne nomme pas ce qui pourrait être mis en cause (une gare précise, un syndicat, un établissement, des personnes) sans leur accord.
