@@ -1,0 +1,149 @@
+---
+title: "Le garba de midi : comment servir plus vite sans gaspiller ?"
+description: "À l'heure du déjeuner, la file s'allonge devant le garbadrome. Frire à l'avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?"
+date: 2026-12-26
+categories: [Alimentation, Files d'attente, Commerce, Informel, Optimisation des processus]
+body-classes: sujet-hub
+citation: false
+statut: "En préparation"
+image: ../../assets/img/sujets/attieke.jpg
+listing:
+  - id: sources
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Sources"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, description]
+    field-display-names: {date: "Date", title: "Source", categories: "Type", description: "Ce qu'elle apporte"}
+  - id: publications
+    contents: ["*.qmd", "!index.qmd"]
+    exclude: {categories: ["Sources", "Coulisses"]}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, nature, description]
+    field-display-names: {date: "Date", title: "Publication", categories: "Type", nature: "Nature", description: "En bref"}
+  - id: coulisses
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Coulisses"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date desc"
+    fields: [date, title, description]
+    field-display-names: {date: "Date", title: "Note", description: "En bref"}
+---
+
+![](../../assets/img/sujets/attieke.jpg){.sujet-illu fig-alt="Illustration du sujet"}
+
+## Constat
+
+::: {.fiche-q}
+À midi, la file s'allonge devant le garbadrome. Faut-il frire le poisson à l'avance pour servir plus vite, au risque de le servir froid ou de le jeter ?
+:::
+
+[Statut : {{< meta statut >}}]{.statut}
+
+::: {.cas}
+**Le cas étudié**
+
+- **Lieu :** un garbadrome de quartier, à choisir pour la première étude.
+- **Activité :** le service du garba (attiéké et poisson frit) pendant la pause de midi.
+- **Avec :** la gérante, ses aides et les clients.
+- **Durée :** quelques services de midi observés, sur des jours calmes et des jours chargés.
+:::
+
+Entre 12 h et 13 h, tout le monde arrive en même temps. L'attiéké est prêt, mais le poisson se frit par fournées, dans une seule friteuse. Frire à la commande donne un poisson chaud, mais fait attendre. Frire à l'avance fait gagner du temps, mais le poisson refroidit, et ce qui n'est pas vendu coûte cher. Entre les deux, on peut lancer une fournée quand le stock baisse ou quand la file grandit. Mais à quel moment, et combien de poisson ?
+
+À cela s'ajoutent la monnaie à rendre, les tâches à répartir entre la gérante et ses aides, et les clients qui repartent quand la file leur paraît trop longue.
+
+## Problèmes
+
+- La demande arrive en pic, en moins d'une heure.
+- Le poisson se frit par fournées : il y a toujours un temps d'attente quand le stock est vide.
+- Le poisson frit d'avance refroidit, et les invendus réduisent la marge.
+- Rendre la monnaie ralentit toute la file.
+- Des clients repartent sans acheter : ce sont des ventes perdues, qu'on ne voit pas toujours.
+
+## Acteurs
+
+| Acteur | Rôle | Ce qui est en jeu pour lui |
+|---|---|---|
+| Gérante | Décide quand et combien frire, sert, encaisse. | Ventes, invendus, fatigue. |
+| Aides | Frient, servent ou encaissent. | Charge de travail. |
+| Clients | Attendent, paient, repartent parfois. | Temps de pause, poisson chaud, prix, portion. |
+| Fournisseurs | Livrent le poisson et l'attiéké. | Régularité des commandes. |
+
+## Questions à explorer
+
+| | Question | Où en est-on |
+|---|---|---|
+| 1 | Quand lancer une nouvelle fournée, et de combien, selon l'heure et la longueur de la file ? | à venir |
+| 2 | Qui fait quoi : une personne fait tout, ou l'une frit, l'autre sert, la troisième encaisse ? | à venir |
+| 3 | Une aide de plus réduit-elle l'attente, ou l'embouteillage passe-t-il à la friteuse ou à la caisse ? | à venir |
+| 4 | Combien de temps la monnaie fait-elle perdre, et que changent des prix ronds ou le paiement mobile ? | à venir |
+| 5 | Sur une année, combien de ventes perdues et d'heures d'attente une meilleure règle éviterait-elle ? | à venir |
+
+La première publication portera sur la question 1. Les autres viendront ensuite, avec le même modèle.
+
+## Démonstration
+
+Il est 12 h 10. La gérante a frit dix morceaux de poisson à 11 h 45. Huit clients arrivent en cinq minutes : le stock fond.
+
+Elle lance une fournée. Il lui faut environ un quart d'heure. Pendant ce temps, la file s'allonge, et deux personnes, pressées, repartent.
+
+Si elle avait frit vingt morceaux d'avance, personne ne serait parti. Mais un jour calme, dix morceaux auraient refroidi, puis seraient restés invendus.
+
+Lancer la fournée suivante quand il reste quatre morceaux, plutôt que zéro, éviterait l'attente sans trop de poisson froid. Mais quatre à 12 h 10 ne vaut pas quatre à 13 h, quand le pic est passé. La bonne règle dépend de l'heure, et la simulation permet de la chercher sur des centaines de midis différents.
+
+::: {.note}
+**Illustration.** Chiffres choisis pour illustrer le mécanisme. Les vraies durées et quantités seront relevées sur place.
+:::
+
+## Vidéo
+
+::: {.video-attente}
+Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.
+:::
+
+## Et si… ? {#et-si .te}
+
+Les règles comparées, sur les mêmes journées et les mêmes arrivées de clients :
+
+| | Scénario | Ce qui change | État |
+|---|---|---|---|
+| S1 | À la commande | On ne frit que pour les clients présents. | à simuler |
+| S2 | Tout d'avance | On frit avant le pic la quantité habituelle d'une journée. | à simuler |
+| S3 | Selon le stock | On lance une fournée quand le stock descend sous un seuil, qui change selon l'heure. | à simuler |
+| S4 | Selon la file | On lance une fournée quand la file dépasse un certain nombre de clients. | à simuler |
+| S5 | Une aide à la caisse | Une personne encaisse et rend la monnaie, la gérante se consacre à la friture. | à simuler |
+
+On comparera, pour chacun : l'attente des clients, les clients repartis sans acheter, les morceaux servis froids, les invendus et la marge du jour.
+
+## Ce qu'on en tire
+
+Rien de conclu pour le moment.
+
+## Les publications
+
+::: {#publications}
+:::
+
+## Sur quoi cela repose
+
+Observations de plusieurs services de midi, avec l'accord de la gérante, sans nom ni image des clients. Aucune source publiée pour le moment.
+
+::: {#sources}
+:::
+
+## Partenaires
+
+Les garbadromes et restaurants de rue qui accepteront d'être observés pendant quelques services sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+
+## Coulisses
+
+::: {#coulisses}
+:::
