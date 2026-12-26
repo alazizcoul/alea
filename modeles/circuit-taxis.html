@@ -83,13 +83,15 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles/fonts.css">
 <meta property="og:title" content="La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire – Aléa - l’économie du quotidien">
 <meta property="og:description" content="Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
-<meta property="og:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
+<meta property="og:image" content="https://alazizcoul.github.io/alea/assets/img/modeles/reseau-latrille.png">
 <meta property="og:site_name" content="Aléa - l’économie du quotidien">
-<meta property="og:image:height" content="630">
-<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Carte des quatre lignes de woro-woro : Saint-Jean – Pétro Ivoire, Saint-Jean – Angré Château, Saint-Jean – Abobo Azur Mobil et Abobo Azur Mobil – Angré Château, qui se rejoignent sur le boulevard Latrille.">
+<meta property="og:image:height" content="1510">
+<meta property="og:image:width" content="1029">
 <meta name="twitter:title" content="La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire – Aléa - l’économie du quotidien">
 <meta name="twitter:description" content="Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
-<meta name="twitter:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
+<meta name="twitter:image" content="https://alazizcoul.github.io/alea/assets/img/modeles/reseau-latrille.png">
+<meta name="twitter:image:alt" content="Carte des quatre lignes de woro-woro : Saint-Jean – Pétro Ivoire, Saint-Jean – Angré Château, Saint-Jean – Abobo Azur Mobil et Abobo Azur Mobil – Angré Château, qui se rejoignent sur le boulevard Latrille.">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -150,6 +152,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
   <li><a href="#la-ligne-étudiée" id="toc-la-ligne-étudiée" class="nav-link" data-scroll-target="#la-ligne-étudiée">La ligne étudiée</a></li>
   <li><a href="#les-arrêts" id="toc-les-arrêts" class="nav-link" data-scroll-target="#les-arrêts">Les arrêts</a></li>
+  <li><a href="#le-petit-réseau-autour-de-la-ligne" id="toc-le-petit-réseau-autour-de-la-ligne" class="nav-link" data-scroll-target="#le-petit-réseau-autour-de-la-ligne">Le petit réseau autour de la ligne</a></li>
   <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
   <li><a href="#les-acteurs" id="toc-les-acteurs" class="nav-link" data-scroll-target="#les-acteurs">Les acteurs</a></li>
   <li><a href="#ce-qui-se-passe-pas-à-pas" id="toc-ce-qui-se-passe-pas-à-pas" class="nav-link" data-scroll-target="#ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</a></li>
@@ -200,7 +203,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.4 · En construction</li>
+<li><strong>Version :</strong> 0.5 · En construction</li>
 <li><strong>Type :</strong> simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)</li>
 <li><strong>Outils :</strong> AnyLogic (Process Modeling Library et agents)</li>
 <li><strong>Ligne :</strong> woro-woro Saint-Jean – Angré Pétro Ivoire, par le boulevard Latrille (Cocody, Abidjan)</li>
@@ -363,6 +366,88 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p>Les distances sont mesurées à vol d’oiseau entre arrêts ; la longueur du tracé est de 8,0 km dans chaque sens. Les temps sont ceux du relevé : environ 30 minutes, ce qui correspond aux heures creuses. Aux heures de pointe, l’article de 2024 donne jusqu’à 56 minutes vers le sud le matin et jusqu’à 117 minutes vers le nord le soir.</p>
 </section>
+<section id="le-petit-réseau-autour-de-la-ligne" class="level2">
+<h2 class="anchored" data-anchor-id="le-petit-réseau-autour-de-la-ligne">Le petit réseau autour de la ligne</h2>
+<p>Aucun arrêt de la ligne n’est desservi par elle seule. Dans un rayon de 200 m, on compte de 5 à 12 trajets de woro-woro par arrêt, auxquels s’ajoutent des bus et des gbakas ; en tout, 41 trajets de woro-woro partagent au moins un arrêt avec la ligne. Un passager qui va à 2 Plateaux monte dans la première voiture qui va dans son sens, quelle que soit sa destination finale : les lignes se partagent les passagers des tronçons communs.</p>
+<p>Le modèle suit donc quatre lignes, qui forment une boucle et partagent leurs arrêts :</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/modeles/reseau-latrille.png" class="img-fluid figure-img" alt="Carte des quatre lignes de woro-woro : Saint-Jean – Pétro Ivoire, Saint-Jean – Angré Château, Saint-Jean – Abobo Azur Mobil et Abobo Azur Mobil – Angré Château, qui se rejoignent sur le boulevard Latrille."></p>
+<figcaption>Les quatre lignes de woro-woro du petit réseau, d’après le relevé de 2021.</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 14%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ligne</th>
+<th>Sens</th>
+<th style="text-align: right;">Longueur</th>
+<th style="text-align: right;">Durée relevée</th>
+<th>Intervalle relevé</th>
+<th style="text-align: right;">Arrêts</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Saint-Jean ↔︎ Pétro Ivoire</td>
+<td>chaque sens</td>
+<td style="text-align: right;">8,0 km</td>
+<td style="text-align: right;">29 à 30 min</td>
+<td>5 min</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="even">
+<td>Saint-Jean ↔︎ Angré Château</td>
+<td>vers Angré Château</td>
+<td style="text-align: right;">9,9 km</td>
+<td style="text-align: right;">40 min</td>
+<td>5 min</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>vers Saint-Jean</td>
+<td style="text-align: right;">9,9 km</td>
+<td style="text-align: right;">45 min</td>
+<td>5 min</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="even">
+<td>Saint-Jean ↔︎ Abobo Azur Mobil</td>
+<td>chaque sens</td>
+<td style="text-align: right;">9,2 à 9,3 km</td>
+<td style="text-align: right;">30 à 35 min</td>
+<td>60 min</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>Abobo Azur Mobil ↔︎ Angré Château</td>
+<td>vers Angré Château</td>
+<td style="text-align: right;">4,2 km</td>
+<td style="text-align: right;">20 min</td>
+<td>60 min</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>vers Abobo Azur Mobil</td>
+<td style="text-align: right;">4,8 km</td>
+<td style="text-align: right;">30 min</td>
+<td>60 min</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>Entre Saint-Jean et Pétro Ivoire, la ligne vers Angré Château suit exactement la ligne étudiée avant de continuer au nord ; c’est sa principale concurrente. La ligne vers Abobo Azur Mobil quitte le boulevard par l’ouest entre 2 Plateaux et Espace Opéra. La petite ligne Abobo Azur Mobil – Angré Château ferme la boucle au nord. Les intervalles du relevé distinguent les lignes fortes des lignes faibles, mais ce ne sont pas des comptages. Les bus, les gbakas et les autres woro-woro restent en arrière-plan : une part des passagers part avec eux.</p>
+</section>
 <section id="ce-que-le-modèle-représente" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-représente">Ce que le modèle représente</h2>
 <p>Deux gares, quelques arrêts entre les deux, et des voitures qui font des allers-retours toute la journée.</p>
@@ -437,7 +522,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="ce-qui-se-passe-pas-à-pas" class="level2">
 <h2 class="anchored" data-anchor-id="ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</h2>
 <ol type="1">
-<li>Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l’heure.</li>
+<li>Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l’heure, avec une destination.</li>
+<li>Il monte dans la première voiture, de n’importe quelle ligne du réseau, qui va vers sa destination et qui a une place ; une part des passagers part avec un bus ou un gbaka.</li>
 <li>En gare, les voitures attendent leur tour dans l’ordre d’arrivée ; le chargeur remplit la voiture en tête.</li>
 <li>La voiture part selon la règle du scénario : pleine, après un temps d’attente maximal, ou sur décision d’un régulateur.</li>
 <li>En route, elle dépose et prend des passagers aux arrêts s’il reste des places.</li>
