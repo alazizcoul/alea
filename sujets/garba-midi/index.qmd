@@ -2,7 +2,7 @@
 title: "Le garba de midi : comment servir plus vite sans gaspiller ?"
 description: "À l'heure du déjeuner, la file s'allonge devant le garbadrome. Frire à l'avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?"
 date: 2026-12-26
-categories: [Alimentation, Files d'attente, Commerce, Informel, Optimisation des processus]
+categories: [Alimentation, Files d'attente, Commerce, Informel]
 body-classes: sujet-hub
 citation: false
 statut: "En préparation"

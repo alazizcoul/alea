@@ -27,7 +27,7 @@ listing:
 </div>
 <script>
 (function(){
-const TH=["Monnaie", "Paiement", "Prix", "Épargne", "Crédit", "Assurance", "Commerce", "Marchés", "Consommation", "Transport", "Logistique", "Files d'attente", "Alimentation", "Agriculture", "Transformation", "Optimisation des processus", "Artisanat", "Énergie", "Eau", "Logement", "Ville", "Santé", "Éducation", "Emploi", "Ménages", "Entreprises", "Informel", "Numérique", "Environnement", "Déchets", "Temps"];
+const TH=["Monnaie", "Paiement", "Prix", "Épargne", "Crédit", "Assurance", "Commerce", "Marchés", "Consommation", "Transport", "Logistique", "Files d'attente", "Alimentation", "Agriculture", "Transformation", "Artisanat", "Énergie", "Eau", "Logement", "Ville", "Santé", "Éducation", "Emploi", "Ménages", "Entreprises", "Informel", "Numérique", "Environnement", "Déchets", "Temps"];
 function cats(el){try{return decodeURIComponent(atob(el.dataset.categories||'')).split(',').map(s=>s.trim()).filter(Boolean)}catch(e){return []}}
 function init(){
   const items=[...document.querySelectorAll('[data-categories]')];

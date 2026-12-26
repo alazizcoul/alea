@@ -2,7 +2,7 @@
 title: "Pourquoi un médecin de plus ne raccourcit-il pas toujours l'attente à l'hôpital ?"
 description: "Accueil, caisse, constantes, consultation, laboratoire, pharmacie : l'attente se forme à chaque étape. Faut-il plus de personnel, ou un parcours mieux agencé ?"
 date: 2026-12-26
-categories: [Santé, Files d'attente, Optimisation des processus]
+categories: [Santé, Files d'attente]
 body-classes: sujet-hub
 citation: false
 statut: "En préparation"
