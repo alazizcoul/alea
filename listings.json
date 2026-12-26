@@ -9,16 +9,14 @@
   {
     "listing": "/sujets/index.html",
     "items": [
+      "/sujets/garba-midi/index.html",
       "/sujets/attieke/index.html",
       "/sujets/petite-monnaie/index.html"
     ]
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/sujets/attieke/index.html",
-      "/sujets/petite-monnaie/index.html"
-    ]
+    "listing": "/sujets/attieke/index.html",
+    "items": []
   },
   {
     "listing": "/modeles/index.html",
@@ -28,7 +26,15 @@
     ]
   },
   {
-    "listing": "/sujets/attieke/index.html",
+    "listing": "/index.html",
+    "items": [
+      "/sujets/garba-midi/index.html",
+      "/sujets/attieke/index.html",
+      "/sujets/petite-monnaie/index.html"
+    ]
+  },
+  {
+    "listing": "/sujets/garba-midi/index.html",
     "items": []
   },
   {
