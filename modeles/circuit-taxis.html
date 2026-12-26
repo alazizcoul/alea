@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Aléa">
-<meta name="description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
+<meta name="description" content="Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 
-<title>La ligne de woro-woro – Aléa - l’économie du quotidien</title>
+<title>La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire – Aléa - l’économie du quotidien</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,14 +81,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles/fonts.css">
-<meta property="og:title" content="La ligne de woro-woro – Aléa - l’économie du quotidien">
-<meta property="og:description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
+<meta property="og:title" content="La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire – Aléa - l’économie du quotidien">
+<meta property="og:description" content="Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 <meta property="og:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta property="og:site_name" content="Aléa - l’économie du quotidien">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="La ligne de woro-woro – Aléa - l’économie du quotidien">
-<meta name="twitter:description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
+<meta name="twitter:title" content="La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire – Aléa - l’économie du quotidien">
+<meta name="twitter:description" content="Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 <meta name="twitter:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -148,6 +148,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul class="collapse">
   <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
+  <li><a href="#la-ligne-étudiée" id="toc-la-ligne-étudiée" class="nav-link" data-scroll-target="#la-ligne-étudiée">La ligne étudiée</a></li>
   <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
   <li><a href="#les-acteurs" id="toc-les-acteurs" class="nav-link" data-scroll-target="#les-acteurs">Les acteurs</a></li>
   <li><a href="#ce-qui-se-passe-pas-à-pas" id="toc-ce-qui-se-passe-pas-à-pas" class="nav-link" data-scroll-target="#ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</a></li>
@@ -167,12 +168,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">La ligne de woro-woro</h1>
+<h1 class="title">La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire</h1>
 </div>
 
 <div>
   <div class="description">
-    Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.
+    Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.
   </div>
 </div>
 
@@ -198,10 +199,11 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.2 · En construction</li>
+<li><strong>Version :</strong> 0.3 · En construction</li>
 <li><strong>Type :</strong> simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)</li>
 <li><strong>Outils :</strong> AnyLogic (Process Modeling Library et agents)</li>
-<li><strong>Niveau :</strong> modèle de mécanisme. Les règles établies viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu’ils n’ont pas été comptés.</li>
+<li><strong>Ligne :</strong> woro-woro Saint-Jean – Angré Pétro Ivoire, par le boulevard Latrille (Cocody, Abidjan)</li>
+<li><strong>Niveau :</strong> modèle de mécanisme sur une ligne réelle. Le tracé, les temps de parcours, les tarifs et l’organisation viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu’ils n’ont pas été comptés.</li>
 <li><strong>Sujets :</strong> <a href="../sujets/petite-monnaie/index.html">la petite monnaie</a> ; à venir, l’attente au départ des woro-woro</li>
 </ul>
 </div>
@@ -209,6 +211,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="la-question">La question</h2>
 <p>Une ligne de woro-woro doit servir trois intérêts qui se contredisent : les passagers veulent partir tout de suite, les chauffeurs veulent partir pleins, et les propriétaires veulent une bonne recette chaque jour. À chaque bout de la ligne se forment deux files qui dépendent l’une de l’autre : des passagers qui attendent des voitures, et des voitures qui attendent des passagers. Le matin, la première s’allonge dans le quartier d’habitation pendant que la seconde s’allonge au quartier d’activités. Le soir, c’est l’inverse.</p>
 <p><strong>Avec les mêmes voitures, quelles règles réduiraient l’attente des passagers sans réduire la recette des chauffeurs ?</strong></p>
+</section>
+<section id="la-ligne-étudiée" class="level2">
+<h2 class="anchored" data-anchor-id="la-ligne-étudiée">La ligne étudiée</h2>
+<p>La ligne de woro-woro <strong>Saint-Jean – Angré Pétro Ivoire</strong> relie le sud et le nord de Cocody par le boulevard Latrille. Elle figure, dans les deux sens, parmi les lignes de woro-woro relevées sur la carte collaborative OpenStreetMap. Au nord, Angré est surtout résidentiel ; au sud, Saint-Jean et les Deux-Plateaux concentrent commerces, bureaux et correspondances. Le matin, le flux va donc surtout vers le sud ; le soir, vers le nord.</p>
+<p>C’est aussi le tracé de la future ligne 2 du BRT : environ 9 km et 13 stations entre Pétro Ivoire et l’Hôtel Ivoire. Le même modèle servira plus tard à étudier ce que l’arrivée du BRT change pour les woro-woro.</p>
+<p>Le boulevard mesure 37 à 44 m de large, avec deux voies par sens et un terre-plein central, et compte 37 carrefours.</p>
 </section>
 <section id="ce-que-le-modèle-représente" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-représente">Ce que le modèle représente</h2>
@@ -366,34 +374,70 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Voitures sur la ligne</td>
-<td>17 à 39</td>
-<td>25</td>
-<td>Zirihi (2015) : lignes au départ d’une grande gare</td>
-</tr>
-<tr class="even">
-<td>Places par voiture</td>
-<td>3 à 5</td>
-<td>4</td>
-<td>Études sur les woro-woro</td>
-</tr>
-<tr class="odd">
 <td>Longueur de la ligne</td>
-<td>5 à 8 km</td>
-<td>6 km</td>
-<td>Hypothèse</td>
+<td>8 à 9 km</td>
+<td>9 km</td>
+<td>Tracé de la ligne 2 du BRT (Kouakou et al., 2024 ; ministère des Transports)</td>
 </tr>
 <tr class="even">
-<td>Durée d’un aller</td>
-<td>10 à 60 min selon l’heure et le sens</td>
-<td>20 min en heure creuse</td>
-<td>Kouakou et al.&nbsp;(2024), pour l’ordre de grandeur</td>
+<td>Durée d’un aller, sens nord-sud</td>
+<td>10 à 56 min le matin ; 20 à 37 min en journée ; 8 à 10 min le soir</td>
+<td>selon l’heure</td>
+<td>Kouakou et al.&nbsp;(2024)</td>
 </tr>
 <tr class="odd">
-<td>Kilomètres par jour et par chauffeur</td>
-<td>180 à 300 km</td>
-<td>250 km</td>
-<td>Études sur les woro-woro</td>
+<td>Durée d’un aller, sens sud-nord</td>
+<td>8 à 14 min le matin ; 17 à 25 min en journée ; 37 à 117 min le soir ; 8 à 16 min la nuit</td>
+<td>selon l’heure</td>
+<td>Kouakou et al.&nbsp;(2024)</td>
+</tr>
+<tr class="even">
+<td>Voitures sur la ligne</td>
+<td>20 à 40</td>
+<td>30</td>
+<td>Hypothèse. Repères : 265 woro-woro recensés sur le boulevard (AMUGA, 2021, cité par Kouakou et al.) ; 17 à 39 voitures par ligne dans une grande gare (Zirihi, 2015) ; une ligne communale estimée à 30 voitures (Zirihi, 2015)</td>
+</tr>
+<tr class="odd">
+<td>Places par voiture</td>
+<td>4</td>
+<td>4</td>
+<td>Pratique courante</td>
+</tr>
+<tr class="even">
+<td>Prix de la course</td>
+<td>150 à 350 F (moyenne 200 F en 2019)</td>
+<td>300 F</td>
+<td>Nodalis et Transitec (2019), à actualiser</td>
+</tr>
+<tr class="odd">
+<td>Recette journalière versée au propriétaire</td>
+<td>environ 14 000 F</td>
+<td>14 000 F</td>
+<td>Le360 (2021), à confirmer pour cette ligne</td>
+</tr>
+<tr class="even">
+<td>Chauffeurs par voiture</td>
+<td>un titulaire et un second</td>
+<td>2</td>
+<td>Zirihi (2015)</td>
+</tr>
+<tr class="odd">
+<td>Ticket de gare</td>
+<td>100 F par jour pour un taxi communal</td>
+<td>100 F</td>
+<td>Zirihi (2015)</td>
+</tr>
+<tr class="even">
+<td>Commission au syndicat</td>
+<td>300 à 700 F par jour</td>
+<td>500 F</td>
+<td>ITF (2023)</td>
+</tr>
+<tr class="odd">
+<td>Patente et vignette</td>
+<td>environ 135 500 F et 35 000 F par an</td>
+<td>—</td>
+<td>Zirihi (2015)</td>
 </tr>
 <tr class="even">
 <td>Places de chargement par gare</td>
@@ -402,30 +446,12 @@ ul.task-list li input[type="checkbox"] {
 <td>Hypothèse</td>
 </tr>
 <tr class="odd">
-<td>Commission au syndicat</td>
-<td>300 à 700 F par jour</td>
-<td>500 F</td>
-<td>ITF (2023)</td>
-</tr>
-<tr class="even">
-<td>Prix de la course</td>
-<td>à fixer</td>
-<td>300 F</td>
-<td>Hypothèse</td>
-</tr>
-<tr class="odd">
-<td>Versement au propriétaire</td>
-<td>à établir</td>
-<td>—</td>
-<td>À recueillir</td>
-</tr>
-<tr class="even">
 <td>Patience des passagers</td>
 <td>à établir</td>
 <td>—</td>
 <td>Hypothèse, à faire varier</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Arrivées de passagers</td>
 <td>voir ci-dessous</td>
 <td>—</td>
@@ -433,7 +459,8 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Les arrivées de passagers (hypothèse de départ).</strong> Un quartier d’habitation (A) et un quartier d’activités (B), avec un rythme qui change selon l’heure :</p>
+<p><strong>Un repère sur la demande.</strong> La ligne 2 du BRT est prévue pour environ 146 600 à 175 000 voyageurs par jour selon les sources, sur le même corridor. Les taxis-compteurs font environ 13 % des déplacements sur le boulevard. Ces chiffres ne disent pas combien de passagers prennent les woro-woro de cette ligne, mais ils fixent l’ordre de grandeur.</p>
+<p><strong>Les arrivées de passagers (hypothèse de départ).</strong> Angré, quartier d’habitation (A), et Saint-Jean, quartier d’activités (B), avec un rythme qui change selon l’heure :</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -480,7 +507,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Un contrôle de cohérence.</strong> 250 km par jour sur une ligne de 6 km font environ 20 allers-retours. Avec des allers de 20 minutes, il ne resterait presque pas de temps d’attente en gare sur une journée de 16 heures. Le modèle devra montrer laquelle des hypothèses est trop optimiste : la durée des trajets, les kilomètres par jour, ou la longueur de la ligne.</p>
+<p><strong>Un contrôle de cohérence.</strong> Avec une recette de 14 000 F, quatre passagers à 300 F et des allers souvent incomplets, une voiture doit faire au moins une dizaine d’allers par jour pour couvrir la recette et le carburant. Avec des allers de 20 à 60 minutes selon l’heure, il reste peu de temps d’attente en gare aux heures de pointe. Le modèle devra retrouver un équilibre plausible entre recette, nombre d’allers et attente.</p>
 </section>
 <section id="les-scénarios" class="level2">
 <h2 class="anchored" data-anchor-id="les-scénarios">Les scénarios</h2>
@@ -600,8 +627,11 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="sources">Sources</h2>
 <ul>
 <li>ITF (2023). Évaluation de l’impact d’un projet de BRT et de métro sur les travailleurs du transport informel (fonctionnement des gares, chargeurs, commissions).</li>
-<li>Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). <em>Revue Ivoirienne de Géographie des Savanes</em>, n° 17, p.&nbsp;305-325 (temps de parcours selon l’heure).</li>
-<li>Zirihi (2015). Mémoire de master sur les woro-woro (lignes et nombre de véhicules au départ d’une gare).</li>
+<li>Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). Analyse prospective de la contribution de la ligne 2 du BRT à l’amélioration des déplacements entre Hôtel Ivoire et Angré Petro Ivoire à Cocody. <em>Revue Ivoirienne de Géographie des Savanes</em>, n° 17, p.&nbsp;305-325.</li>
+<li>Zirihi Y.J. (2015). <em>Socio-histoire d’une offre alternative de transport urbain : étude du cas des « woro-woro » de Yopougon</em>. Thèse de doctorat, Université Alassane Ouattara.</li>
+<li>Le360 (2021). Les wôrô-wôrô, ces taxis communaux populaires (recette journalière).</li>
+<li>Nodalis et Transitec (2019). BRT Abidjan, étude de structuration, rapport de diagnostic (parc par commune, tarifs).</li>
+<li>OpenStreetMap, contributeurs. Lignes de woro-woro du boulevard Latrille.</li>
 <li>Ndibatya I. (2021). <em>Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency</em>. Thèse de doctorat, Stellenbosch University.</li>
 </ul>
 
