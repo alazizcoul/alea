@@ -3,7 +3,7 @@ title: "La ligne de woro-woro Saint-Jean – Angré Pétro Ivoire"
 description: "Une ligne réelle de Cocody, par le boulevard Latrille, entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l'attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie."
 statut: "En construction"
 sujets: "Petite monnaie ; transport"
-version: "0.4"
+version: "0.5"
 ---
 
 ::: {.cas}
@@ -70,6 +70,25 @@ Les arrêts habituels de la ligne, dans l'ordre, avec le temps et la distance de
 
 Les distances sont mesurées à vol d'oiseau entre arrêts ; la longueur du tracé est de 8,0 km dans chaque sens. Les temps sont ceux du relevé : environ 30 minutes, ce qui correspond aux heures creuses. Aux heures de pointe, l'article de 2024 donne jusqu'à 56 minutes vers le sud le matin et jusqu'à 117 minutes vers le nord le soir.
 
+## Le petit réseau autour de la ligne
+
+Aucun arrêt de la ligne n'est desservi par elle seule. Dans un rayon de 200 m, on compte de 5 à 12 trajets de woro-woro par arrêt, auxquels s'ajoutent des bus et des gbakas ; en tout, 41 trajets de woro-woro partagent au moins un arrêt avec la ligne. Un passager qui va à 2 Plateaux monte dans la première voiture qui va dans son sens, quelle que soit sa destination finale : les lignes se partagent les passagers des tronçons communs.
+
+Le modèle suit donc quatre lignes, qui forment une boucle et partagent leurs arrêts :
+
+![Les quatre lignes de woro-woro du petit réseau, d'après le relevé de 2021.](../assets/img/modeles/reseau-latrille.png){fig-alt="Carte des quatre lignes de woro-woro : Saint-Jean – Pétro Ivoire, Saint-Jean – Angré Château, Saint-Jean – Abobo Azur Mobil et Abobo Azur Mobil – Angré Château, qui se rejoignent sur le boulevard Latrille."}
+
+| Ligne | Sens | Longueur | Durée relevée | Intervalle relevé | Arrêts |
+|---|---|---:|---:|---|---:|
+| Saint-Jean ↔ Pétro Ivoire | chaque sens | 8,0 km | 29 à 30 min | 5 min | 9 |
+| Saint-Jean ↔ Angré Château | vers Angré Château | 9,9 km | 40 min | 5 min | 12 |
+| | vers Saint-Jean | 9,9 km | 45 min | 5 min | 11 |
+| Saint-Jean ↔ Abobo Azur Mobil | chaque sens | 9,2 à 9,3 km | 30 à 35 min | 60 min | 6 |
+| Abobo Azur Mobil ↔ Angré Château | vers Angré Château | 4,2 km | 20 min | 60 min | 4 |
+| | vers Abobo Azur Mobil | 4,8 km | 30 min | 60 min | 5 |
+
+Entre Saint-Jean et Pétro Ivoire, la ligne vers Angré Château suit exactement la ligne étudiée avant de continuer au nord ; c'est sa principale concurrente. La ligne vers Abobo Azur Mobil quitte le boulevard par l'ouest entre 2 Plateaux et Espace Opéra. La petite ligne Abobo Azur Mobil – Angré Château ferme la boucle au nord. Les intervalles du relevé distinguent les lignes fortes des lignes faibles, mais ce ne sont pas des comptages. Les bus, les gbakas et les autres woro-woro restent en arrière-plan : une part des passagers part avec eux.
+
 ## Ce que le modèle représente
 
 Deux gares, quelques arrêts entre les deux, et des voitures qui font des allers-retours toute la journée.
@@ -108,12 +127,13 @@ Deux gares, quelques arrêts entre les deux, et des voitures qui font des allers
 
 ## Ce qui se passe, pas à pas
 
-1. Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l'heure.
-2. En gare, les voitures attendent leur tour dans l'ordre d'arrivée ; le chargeur remplit la voiture en tête.
-3. La voiture part selon la règle du scénario : pleine, après un temps d'attente maximal, ou sur décision d'un régulateur.
-4. En route, elle dépose et prend des passagers aux arrêts s'il reste des places.
-5. À l'autre gare, elle dépose ses passagers, rejoint la file, et recommence.
-6. En fin de journée, le chauffeur verse la recette convenue au propriétaire et garde le reste.
+1. Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l'heure, avec une destination.
+2. Il monte dans la première voiture, de n'importe quelle ligne du réseau, qui va vers sa destination et qui a une place ; une part des passagers part avec un bus ou un gbaka.
+3. En gare, les voitures attendent leur tour dans l'ordre d'arrivée ; le chargeur remplit la voiture en tête.
+4. La voiture part selon la règle du scénario : pleine, après un temps d'attente maximal, ou sur décision d'un régulateur.
+5. En route, elle dépose et prend des passagers aux arrêts s'il reste des places.
+6. À l'autre gare, elle dépose ses passagers, rejoint la file, et recommence.
+7. En fin de journée, le chauffeur verse la recette convenue au propriétaire et garde le reste.
 
 ## Ce qui est établi, ce qui est supposé
 
