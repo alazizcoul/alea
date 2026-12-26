@@ -1,23 +1,30 @@
 ---
-title: "Le circuit de taxis"
-description: "Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l'attente, le remplissage et la monnaie."
+title: "La ligne de woro-woro"
+description: "Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l'attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie."
 statut: "En construction"
-sujets: "Petite monnaie"
-version: "0.1"
+sujets: "Petite monnaie ; transport"
+version: "0.2"
 ---
 
 ::: {.cas}
 **Fiche du modèle**
 
 - **Version :** {{< meta version >}} · {{< meta statut >}}
-- **Type :** simulation à événements discrets, avec des acteurs qui décident
-- **Outils :** prototype en Python (SimPy) ; animation dans AnyLogic
-- **Sujets :** [la petite monnaie](../sujets/petite-monnaie/index.qmd) ; plus tard, l'attente au départ des woro-woro
+- **Type :** simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)
+- **Outils :** AnyLogic (Process Modeling Library et agents)
+- **Niveau :** modèle de mécanisme. Les règles établies viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu'ils n'ont pas été comptés.
+- **Sujets :** [la petite monnaie](../sujets/petite-monnaie/index.qmd) ; à venir, l'attente au départ des woro-woro
 :::
+
+## La question
+
+Une ligne de woro-woro doit servir trois intérêts qui se contredisent : les passagers veulent partir tout de suite, les chauffeurs veulent partir pleins, et les propriétaires veulent une bonne recette chaque jour. À chaque bout de la ligne se forment deux files qui dépendent l'une de l'autre : des passagers qui attendent des voitures, et des voitures qui attendent des passagers. Le matin, la première s'allonge dans le quartier d'habitation pendant que la seconde s'allonge au quartier d'activités. Le soir, c'est l'inverse.
+
+**Avec les mêmes voitures, quelles règles réduiraient l'attente des passagers sans réduire la recette des chauffeurs ?**
 
 ## Ce que le modèle représente
 
-Une ligne de woro-woro : une gare à chaque bout, quelques points d'arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s'il reste de la place, paient, et descendent plus loin.
+Deux gares, quelques arrêts entre les deux, et des voitures qui font des allers-retours toute la journée.
 
 ```{=html}
 <div class="carte-wrap">
@@ -44,53 +51,110 @@ Une ligne de woro-woro : une gare à chaque bout, quelques points d'arrêt entre
 
 | Acteur | Ce qu'il a | Ce qu'il décide |
 |---|---|---|
-| Taxi et chauffeur | 4 places, des pièces et des billets, une recette à verser | Partir maintenant ou attendre d'être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces |
-| Passager | Une destination, un moyen de paiement (appoint, billet, téléphone) | Attendre, prendre un autre taxi, accepter d'arrondir |
-| Commerçante de la gare | Des pièces et des ventes | Échanger ou non des pièces avec les chauffeurs |
-| Propriétaire du véhicule | — | Le montant du versement journalier |
+| Passager | Une heure d'arrivée, une destination, une patience | Attendre, partir à pied ou prendre un autre moyen |
+| Chauffeur et voiture | 4 places, une recette à verser au propriétaire | Attendre d'être plein ou partir ; repartir à vide ou non ; rester sur la ligne ou en changer |
+| Chargeur | — | Orienter les passagers vers la voiture en tête de file |
+| Gare | Une zone d'attente des voitures, une ou deux places de chargement | — |
+| Propriétaire | Le véhicule | Le montant et la forme du versement journalier |
+| Tronçon de route | Une longueur | — (sa durée varie selon l'heure) |
 
 ## Ce qui se passe, pas à pas
 
-1. Un passager arrive à un arrêt, à un moment tiré au hasard.
-2. Un taxi passe : s'il reste une place, le passager monte.
-3. Le passager paie ; le chauffeur rend la monnaie s'il le peut, ou refuse.
-4. Le taxi roule jusqu'à l'arrêt suivant ; des passagers descendent.
-5. En gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.
-6. En fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain.
+1. Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l'heure.
+2. En gare, les voitures attendent leur tour dans l'ordre d'arrivée ; le chargeur remplit la voiture en tête.
+3. La voiture part selon la règle du scénario : pleine, après un temps d'attente maximal, ou sur décision d'un régulateur.
+4. En route, elle dépose et prend des passagers aux arrêts s'il reste des places.
+5. À l'autre gare, elle dépose ses passagers, rejoint la file, et recommence.
+6. En fin de journée, le chauffeur verse la recette convenue au propriétaire et garde le reste.
+
+## Ce qui est établi, ce qui est supposé
+
+| Règle | État | Source |
+|---|---|---|
+| Le tour de départ se fait au premier arrivé, premier servi | Établi | ITF (2023) |
+| Des chargeurs remplissent les voitures, souvent deux par gare | Établi | ITF (2023) |
+| Une commission est versée au syndicat par véhicule et par jour | Établi | ITF (2023) |
+| Le chauffeur verse une somme fixe au propriétaire et garde le reste | Pratique courante, à confirmer | Études sur les woro-woro |
+| À l'autre bout, le chauffeur attend d'être plein avant de repartir | Supposé | À observer |
+| Le chauffeur ramasse des passagers en route au retour | Supposé | À observer |
+| Le chauffeur abandonne une ligne peu rentable | Supposé ; observé ailleurs | Ndibatya (2021), Kampala |
 
 ## Les paramètres
 
-Chaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l'observation.
+Chaque paramètre incertain prend une valeur de référence, puis varie dans sa fourchette pour voir si le résultat change.
 
-| Paramètre | Loi envisagée | Valeur |
+| Paramètre | Fourchette | Référence | Source |
+|---|---|---|---|
+| Voitures sur la ligne | 17 à 39 | 25 | Zirihi (2015) : lignes au départ d'une grande gare |
+| Places par voiture | 3 à 5 | 4 | Études sur les woro-woro |
+| Longueur de la ligne | 5 à 8 km | 6 km | Hypothèse |
+| Durée d'un aller | 10 à 60 min selon l'heure et le sens | 20 min en heure creuse | Kouakou et al. (2024), pour l'ordre de grandeur |
+| Kilomètres par jour et par chauffeur | 180 à 300 km | 250 km | Études sur les woro-woro |
+| Places de chargement par gare | 1 à 2 | 2 | Hypothèse |
+| Commission au syndicat | 300 à 700 F par jour | 500 F | ITF (2023) |
+| Prix de la course | à fixer | 300 F | Hypothèse |
+| Versement au propriétaire | à établir | — | À recueillir |
+| Patience des passagers | à établir | — | Hypothèse, à faire varier |
+| Arrivées de passagers | voir ci-dessous | — | Hypothèse |
+
+**Les arrivées de passagers (hypothèse de départ).** Un quartier d'habitation (A) et un quartier d'activités (B), avec un rythme qui change selon l'heure :
+
+| Période | A vers B (passagers/h) | B vers A (passagers/h) |
+|---|---:|---:|
+| 5 h 30 – 7 h | 120 | 30 |
+| 7 h – 9 h | 250 | 60 |
+| 9 h – 12 h | 90 | 70 |
+| 12 h – 14 h | 110 | 110 |
+| 14 h – 17 h | 80 | 100 |
+| 17 h – 20 h | 60 | 250 |
+| 20 h – 22 h | 30 | 100 |
+
+**Un contrôle de cohérence.** 250 km par jour sur une ligne de 6 km font environ 20 allers-retours. Avec des allers de 20 minutes, il ne resterait presque pas de temps d'attente en gare sur une journée de 16 heures. Le modèle devra montrer laquelle des hypothèses est trop optimiste : la durée des trajets, les kilomètres par jour, ou la longueur de la ligne.
+
+## Les scénarios
+
+| | Scénario | Ce qui change |
 |---|---|---|
-| Arrivées de passagers à chaque arrêt | Poisson, avec un rythme qui varie dans la journée | à estimer |
-| Destination du passager | Répartition entre les arrêts suivants | à estimer |
-| Moyen de paiement | Part de l'appoint, des billets de 500, 1 000 et 2 000 F, du téléphone | à estimer |
-| Durée de chaque tronçon | Loi lognormale (trafic) | à estimer |
-| Nombre de taxis sur la ligne | Fixe, varié d'un scénario à l'autre | à fixer |
-| Pièces au départ du chauffeur | Répartition observée | à estimer |
-| Prix de la course | Fixe | à fixer |
+| S0 | Référence | Premier arrivé, premier servi ; chaque voiture part pleine. |
+| S1 | Départ après un temps maximal | La voiture part au bout de X minutes, même incomplète. |
+| S2 | Retours régulés | Un régulateur renvoie des voitures, à vide si nécessaire, vers la gare où les passagers attendent. |
+| S3 | Flotte répartie selon l'heure | Une partie des voitures est placée le matin au quartier d'habitation, le soir au quartier d'activités. |
+| S4 | Forme du versement | Versement fixe, ou partage en pourcentage de la recette. |
+| S5 | Recettes mises en commun | Exploratoire : les chauffeurs partagent leurs recettes, ce qui rend acceptables les retours à vide. |
+| S6 | Taille de la flotte | Plus ou moins de voitures, à règles inchangées. |
 
 ## Ce que le modèle mesure
 
-- l'attente des passagers aux arrêts et des taxis en gare ;
-- le taux de remplissage des taxis ;
-- les refus de rendre la monnaie, et à quels moments ;
-- les pièces et les billets dans chaque caisse au fil de la journée ;
-- la recette par taxi et les courses manquées.
+- **Pour les passagers :** l'attente moyenne, l'attente des 5 % les moins bien servis, la part de ceux qui renoncent.
+- **Pour les chauffeurs :** la recette et le gain net du jour, le nombre de rotations, le temps passé en gare, les kilomètres à vide.
+- **Pour la ligne :** les passagers transportés, le taux de remplissage, la saturation des gares.
+
+## Les publications possibles
+
+- Pourquoi attend-on un woro-woro alors que d'autres attendent des clients à l'autre bout de la ligne ?
+- Avec les mêmes voitures, combien de minutes d'attente pourrait-on économiser chaque matin ?
+- Combien coûte la quatrième place, au chauffeur et aux passagers ?
+- Le versement journalier pousse-t-il les chauffeurs à faire attendre tout le monde ?
 
 ## Les modules
 
-Le circuit reste le même ; on change seulement le module qui porte la question.
+La ligne reste la même ; on ajoute le module qui porte la question.
 
-| Module | Question | Sujet |
+| Module | Question | État |
 |---|---|---|
-| Paiement et monnaie | Pourquoi la monnaie manque, et quels scénarios l'évitent | [Petite monnaie](../sujets/petite-monnaie/index.qmd) |
-| Règle de départ | Partir plein ou partir à l'heure | à venir |
+| Règles de départ et répartition de la flotte | Cette fiche | Version 0.2 |
+| Paiement et monnaie | Pourquoi la monnaie manque, et ce qui l'évite | Avec une équipe d'enquête |
+| Gare détaillée | Stationnement, manœuvres, chargeurs, encaissement | Avec une équipe d'enquête |
 
 ## Hypothèses et limites
 
-- Le circuit est une ligne simple, sans correspondances.
-- Les comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.
-- Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.
+- Une ligne simple, sans correspondances ni concurrence d'autres moyens de transport.
+- Les comportements suivent des règles simples, à confronter à l'observation.
+- Les arrivées de passagers sont supposées. Tant qu'elles n'ont pas été comptées, les résultats montrent des mécanismes, pas des valeurs à appliquer.
+
+## Sources
+
+- ITF (2023). Évaluation de l'impact d'un projet de BRT et de métro sur les travailleurs du transport informel (fonctionnement des gares, chargeurs, commissions).
+- Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). *Revue Ivoirienne de Géographie des Savanes*, n° 17, p. 305-325 (temps de parcours selon l'heure).
+- Zirihi (2015). Mémoire de master sur les woro-woro (lignes et nombre de véhicules au départ d'une gare).
+- Ndibatya I. (2021). *Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency*. Thèse de doctorat, Stellenbosch University.
