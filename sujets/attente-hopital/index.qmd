@@ -1,0 +1,155 @@
+---
+title: "Pourquoi un médecin de plus ne raccourcit-il pas toujours l'attente à l'hôpital ?"
+description: "Accueil, caisse, constantes, consultation, laboratoire, pharmacie : l'attente se forme à chaque étape. Faut-il plus de personnel, ou un parcours mieux agencé ?"
+date: 2026-12-26
+categories: [Santé, Files d'attente, Optimisation des processus]
+body-classes: sujet-hub
+citation: false
+statut: "En préparation"
+image: ../../assets/img/sujets/accueil.jpg
+listing:
+  - id: sources
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Sources"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, description]
+    field-display-names: {date: "Date", title: "Source", categories: "Type", description: "Ce qu'elle apporte"}
+  - id: publications
+    contents: ["*.qmd", "!index.qmd"]
+    exclude: {categories: ["Sources", "Coulisses"]}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date asc"
+    fields: [date, title, categories, nature, description]
+    field-display-names: {date: "Date", title: "Publication", categories: "Type", nature: "Nature", description: "En bref"}
+  - id: coulisses
+    contents: ["*.qmd", "!index.qmd"]
+    include: {categories: "Coulisses"}
+    type: table
+    sort-ui: false
+    filter-ui: false
+    sort: "date desc"
+    fields: [date, title, description]
+    field-display-names: {date: "Date", title: "Note", description: "En bref"}
+---
+
+![](../../assets/img/sujets/accueil.jpg){.sujet-illu fig-alt="Illustration du sujet"}
+
+## Constat
+
+::: {.fiche-q}
+On arrive tôt, on paie, on attend, on voit le médecin, on repaie, on attend encore. Pour raccourcir la matinée, faut-il plus de personnel, ou un parcours mieux agencé ?
+:::
+
+[Statut : {{< meta statut >}}]{.statut}
+
+::: {.cas}
+**Le cas étudié**
+
+- **Lieu :** un centre de santé urbain type, au premier niveau du parcours de soins.
+- **Activité :** les consultations externes d'une matinée, de l'arrivée à la sortie de la pharmacie.
+- **Avec :** les agents d'accueil, les caissiers, les infirmiers, les médecins, le laboratoire, la pharmacie et les patients.
+- **Données :** des études publiées, en Côte d'Ivoire et ailleurs, puis, si possible, les statistiques d'un établissement partenaire.
+:::
+
+Un patient passe par plusieurs étapes : accueil et dossier, caisse, prise des constantes, consultation, de nouveau caisse pour les examens, laboratoire, retour chez le médecin, pharmacie. À chaque étape se forme une file. Quand on renforce une étape, la file ne disparaît pas toujours : elle peut se déplacer vers la suivante.
+
+Une étude menée dans un hôpital de Dar es Salaam (Tanzanie) l'a montré : ajouter seulement des médecins n'y réduisait pas l'attente, alors qu'un médecin et un agent d'accueil de plus la réduisaient nettement. Ce résultat tient-il dans un parcours où l'on passe deux ou trois fois à la caisse ?
+
+## Problèmes
+
+- Tout le monde arrive à l'ouverture, alors que le personnel s'installe progressivement.
+- Le patient paie à plusieurs reprises, et chaque passage à la caisse ajoute une file.
+- Les résultats de laboratoire reviennent par vagues, et renvoient beaucoup de patients chez le médecin au même moment.
+- La présence effective du personnel varie d'un jour à l'autre.
+- Une longue attente fait perdre une matinée de travail, et pousse certains à renoncer aux soins.
+
+## Acteurs
+
+| Acteur | Rôle dans le parcours | Ce qui est en jeu pour lui |
+|---|---|---|
+| Patients et accompagnants | Arrivent, paient, attendent, consultent. | Temps perdu, coût, qualité des soins. |
+| Agents d'accueil | Ouvrent le dossier, vérifient l'assurance. | Charge de travail. |
+| Caissiers | Encaissent la consultation, les examens, les médicaments. | Rythme, exactitude des recettes. |
+| Infirmiers | Prennent les constantes, orientent. | Charge de travail. |
+| Médecins | Consultent, prescrivent, revoient les résultats. | Temps par patient, nombre de patients. |
+| Laboratoire et pharmacie | Prélèvent, analysent, délivrent. | Délai de rendu, ruptures. |
+| Direction de l'établissement | Organise le parcours et les horaires. | Qualité du service, coûts. |
+
+## Questions à explorer
+
+| | Question | Où en est-on |
+|---|---|---|
+| 1 | Où se forme l'attente, et à quelle heure ? | à venir |
+| 2 | Un médecin de plus réduit-il l'attente, ou la file passe-t-elle à l'accueil ou à la caisse ? | à venir |
+| 3 | Que gagne-t-on en payant tout en une fois, au lieu de passer plusieurs fois à la caisse ? | à venir |
+| 4 | Des arrivées échelonnées (tickets par tranche horaire, rendez-vous) changent-elles plus que du personnel en plus ? | à venir |
+| 5 | Quel est l'effet des absences et des retards du personnel, à effectif théorique égal ? | à venir |
+
+## Démonstration
+
+Il est 7 h. Quarante patients attendent déjà. L'accueil ouvre ; les médecins arrivent entre 8 h et 9 h.
+
+À 8 h 30, la salle de consultation est prête, mais seuls quinze patients ont un dossier et un reçu : les autres sont encore à l'accueil ou à la caisse. Un médecin de plus attendrait, lui aussi.
+
+Vers 10 h, les premiers résultats de laboratoire arrivent tous ensemble. Les patients reviennent chez le médecin en même temps que les nouveaux arrivants, puis repassent à la caisse pour les médicaments.
+
+Renforcer la consultation ne sert donc à rien tant que l'accueil et la caisse ne suivent pas. Mais renforcer l'accueil seul déplace la file vers les médecins. La bonne combinaison dépend de l'heure, du nombre de patients et de qui est présent ce jour-là. Pour la trouver, il faut rejouer des centaines de matinées.
+
+::: {.note}
+**Illustration.** Chiffres choisis pour illustrer le mécanisme. Le modèle s'appuiera sur les durées et les attentes publiées.
+:::
+
+## Vidéo
+
+::: {.video-attente}
+Vidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses.
+:::
+
+## Et si… ? {#et-si .te}
+
+Les scénarios comparés, sur les mêmes matinées et les mêmes arrivées de patients :
+
+| | Scénario | Ce qui change | État |
+|---|---|---|---|
+| S1 | Un médecin de plus | Le renfort qui paraît évident. | à simuler |
+| S2 | Un médecin et un agent d'accueil de plus | Le résultat de l'étude de Dar es Salaam : tient-il ici ? | à simuler |
+| S3 | Une caisse unique | Le patient paie consultation et examens en une fois, ou les paiements se font sans file séparée. | à simuler |
+| S4 | Des arrivées échelonnées | Tickets par tranche horaire, ou rendez-vous. | à simuler |
+| S5 | Des résultats rendus au fil de l'eau | Le laboratoire rend les résultats dès qu'ils sont prêts, plutôt que par vagues. | à simuler |
+| S6 | Le même effectif, toujours présent | L'effet de la présence effective du personnel, à effectif égal. | à simuler |
+
+Le modèle devra d'abord retrouver la répartition des attentes observée en Côte d'Ivoire (environ deux patients sur trois reçus en moins de 30 minutes, un sur dix au-delà d'une heure, selon l'enquête nationale de 2021) avant de tester les scénarios.
+
+On comparera, pour chacun : l'attente totale, l'attente à chaque étape, la part des patients qui attendent plus d'une heure, et l'heure de sortie du dernier patient.
+
+## Ce qu'on en tire
+
+Rien de conclu pour le moment.
+
+## Les publications
+
+::: {#publications}
+:::
+
+## Sur quoi cela repose
+
+- Msengwa A.S., Rashid J. et Mniachi R.A. (2020). Waiting time and Resource Allocation for Out-patient Department: A case of Mwananyamala Hospital in Dar es Salaam. *Tanzania Journal of Population Studies and Development*, 27(1), 64-81.
+- Institut national de la statistique et ministère de la Santé (2021). *Enquête sur les indicateurs des prestations de services de santé (EIPS) en Côte d'Ivoire*.
+- Cour des comptes de Côte d'Ivoire. Audit d'un centre hospitalier universitaire (description du circuit des paiements).
+
+::: {#sources}
+:::
+
+## Partenaires
+
+Les établissements de santé qui accepteraient de partager des statistiques anonymisées de leurs files d'attente sont les bienvenus. [Proposer de participer](../../proposer.qmd).
+
+## Coulisses
+
+::: {#coulisses}
+:::
