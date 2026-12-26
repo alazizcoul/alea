@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Aléa">
-<meta name="description" content="Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.">
+<meta name="description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 
-<title>Le circuit de taxis – Aléa - l’économie du quotidien</title>
+<title>La ligne de woro-woro – Aléa - l’économie du quotidien</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -81,14 +81,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="../styles/fonts.css">
-<meta property="og:title" content="Le circuit de taxis – Aléa - l’économie du quotidien">
-<meta property="og:description" content="Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.">
+<meta property="og:title" content="La ligne de woro-woro – Aléa - l’économie du quotidien">
+<meta property="og:description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 <meta property="og:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta property="og:site_name" content="Aléa - l’économie du quotidien">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta name="twitter:title" content="Le circuit de taxis – Aléa - l’économie du quotidien">
-<meta name="twitter:description" content="Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.">
+<meta name="twitter:title" content="La ligne de woro-woro – Aléa - l’économie du quotidien">
+<meta name="twitter:description" content="Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.">
 <meta name="twitter:image" content="https://alazizcoul.github.io/alea/assets/img/apercu.png">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -147,13 +147,18 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Sur cette page</h2>
    
   <ul class="collapse">
-  <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link active" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
+  <li><a href="#la-question" id="toc-la-question" class="nav-link active" data-scroll-target="#la-question">La question</a></li>
+  <li><a href="#ce-que-le-modèle-représente" id="toc-ce-que-le-modèle-représente" class="nav-link" data-scroll-target="#ce-que-le-modèle-représente">Ce que le modèle représente</a></li>
   <li><a href="#les-acteurs" id="toc-les-acteurs" class="nav-link" data-scroll-target="#les-acteurs">Les acteurs</a></li>
   <li><a href="#ce-qui-se-passe-pas-à-pas" id="toc-ce-qui-se-passe-pas-à-pas" class="nav-link" data-scroll-target="#ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</a></li>
+  <li><a href="#ce-qui-est-établi-ce-qui-est-supposé" id="toc-ce-qui-est-établi-ce-qui-est-supposé" class="nav-link" data-scroll-target="#ce-qui-est-établi-ce-qui-est-supposé">Ce qui est établi, ce qui est supposé</a></li>
   <li><a href="#les-paramètres" id="toc-les-paramètres" class="nav-link" data-scroll-target="#les-paramètres">Les paramètres</a></li>
+  <li><a href="#les-scénarios" id="toc-les-scénarios" class="nav-link" data-scroll-target="#les-scénarios">Les scénarios</a></li>
   <li><a href="#ce-que-le-modèle-mesure" id="toc-ce-que-le-modèle-mesure" class="nav-link" data-scroll-target="#ce-que-le-modèle-mesure">Ce que le modèle mesure</a></li>
+  <li><a href="#les-publications-possibles" id="toc-les-publications-possibles" class="nav-link" data-scroll-target="#les-publications-possibles">Les publications possibles</a></li>
   <li><a href="#les-modules" id="toc-les-modules" class="nav-link" data-scroll-target="#les-modules">Les modules</a></li>
   <li><a href="#hypothèses-et-limites" id="toc-hypothèses-et-limites" class="nav-link" data-scroll-target="#hypothèses-et-limites">Hypothèses et limites</a></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
   </ul>
 </nav>
     </div>
@@ -162,12 +167,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Le circuit de taxis</h1>
+<h1 class="title">La ligne de woro-woro</h1>
 </div>
 
 <div>
   <div class="description">
-    Une ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.
+    Une ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.
   </div>
 </div>
 
@@ -193,15 +198,21 @@ ul.task-list li input[type="checkbox"] {
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.1 · En construction</li>
-<li><strong>Type :</strong> simulation à événements discrets, avec des acteurs qui décident</li>
-<li><strong>Outils :</strong> prototype en Python (SimPy) ; animation dans AnyLogic</li>
-<li><strong>Sujets :</strong> <a href="../sujets/petite-monnaie/index.html">la petite monnaie</a> ; plus tard, l’attente au départ des woro-woro</li>
+<li><strong>Version :</strong> 0.2 · En construction</li>
+<li><strong>Type :</strong> simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)</li>
+<li><strong>Outils :</strong> AnyLogic (Process Modeling Library et agents)</li>
+<li><strong>Niveau :</strong> modèle de mécanisme. Les règles établies viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu’ils n’ont pas été comptés.</li>
+<li><strong>Sujets :</strong> <a href="../sujets/petite-monnaie/index.html">la petite monnaie</a> ; à venir, l’attente au départ des woro-woro</li>
 </ul>
 </div>
+<section id="la-question" class="level2">
+<h2 class="anchored" data-anchor-id="la-question">La question</h2>
+<p>Une ligne de woro-woro doit servir trois intérêts qui se contredisent : les passagers veulent partir tout de suite, les chauffeurs veulent partir pleins, et les propriétaires veulent une bonne recette chaque jour. À chaque bout de la ligne se forment deux files qui dépendent l’une de l’autre : des passagers qui attendent des voitures, et des voitures qui attendent des passagers. Le matin, la première s’allonge dans le quartier d’habitation pendant que la seconde s’allonge au quartier d’activités. Le soir, c’est l’inverse.</p>
+<p><strong>Avec les mêmes voitures, quelles règles réduiraient l’attente des passagers sans réduire la recette des chauffeurs ?</strong></p>
+</section>
 <section id="ce-que-le-modèle-représente" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-représente">Ce que le modèle représente</h2>
-<p>Une ligne de woro-woro : une gare à chaque bout, quelques points d’arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s’il reste de la place, paient, et descendent plus loin.</p>
+<p>Deux gares, quelques arrêts entre les deux, et des voitures qui font des allers-retours toute la journée.</p>
 <div class="carte-wrap">
 <svg class="schema-modele" viewbox="0 0 900 220" role="img" aria-label="Schéma du circuit : deux gares reliées par une ligne avec trois points d'arrêt, des taxis qui circulent et des passagers qui attendent.">
 <style>.sm-t{font-family:"Source Sans 3",sans-serif;font-size:15px;fill:#12303b;text-anchor:middle;font-weight:600}.sm-l{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:#566870;text-anchor:middle}</style>
@@ -238,24 +249,34 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Taxi et chauffeur</td>
-<td>4 places, des pièces et des billets, une recette à verser</td>
-<td>Partir maintenant ou attendre d’être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces</td>
+<td>Passager</td>
+<td>Une heure d’arrivée, une destination, une patience</td>
+<td>Attendre, partir à pied ou prendre un autre moyen</td>
 </tr>
 <tr class="even">
-<td>Passager</td>
-<td>Une destination, un moyen de paiement (appoint, billet, téléphone)</td>
-<td>Attendre, prendre un autre taxi, accepter d’arrondir</td>
+<td>Chauffeur et voiture</td>
+<td>4 places, une recette à verser au propriétaire</td>
+<td>Attendre d’être plein ou partir ; repartir à vide ou non ; rester sur la ligne ou en changer</td>
 </tr>
 <tr class="odd">
-<td>Commerçante de la gare</td>
-<td>Des pièces et des ventes</td>
-<td>Échanger ou non des pièces avec les chauffeurs</td>
+<td>Chargeur</td>
+<td>—</td>
+<td>Orienter les passagers vers la voiture en tête de file</td>
 </tr>
 <tr class="even">
-<td>Propriétaire du véhicule</td>
+<td>Gare</td>
+<td>Une zone d’attente des voitures, une ou deux places de chargement</td>
 <td>—</td>
-<td>Le montant du versement journalier</td>
+</tr>
+<tr class="odd">
+<td>Propriétaire</td>
+<td>Le véhicule</td>
+<td>Le montant et la forme du versement journalier</td>
+</tr>
+<tr class="even">
+<td>Tronçon de route</td>
+<td>Une longueur</td>
+<td>— (sa durée varie selon l’heure)</td>
 </tr>
 </tbody>
 </table>
@@ -263,17 +284,16 @@ ul.task-list li input[type="checkbox"] {
 <section id="ce-qui-se-passe-pas-à-pas" class="level2">
 <h2 class="anchored" data-anchor-id="ce-qui-se-passe-pas-à-pas">Ce qui se passe, pas à pas</h2>
 <ol type="1">
-<li>Un passager arrive à un arrêt, à un moment tiré au hasard.</li>
-<li>Un taxi passe : s’il reste une place, le passager monte.</li>
-<li>Le passager paie ; le chauffeur rend la monnaie s’il le peut, ou refuse.</li>
-<li>Le taxi roule jusqu’à l’arrêt suivant ; des passagers descendent.</li>
-<li>En gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.</li>
-<li>En fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain.</li>
+<li>Un passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l’heure.</li>
+<li>En gare, les voitures attendent leur tour dans l’ordre d’arrivée ; le chargeur remplit la voiture en tête.</li>
+<li>La voiture part selon la règle du scénario : pleine, après un temps d’attente maximal, ou sur décision d’un régulateur.</li>
+<li>En route, elle dépose et prend des passagers aux arrêts s’il reste des places.</li>
+<li>À l’autre gare, elle dépose ses passagers, rejoint la file, et recommence.</li>
+<li>En fin de journée, le chauffeur verse la recette convenue au propriétaire et garde le reste.</li>
 </ol>
 </section>
-<section id="les-paramètres" class="level2">
-<h2 class="anchored" data-anchor-id="les-paramètres">Les paramètres</h2>
-<p>Chaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l’observation.</p>
+<section id="ce-qui-est-établi-ce-qui-est-supposé" class="level2">
+<h2 class="anchored" data-anchor-id="ce-qui-est-établi-ce-qui-est-supposé">Ce qui est établi, ce qui est supposé</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -282,46 +302,236 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Paramètre</th>
-<th>Loi envisagée</th>
-<th>Valeur</th>
+<th>Règle</th>
+<th>État</th>
+<th>Source</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Arrivées de passagers à chaque arrêt</td>
-<td>Poisson, avec un rythme qui varie dans la journée</td>
-<td>à estimer</td>
+<td>Le tour de départ se fait au premier arrivé, premier servi</td>
+<td>Établi</td>
+<td>ITF (2023)</td>
 </tr>
 <tr class="even">
-<td>Destination du passager</td>
-<td>Répartition entre les arrêts suivants</td>
-<td>à estimer</td>
+<td>Des chargeurs remplissent les voitures, souvent deux par gare</td>
+<td>Établi</td>
+<td>ITF (2023)</td>
 </tr>
 <tr class="odd">
-<td>Moyen de paiement</td>
-<td>Part de l’appoint, des billets de 500, 1 000 et 2 000 F, du téléphone</td>
-<td>à estimer</td>
+<td>Une commission est versée au syndicat par véhicule et par jour</td>
+<td>Établi</td>
+<td>ITF (2023)</td>
 </tr>
 <tr class="even">
-<td>Durée de chaque tronçon</td>
-<td>Loi lognormale (trafic)</td>
-<td>à estimer</td>
+<td>Le chauffeur verse une somme fixe au propriétaire et garde le reste</td>
+<td>Pratique courante, à confirmer</td>
+<td>Études sur les woro-woro</td>
 </tr>
 <tr class="odd">
-<td>Nombre de taxis sur la ligne</td>
-<td>Fixe, varié d’un scénario à l’autre</td>
-<td>à fixer</td>
+<td>À l’autre bout, le chauffeur attend d’être plein avant de repartir</td>
+<td>Supposé</td>
+<td>À observer</td>
 </tr>
 <tr class="even">
-<td>Pièces au départ du chauffeur</td>
-<td>Répartition observée</td>
-<td>à estimer</td>
+<td>Le chauffeur ramasse des passagers en route au retour</td>
+<td>Supposé</td>
+<td>À observer</td>
 </tr>
 <tr class="odd">
+<td>Le chauffeur abandonne une ligne peu rentable</td>
+<td>Supposé ; observé ailleurs</td>
+<td>Ndibatya (2021), Kampala</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="les-paramètres" class="level2">
+<h2 class="anchored" data-anchor-id="les-paramètres">Les paramètres</h2>
+<p>Chaque paramètre incertain prend une valeur de référence, puis varie dans sa fourchette pour voir si le résultat change.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Paramètre</th>
+<th>Fourchette</th>
+<th>Référence</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Voitures sur la ligne</td>
+<td>17 à 39</td>
+<td>25</td>
+<td>Zirihi (2015) : lignes au départ d’une grande gare</td>
+</tr>
+<tr class="even">
+<td>Places par voiture</td>
+<td>3 à 5</td>
+<td>4</td>
+<td>Études sur les woro-woro</td>
+</tr>
+<tr class="odd">
+<td>Longueur de la ligne</td>
+<td>5 à 8 km</td>
+<td>6 km</td>
+<td>Hypothèse</td>
+</tr>
+<tr class="even">
+<td>Durée d’un aller</td>
+<td>10 à 60 min selon l’heure et le sens</td>
+<td>20 min en heure creuse</td>
+<td>Kouakou et al.&nbsp;(2024), pour l’ordre de grandeur</td>
+</tr>
+<tr class="odd">
+<td>Kilomètres par jour et par chauffeur</td>
+<td>180 à 300 km</td>
+<td>250 km</td>
+<td>Études sur les woro-woro</td>
+</tr>
+<tr class="even">
+<td>Places de chargement par gare</td>
+<td>1 à 2</td>
+<td>2</td>
+<td>Hypothèse</td>
+</tr>
+<tr class="odd">
+<td>Commission au syndicat</td>
+<td>300 à 700 F par jour</td>
+<td>500 F</td>
+<td>ITF (2023)</td>
+</tr>
+<tr class="even">
 <td>Prix de la course</td>
-<td>Fixe</td>
 <td>à fixer</td>
+<td>300 F</td>
+<td>Hypothèse</td>
+</tr>
+<tr class="odd">
+<td>Versement au propriétaire</td>
+<td>à établir</td>
+<td>—</td>
+<td>À recueillir</td>
+</tr>
+<tr class="even">
+<td>Patience des passagers</td>
+<td>à établir</td>
+<td>—</td>
+<td>Hypothèse, à faire varier</td>
+</tr>
+<tr class="odd">
+<td>Arrivées de passagers</td>
+<td>voir ci-dessous</td>
+<td>—</td>
+<td>Hypothèse</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les arrivées de passagers (hypothèse de départ).</strong> Un quartier d’habitation (A) et un quartier d’activités (B), avec un rythme qui change selon l’heure :</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Période</th>
+<th style="text-align: right;">A vers B (passagers/h)</th>
+<th style="text-align: right;">B vers A (passagers/h)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5 h 30 – 7 h</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>7 h – 9 h</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr class="odd">
+<td>9 h – 12 h</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="even">
+<td>12 h – 14 h</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">110</td>
+</tr>
+<tr class="odd">
+<td>14 h – 17 h</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>17 h – 20 h</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">250</td>
+</tr>
+<tr class="odd">
+<td>20 h – 22 h</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Un contrôle de cohérence.</strong> 250 km par jour sur une ligne de 6 km font environ 20 allers-retours. Avec des allers de 20 minutes, il ne resterait presque pas de temps d’attente en gare sur une journée de 16 heures. Le modèle devra montrer laquelle des hypothèses est trop optimiste : la durée des trajets, les kilomètres par jour, ou la longueur de la ligne.</p>
+</section>
+<section id="les-scénarios" class="level2">
+<h2 class="anchored" data-anchor-id="les-scénarios">Les scénarios</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Scénario</th>
+<th>Ce qui change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S0</td>
+<td>Référence</td>
+<td>Premier arrivé, premier servi ; chaque voiture part pleine.</td>
+</tr>
+<tr class="even">
+<td>S1</td>
+<td>Départ après un temps maximal</td>
+<td>La voiture part au bout de X minutes, même incomplète.</td>
+</tr>
+<tr class="odd">
+<td>S2</td>
+<td>Retours régulés</td>
+<td>Un régulateur renvoie des voitures, à vide si nécessaire, vers la gare où les passagers attendent.</td>
+</tr>
+<tr class="even">
+<td>S3</td>
+<td>Flotte répartie selon l’heure</td>
+<td>Une partie des voitures est placée le matin au quartier d’habitation, le soir au quartier d’activités.</td>
+</tr>
+<tr class="odd">
+<td>S4</td>
+<td>Forme du versement</td>
+<td>Versement fixe, ou partage en pourcentage de la recette.</td>
+</tr>
+<tr class="even">
+<td>S5</td>
+<td>Recettes mises en commun</td>
+<td>Exploratoire : les chauffeurs partagent leurs recettes, ce qui rend acceptables les retours à vide.</td>
+</tr>
+<tr class="odd">
+<td>S6</td>
+<td>Taille de la flotte</td>
+<td>Plus ou moins de voitures, à règles inchangées.</td>
 </tr>
 </tbody>
 </table>
@@ -329,34 +539,51 @@ ul.task-list li input[type="checkbox"] {
 <section id="ce-que-le-modèle-mesure" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-mesure">Ce que le modèle mesure</h2>
 <ul>
-<li>l’attente des passagers aux arrêts et des taxis en gare ;</li>
-<li>le taux de remplissage des taxis ;</li>
-<li>les refus de rendre la monnaie, et à quels moments ;</li>
-<li>les pièces et les billets dans chaque caisse au fil de la journée ;</li>
-<li>la recette par taxi et les courses manquées.</li>
+<li><strong>Pour les passagers :</strong> l’attente moyenne, l’attente des 5 % les moins bien servis, la part de ceux qui renoncent.</li>
+<li><strong>Pour les chauffeurs :</strong> la recette et le gain net du jour, le nombre de rotations, le temps passé en gare, les kilomètres à vide.</li>
+<li><strong>Pour la ligne :</strong> les passagers transportés, le taux de remplissage, la saturation des gares.</li>
+</ul>
+</section>
+<section id="les-publications-possibles" class="level2">
+<h2 class="anchored" data-anchor-id="les-publications-possibles">Les publications possibles</h2>
+<ul>
+<li>Pourquoi attend-on un woro-woro alors que d’autres attendent des clients à l’autre bout de la ligne ?</li>
+<li>Avec les mêmes voitures, combien de minutes d’attente pourrait-on économiser chaque matin ?</li>
+<li>Combien coûte la quatrième place, au chauffeur et aux passagers ?</li>
+<li>Le versement journalier pousse-t-il les chauffeurs à faire attendre tout le monde ?</li>
 </ul>
 </section>
 <section id="les-modules" class="level2">
 <h2 class="anchored" data-anchor-id="les-modules">Les modules</h2>
-<p>Le circuit reste le même ; on change seulement le module qui porte la question.</p>
+<p>La ligne reste la même ; on ajoute le module qui porte la question.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Module</th>
 <th>Question</th>
-<th>Sujet</th>
+<th>État</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Paiement et monnaie</td>
-<td>Pourquoi la monnaie manque, et quels scénarios l’évitent</td>
-<td><a href="../sujets/petite-monnaie/index.html">Petite monnaie</a></td>
+<td>Règles de départ et répartition de la flotte</td>
+<td>Cette fiche</td>
+<td>Version 0.2</td>
 </tr>
 <tr class="even">
-<td>Règle de départ</td>
-<td>Partir plein ou partir à l’heure</td>
-<td>à venir</td>
+<td>Paiement et monnaie</td>
+<td>Pourquoi la monnaie manque, et ce qui l’évite</td>
+<td>Avec une équipe d’enquête</td>
+</tr>
+<tr class="odd">
+<td>Gare détaillée</td>
+<td>Stationnement, manœuvres, chargeurs, encaissement</td>
+<td>Avec une équipe d’enquête</td>
 </tr>
 </tbody>
 </table>
@@ -364,9 +591,18 @@ ul.task-list li input[type="checkbox"] {
 <section id="hypothèses-et-limites" class="level2">
 <h2 class="anchored" data-anchor-id="hypothèses-et-limites">Hypothèses et limites</h2>
 <ul>
-<li>Le circuit est une ligne simple, sans correspondances.</li>
-<li>Les comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.</li>
-<li>Tant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations.</li>
+<li>Une ligne simple, sans correspondances ni concurrence d’autres moyens de transport.</li>
+<li>Les comportements suivent des règles simples, à confronter à l’observation.</li>
+<li>Les arrivées de passagers sont supposées. Tant qu’elles n’ont pas été comptées, les résultats montrent des mécanismes, pas des valeurs à appliquer.</li>
+</ul>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<ul>
+<li>ITF (2023). Évaluation de l’impact d’un projet de BRT et de métro sur les travailleurs du transport informel (fonctionnement des gares, chargeurs, commissions).</li>
+<li>Kouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). <em>Revue Ivoirienne de Géographie des Savanes</em>, n° 17, p.&nbsp;305-325 (temps de parcours selon l’heure).</li>
+<li>Zirihi (2015). Mémoire de master sur les woro-woro (lignes et nombre de véhicules au départ d’une gare).</li>
+<li>Ndibatya I. (2021). <em>Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency</em>. Thèse de doctorat, Stellenbosch University.</li>
 </ul>
 
 

@@ -226,58 +226,93 @@
   {
     "objectID": "modeles/circuit-taxis.html",
     "href": "modeles/circuit-taxis.html",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "",
-    "text": "Fiche du modèle\n\nVersion : 0.1 · En construction\nType : simulation à événements discrets, avec des acteurs qui décident\nOutils : prototype en Python (SimPy) ; animation dans AnyLogic\nSujets : la petite monnaie ; plus tard, l’attente au départ des woro-woro"
+    "text": "Fiche du modèle\n\nVersion : 0.2 · En construction\nType : simulation à événements discrets, avec des acteurs qui décident (chauffeurs, passagers)\nOutils : AnyLogic (Process Modeling Library et agents)\nNiveau : modèle de mécanisme. Les règles établies viennent des sources publiées ; les flux de passagers restent des hypothèses tant qu’ils n’ont pas été comptés.\nSujets : la petite monnaie ; à venir, l’attente au départ des woro-woro"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#la-question",
+    "href": "modeles/circuit-taxis.html#la-question",
+    "title": "La ligne de woro-woro",
+    "section": "La question",
+    "text": "La question\nUne ligne de woro-woro doit servir trois intérêts qui se contredisent : les passagers veulent partir tout de suite, les chauffeurs veulent partir pleins, et les propriétaires veulent une bonne recette chaque jour. À chaque bout de la ligne se forment deux files qui dépendent l’une de l’autre : des passagers qui attendent des voitures, et des voitures qui attendent des passagers. Le matin, la première s’allonge dans le quartier d’habitation pendant que la seconde s’allonge au quartier d’activités. Le soir, c’est l’inverse.\nAvec les mêmes voitures, quelles règles réduiraient l’attente des passagers sans réduire la recette des chauffeurs ?"
   },
   {
     "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
     "href": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Ce que le modèle représente",
-    "text": "Ce que le modèle représente\nUne ligne de woro-woro : une gare à chaque bout, quelques points d’arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s’il reste de la place, paient, et descendent plus loin.\n\n\n\n\nGare Aterminus\nGare Bterminus\narrêt 1\narrêt 2\narrêt 3\n\npassagers qui attendent\n\n\ntaxi (4 places)\n\nfile de taxis en gare"
+    "text": "Ce que le modèle représente\nDeux gares, quelques arrêts entre les deux, et des voitures qui font des allers-retours toute la journée.\n\n\n\n\nGare Aterminus\nGare Bterminus\narrêt 1\narrêt 2\narrêt 3\n\npassagers qui attendent\n\n\ntaxi (4 places)\n\nfile de taxis en gare"
   },
   {
     "objectID": "modeles/circuit-taxis.html#les-acteurs",
     "href": "modeles/circuit-taxis.html#les-acteurs",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Les acteurs",
-    "text": "Les acteurs\n\n\n\n\n\n\n\n\nActeur\nCe qu’il a\nCe qu’il décide\n\n\n\n\nTaxi et chauffeur\n4 places, des pièces et des billets, une recette à verser\nPartir maintenant ou attendre d’être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces\n\n\nPassager\nUne destination, un moyen de paiement (appoint, billet, téléphone)\nAttendre, prendre un autre taxi, accepter d’arrondir\n\n\nCommerçante de la gare\nDes pièces et des ventes\nÉchanger ou non des pièces avec les chauffeurs\n\n\nPropriétaire du véhicule\n—\nLe montant du versement journalier"
+    "text": "Les acteurs\n\n\n\n\n\n\n\n\nActeur\nCe qu’il a\nCe qu’il décide\n\n\n\n\nPassager\nUne heure d’arrivée, une destination, une patience\nAttendre, partir à pied ou prendre un autre moyen\n\n\nChauffeur et voiture\n4 places, une recette à verser au propriétaire\nAttendre d’être plein ou partir ; repartir à vide ou non ; rester sur la ligne ou en changer\n\n\nChargeur\n—\nOrienter les passagers vers la voiture en tête de file\n\n\nGare\nUne zone d’attente des voitures, une ou deux places de chargement\n—\n\n\nPropriétaire\nLe véhicule\nLe montant et la forme du versement journalier\n\n\nTronçon de route\nUne longueur\n— (sa durée varie selon l’heure)"
   },
   {
     "objectID": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
     "href": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Ce qui se passe, pas à pas",
-    "text": "Ce qui se passe, pas à pas\n\nUn passager arrive à un arrêt, à un moment tiré au hasard.\nUn taxi passe : s’il reste une place, le passager monte.\nLe passager paie ; le chauffeur rend la monnaie s’il le peut, ou refuse.\nLe taxi roule jusqu’à l’arrêt suivant ; des passagers descendent.\nEn gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.\nEn fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain."
+    "text": "Ce qui se passe, pas à pas\n\nUn passager arrive en gare ou à un arrêt, à un moment tiré au hasard selon l’heure.\nEn gare, les voitures attendent leur tour dans l’ordre d’arrivée ; le chargeur remplit la voiture en tête.\nLa voiture part selon la règle du scénario : pleine, après un temps d’attente maximal, ou sur décision d’un régulateur.\nEn route, elle dépose et prend des passagers aux arrêts s’il reste des places.\nÀ l’autre gare, elle dépose ses passagers, rejoint la file, et recommence.\nEn fin de journée, le chauffeur verse la recette convenue au propriétaire et garde le reste."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#ce-qui-est-établi-ce-qui-est-supposé",
+    "href": "modeles/circuit-taxis.html#ce-qui-est-établi-ce-qui-est-supposé",
+    "title": "La ligne de woro-woro",
+    "section": "Ce qui est établi, ce qui est supposé",
+    "text": "Ce qui est établi, ce qui est supposé\n\n\n\n\n\n\n\n\nRègle\nÉtat\nSource\n\n\n\n\nLe tour de départ se fait au premier arrivé, premier servi\nÉtabli\nITF (2023)\n\n\nDes chargeurs remplissent les voitures, souvent deux par gare\nÉtabli\nITF (2023)\n\n\nUne commission est versée au syndicat par véhicule et par jour\nÉtabli\nITF (2023)\n\n\nLe chauffeur verse une somme fixe au propriétaire et garde le reste\nPratique courante, à confirmer\nÉtudes sur les woro-woro\n\n\nÀ l’autre bout, le chauffeur attend d’être plein avant de repartir\nSupposé\nÀ observer\n\n\nLe chauffeur ramasse des passagers en route au retour\nSupposé\nÀ observer\n\n\nLe chauffeur abandonne une ligne peu rentable\nSupposé ; observé ailleurs\nNdibatya (2021), Kampala"
   },
   {
     "objectID": "modeles/circuit-taxis.html#les-paramètres",
     "href": "modeles/circuit-taxis.html#les-paramètres",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Les paramètres",
-    "text": "Les paramètres\nChaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l’observation.\n\n\n\n\n\n\n\n\nParamètre\nLoi envisagée\nValeur\n\n\n\n\nArrivées de passagers à chaque arrêt\nPoisson, avec un rythme qui varie dans la journée\nà estimer\n\n\nDestination du passager\nRépartition entre les arrêts suivants\nà estimer\n\n\nMoyen de paiement\nPart de l’appoint, des billets de 500, 1 000 et 2 000 F, du téléphone\nà estimer\n\n\nDurée de chaque tronçon\nLoi lognormale (trafic)\nà estimer\n\n\nNombre de taxis sur la ligne\nFixe, varié d’un scénario à l’autre\nà fixer\n\n\nPièces au départ du chauffeur\nRépartition observée\nà estimer\n\n\nPrix de la course\nFixe\nà fixer"
+    "text": "Les paramètres\nChaque paramètre incertain prend une valeur de référence, puis varie dans sa fourchette pour voir si le résultat change.\n\n\n\n\n\n\n\n\n\nParamètre\nFourchette\nRéférence\nSource\n\n\n\n\nVoitures sur la ligne\n17 à 39\n25\nZirihi (2015) : lignes au départ d’une grande gare\n\n\nPlaces par voiture\n3 à 5\n4\nÉtudes sur les woro-woro\n\n\nLongueur de la ligne\n5 à 8 km\n6 km\nHypothèse\n\n\nDurée d’un aller\n10 à 60 min selon l’heure et le sens\n20 min en heure creuse\nKouakou et al. (2024), pour l’ordre de grandeur\n\n\nKilomètres par jour et par chauffeur\n180 à 300 km\n250 km\nÉtudes sur les woro-woro\n\n\nPlaces de chargement par gare\n1 à 2\n2\nHypothèse\n\n\nCommission au syndicat\n300 à 700 F par jour\n500 F\nITF (2023)\n\n\nPrix de la course\nà fixer\n300 F\nHypothèse\n\n\nVersement au propriétaire\nà établir\n—\nÀ recueillir\n\n\nPatience des passagers\nà établir\n—\nHypothèse, à faire varier\n\n\nArrivées de passagers\nvoir ci-dessous\n—\nHypothèse\n\n\n\nLes arrivées de passagers (hypothèse de départ). Un quartier d’habitation (A) et un quartier d’activités (B), avec un rythme qui change selon l’heure :\n\n\n\nPériode\nA vers B (passagers/h)\nB vers A (passagers/h)\n\n\n\n\n5 h 30 – 7 h\n120\n30\n\n\n7 h – 9 h\n250\n60\n\n\n9 h – 12 h\n90\n70\n\n\n12 h – 14 h\n110\n110\n\n\n14 h – 17 h\n80\n100\n\n\n17 h – 20 h\n60\n250\n\n\n20 h – 22 h\n30\n100\n\n\n\nUn contrôle de cohérence. 250 km par jour sur une ligne de 6 km font environ 20 allers-retours. Avec des allers de 20 minutes, il ne resterait presque pas de temps d’attente en gare sur une journée de 16 heures. Le modèle devra montrer laquelle des hypothèses est trop optimiste : la durée des trajets, les kilomètres par jour, ou la longueur de la ligne."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#les-scénarios",
+    "href": "modeles/circuit-taxis.html#les-scénarios",
+    "title": "La ligne de woro-woro",
+    "section": "Les scénarios",
+    "text": "Les scénarios\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\n\n\n\n\nS0\nRéférence\nPremier arrivé, premier servi ; chaque voiture part pleine.\n\n\nS1\nDépart après un temps maximal\nLa voiture part au bout de X minutes, même incomplète.\n\n\nS2\nRetours régulés\nUn régulateur renvoie des voitures, à vide si nécessaire, vers la gare où les passagers attendent.\n\n\nS3\nFlotte répartie selon l’heure\nUne partie des voitures est placée le matin au quartier d’habitation, le soir au quartier d’activités.\n\n\nS4\nForme du versement\nVersement fixe, ou partage en pourcentage de la recette.\n\n\nS5\nRecettes mises en commun\nExploratoire : les chauffeurs partagent leurs recettes, ce qui rend acceptables les retours à vide.\n\n\nS6\nTaille de la flotte\nPlus ou moins de voitures, à règles inchangées."
   },
   {
     "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
     "href": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Ce que le modèle mesure",
-    "text": "Ce que le modèle mesure\n\nl’attente des passagers aux arrêts et des taxis en gare ;\nle taux de remplissage des taxis ;\nles refus de rendre la monnaie, et à quels moments ;\nles pièces et les billets dans chaque caisse au fil de la journée ;\nla recette par taxi et les courses manquées."
+    "text": "Ce que le modèle mesure\n\nPour les passagers : l’attente moyenne, l’attente des 5 % les moins bien servis, la part de ceux qui renoncent.\nPour les chauffeurs : la recette et le gain net du jour, le nombre de rotations, le temps passé en gare, les kilomètres à vide.\nPour la ligne : les passagers transportés, le taux de remplissage, la saturation des gares."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#les-publications-possibles",
+    "href": "modeles/circuit-taxis.html#les-publications-possibles",
+    "title": "La ligne de woro-woro",
+    "section": "Les publications possibles",
+    "text": "Les publications possibles\n\nPourquoi attend-on un woro-woro alors que d’autres attendent des clients à l’autre bout de la ligne ?\nAvec les mêmes voitures, combien de minutes d’attente pourrait-on économiser chaque matin ?\nCombien coûte la quatrième place, au chauffeur et aux passagers ?\nLe versement journalier pousse-t-il les chauffeurs à faire attendre tout le monde ?"
   },
   {
     "objectID": "modeles/circuit-taxis.html#les-modules",
     "href": "modeles/circuit-taxis.html#les-modules",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Les modules",
-    "text": "Les modules\nLe circuit reste le même ; on change seulement le module qui porte la question.\n\n\n\nModule\nQuestion\nSujet\n\n\n\n\nPaiement et monnaie\nPourquoi la monnaie manque, et quels scénarios l’évitent\nPetite monnaie\n\n\nRègle de départ\nPartir plein ou partir à l’heure\nà venir"
+    "text": "Les modules\nLa ligne reste la même ; on ajoute le module qui porte la question.\n\n\n\n\n\n\n\n\nModule\nQuestion\nÉtat\n\n\n\n\nRègles de départ et répartition de la flotte\nCette fiche\nVersion 0.2\n\n\nPaiement et monnaie\nPourquoi la monnaie manque, et ce qui l’évite\nAvec une équipe d’enquête\n\n\nGare détaillée\nStationnement, manœuvres, chargeurs, encaissement\nAvec une équipe d’enquête"
   },
   {
     "objectID": "modeles/circuit-taxis.html#hypothèses-et-limites",
     "href": "modeles/circuit-taxis.html#hypothèses-et-limites",
-    "title": "Le circuit de taxis",
+    "title": "La ligne de woro-woro",
     "section": "Hypothèses et limites",
-    "text": "Hypothèses et limites\n\nLe circuit est une ligne simple, sans correspondances.\nLes comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.\nTant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations."
+    "text": "Hypothèses et limites\n\nUne ligne simple, sans correspondances ni concurrence d’autres moyens de transport.\nLes comportements suivent des règles simples, à confronter à l’observation.\nLes arrivées de passagers sont supposées. Tant qu’elles n’ont pas été comptées, les résultats montrent des mécanismes, pas des valeurs à appliquer."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#sources",
+    "href": "modeles/circuit-taxis.html#sources",
+    "title": "La ligne de woro-woro",
+    "section": "Sources",
+    "text": "Sources\n\nITF (2023). Évaluation de l’impact d’un projet de BRT et de métro sur les travailleurs du transport informel (fonctionnement des gares, chargeurs, commissions).\nKouakou K.E., Koutoua A.J.-P., Koné Z.D. (2024). Revue Ivoirienne de Géographie des Savanes, n° 17, p. 305-325 (temps de parcours selon l’heure).\nZirihi (2015). Mémoire de master sur les woro-woro (lignes et nombre de véhicules au départ d’une gare).\nNdibatya I. (2021). Agent-based Modelling of Paratransit as an Intelligent Complex Adaptive System to Improve Efficiency. Thèse de doctorat, Stellenbosch University."
   },
   {
     "objectID": "methode.html",
@@ -536,7 +571,7 @@
     "href": "modeles/index.html",
     "title": "Les modèles",
     "section": "",
-    "text": "Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu’il mesure, et ses limites. Tant qu’il n’est pas calibré sur le terrain, ses résultats restent des illustrations.\n\n\n\n\n\n\n\n\n\n\nModèle\n\n\n\nStatut\n\n\n\nSujets\n\n\n\nEn bref\n\n\n\n\n\n\n\n\nLa chaîne d’atelier\n\n\nEn construction\n\n\nUsine d’attiéké\n\n\nUne suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.\n\n\n\n\n\n\nLe circuit de taxis\n\n\nEn construction\n\n\nPetite monnaie\n\n\nUne ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu’il mesure, et ses limites. Tant qu’il n’est pas calibré sur le terrain, ses résultats restent des illustrations.\n\n\n\n\n\n\n\n\n\n\nModèle\n\n\n\nStatut\n\n\n\nSujets\n\n\n\nEn bref\n\n\n\n\n\n\n\n\nLa chaîne d’atelier\n\n\nEn construction\n\n\nUsine d’attiéké\n\n\nUne suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.\n\n\n\n\n\n\nLa ligne de woro-woro\n\n\nEn construction\n\n\nPetite monnaie ; transport\n\n\nUne ligne entre deux gares, des voitures qui attendent des passagers et des passagers qui attendent des voitures. Sert à étudier l’attente, le remplissage, la répartition de la flotte et, plus tard, la monnaie.\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
     "objectID": "sujets/attente-hopital/index.html#constat",
