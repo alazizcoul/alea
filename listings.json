@@ -9,6 +9,7 @@
   {
     "listing": "/sujets/index.html",
     "items": [
+      "/sujets/attente-hopital/index.html",
       "/sujets/garba-midi/index.html",
       "/sujets/attieke/index.html",
       "/sujets/petite-monnaie/index.html"
@@ -19,6 +20,15 @@
     "items": []
   },
   {
+    "listing": "/index.html",
+    "items": [
+      "/sujets/attente-hopital/index.html",
+      "/sujets/garba-midi/index.html",
+      "/sujets/attieke/index.html",
+      "/sujets/petite-monnaie/index.html"
+    ]
+  },
+  {
     "listing": "/modeles/index.html",
     "items": [
       "/modeles/chaine-atelier.html",
@@ -26,12 +36,8 @@
     ]
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/sujets/garba-midi/index.html",
-      "/sujets/attieke/index.html",
-      "/sujets/petite-monnaie/index.html"
-    ]
+    "listing": "/sujets/attente-hopital/index.html",
+    "items": []
   },
   {
     "listing": "/sujets/garba-midi/index.html",

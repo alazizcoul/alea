@@ -123,7 +123,7 @@
     "href": "sujets/index.html",
     "title": "Les sujets",
     "section": "",
-    "text": "Thèmes\n  \n  Aucun sujet dans ce thème pour le moment. Une situation vous vient à l'esprit ? Proposez-la.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLe garba de midi : comment servir plus vite sans gaspiller ?\n\n\n\nAlimentation\n\nFiles d'attente\n\nCommerce\n\nInformel\n\nOptimisation des processus\n\n\n\nÀ l’heure du déjeuner, la file s’allonge devant le garbadrome. Frire à l’avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?\n\n\n\n26 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n24 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n24 déc. 2026\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Thèmes\n  \n  Aucun sujet dans ce thème pour le moment. Une situation vous vient à l'esprit ? Proposez-la.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?\n\n\n\nSanté\n\nFiles d'attente\n\nOptimisation des processus\n\n\n\nAccueil, caisse, constantes, consultation, laboratoire, pharmacie : l’attente se forme à chaque étape. Faut-il plus de personnel, ou un parcours mieux agencé ?\n\n\n\n26 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nLe garba de midi : comment servir plus vite sans gaspiller ?\n\n\n\nAlimentation\n\nFiles d'attente\n\nCommerce\n\nInformel\n\nOptimisation des processus\n\n\n\nÀ l’heure du déjeuner, la file s’allonge devant le garbadrome. Frire à l’avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?\n\n\n\n26 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n24 déc. 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n24 déc. 2026\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
     "objectID": "sujets/attieke/index.html#constat",
@@ -210,11 +210,235 @@
     "text": "Coulisses\n\n\n\n\nDate\nNote\nEn bref\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "modeles/index.html",
-    "href": "modeles/index.html",
-    "title": "Les modèles",
+    "objectID": "proposer.html",
+    "href": "proposer.html",
+    "title": "Proposer une situation",
     "section": "",
-    "text": "Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu’il mesure, et ses limites. Tant qu’il n’est pas calibré sur le terrain, ses résultats restent des illustrations.\n\n\n\n\n\n\n\n\n\n\nModèle\n\n\n\nStatut\n\n\n\nSujets\n\n\n\nEn bref\n\n\n\n\n\n\n\n\nLa chaîne d’atelier\n\n\nEn construction\n\n\nUsine d’attiéké\n\n\nUne suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.\n\n\n\n\n\n\nLe circuit de taxis\n\n\nEn construction\n\n\nPetite monnaie\n\n\nUne ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Décrivez ce que vous avez observé, avec vos mots. Il n’est pas nécessaire d’avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d’étude, menés avec ceux qui les vivent.\nLe formulaire ne demande ni nom ni contact : votre récit reste anonyme. N'y indiquez pas d'informations permettant de vous identifier. Voir Données et vie privée."
+  },
+  {
+    "objectID": "proposer.html#collaborer",
+    "href": "proposer.html#collaborer",
+    "title": "Proposer une situation",
+    "section": "Collaborer",
+    "text": "Collaborer\nVous souhaitez ouvrir un terrain d’étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à Alea (contact)."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html",
+    "href": "modeles/circuit-taxis.html",
+    "title": "Le circuit de taxis",
+    "section": "",
+    "text": "Fiche du modèle\n\nVersion : 0.1 · En construction\nType : simulation à événements discrets, avec des acteurs qui décident\nOutils : prototype en Python (SimPy) ; animation dans AnyLogic\nSujets : la petite monnaie ; plus tard, l’attente au départ des woro-woro"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
+    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
+    "title": "Le circuit de taxis",
+    "section": "Ce que le modèle représente",
+    "text": "Ce que le modèle représente\nUne ligne de woro-woro : une gare à chaque bout, quelques points d’arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s’il reste de la place, paient, et descendent plus loin.\n\n\n\n\nGare Aterminus\nGare Bterminus\narrêt 1\narrêt 2\narrêt 3\n\npassagers qui attendent\n\n\ntaxi (4 places)\n\nfile de taxis en gare"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#les-acteurs",
+    "href": "modeles/circuit-taxis.html#les-acteurs",
+    "title": "Le circuit de taxis",
+    "section": "Les acteurs",
+    "text": "Les acteurs\n\n\n\n\n\n\n\n\nActeur\nCe qu’il a\nCe qu’il décide\n\n\n\n\nTaxi et chauffeur\n4 places, des pièces et des billets, une recette à verser\nPartir maintenant ou attendre d’être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces\n\n\nPassager\nUne destination, un moyen de paiement (appoint, billet, téléphone)\nAttendre, prendre un autre taxi, accepter d’arrondir\n\n\nCommerçante de la gare\nDes pièces et des ventes\nÉchanger ou non des pièces avec les chauffeurs\n\n\nPropriétaire du véhicule\n—\nLe montant du versement journalier"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
+    "href": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
+    "title": "Le circuit de taxis",
+    "section": "Ce qui se passe, pas à pas",
+    "text": "Ce qui se passe, pas à pas\n\nUn passager arrive à un arrêt, à un moment tiré au hasard.\nUn taxi passe : s’il reste une place, le passager monte.\nLe passager paie ; le chauffeur rend la monnaie s’il le peut, ou refuse.\nLe taxi roule jusqu’à l’arrêt suivant ; des passagers descendent.\nEn gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.\nEn fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#les-paramètres",
+    "href": "modeles/circuit-taxis.html#les-paramètres",
+    "title": "Le circuit de taxis",
+    "section": "Les paramètres",
+    "text": "Les paramètres\nChaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l’observation.\n\n\n\n\n\n\n\n\nParamètre\nLoi envisagée\nValeur\n\n\n\n\nArrivées de passagers à chaque arrêt\nPoisson, avec un rythme qui varie dans la journée\nà estimer\n\n\nDestination du passager\nRépartition entre les arrêts suivants\nà estimer\n\n\nMoyen de paiement\nPart de l’appoint, des billets de 500, 1 000 et 2 000 F, du téléphone\nà estimer\n\n\nDurée de chaque tronçon\nLoi lognormale (trafic)\nà estimer\n\n\nNombre de taxis sur la ligne\nFixe, varié d’un scénario à l’autre\nà fixer\n\n\nPièces au départ du chauffeur\nRépartition observée\nà estimer\n\n\nPrix de la course\nFixe\nà fixer"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
+    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
+    "title": "Le circuit de taxis",
+    "section": "Ce que le modèle mesure",
+    "text": "Ce que le modèle mesure\n\nl’attente des passagers aux arrêts et des taxis en gare ;\nle taux de remplissage des taxis ;\nles refus de rendre la monnaie, et à quels moments ;\nles pièces et les billets dans chaque caisse au fil de la journée ;\nla recette par taxi et les courses manquées."
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#les-modules",
+    "href": "modeles/circuit-taxis.html#les-modules",
+    "title": "Le circuit de taxis",
+    "section": "Les modules",
+    "text": "Les modules\nLe circuit reste le même ; on change seulement le module qui porte la question.\n\n\n\nModule\nQuestion\nSujet\n\n\n\n\nPaiement et monnaie\nPourquoi la monnaie manque, et quels scénarios l’évitent\nPetite monnaie\n\n\nRègle de départ\nPartir plein ou partir à l’heure\nà venir"
+  },
+  {
+    "objectID": "modeles/circuit-taxis.html#hypothèses-et-limites",
+    "href": "modeles/circuit-taxis.html#hypothèses-et-limites",
+    "title": "Le circuit de taxis",
+    "section": "Hypothèses et limites",
+    "text": "Hypothèses et limites\n\nLe circuit est une ligne simple, sans correspondances.\nLes comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.\nTant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations."
+  },
+  {
+    "objectID": "methode.html",
+    "href": "methode.html",
+    "title": "Comment on travaille",
+    "section": "",
+    "text": "Observer. Regarder sur place comment les choses se passent, avant toute mesure.\nMesurer. Collecter des données selon un plan écrit, sur des cycles complets.\nModéliser. Reproduire le fonctionnement observé, avec ses aléas.\nSimuler. Tester d’autres façons de faire et comparer leurs résultats.\nVérifier. Confronter le modèle au réel et en discuter avec les gens du métier."
+  },
+  {
+    "objectID": "methode.html#doù-partent-les-sujets",
+    "href": "methode.html#doù-partent-les-sujets",
+    "title": "Comment on travaille",
+    "section": "D’où partent les sujets",
+    "text": "D’où partent les sujets\nDe tout : une scène observée, un papier de recherche, un rapport, une enquête existante, une situation proposée par un lecteur. Le point de départ change, la démarche reste la même."
+  },
+  {
+    "objectID": "methode.html#le-plus-souvent-une-étude-de-cas",
+    "href": "methode.html#le-plus-souvent-une-étude-de-cas",
+    "title": "Comment on travaille",
+    "section": "Le plus souvent, une étude de cas",
+    "text": "Le plus souvent, une étude de cas\nPlutôt qu’une question posée en général, on suit un cas précis : une gare, un atelier, une boutique, avec les personnes qui y travaillent. Le cas rend le sujet concret et permet de mesurer finement. Le récit peut aussi rester vivant, et parfois amusant : le quotidien ne manque pas de scènes.\nChaque sujet a sa particularité, et la façon de le montrer aussi : un exemple chiffré, un récit, une scène, un schéma, une photo commentée. La forme change d’un sujet à l’autre.\nUn cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs, à vérifier."
+  },
+  {
+    "objectID": "methode.html#les-sources",
+    "href": "methode.html#les-sources",
+    "title": "Comment on travaille",
+    "section": "Les sources",
+    "text": "Les sources\n\nEntretiens. Semi-directifs, menés avec ceux qui vivent la situation. Ils sont retranscrits, et les passages importants sont publiés, sans nom.\nLectures. Articles scientifiques, rapports, enquêtes et données publiques, résumés avec leurs limites.\nObservations et mesures sur le terrain."
+  },
+  {
+    "objectID": "methode.html#les-familles-de-publications",
+    "href": "methode.html#les-familles-de-publications",
+    "title": "Comment on travaille",
+    "section": "Les familles de publications",
+    "text": "Les familles de publications\n\nSources : entretiens, lectures, observations de terrain.\nComprendre : analyses (« Pourquoi ? ») et chiffres commentés (« En chiffres »).\nTester : simulations de scénarios (« Et si… ? »).\nApprendre : leçons d’économie à partir des cas étudiés.\nCoulisses : le travail en cours, ce qui marche et ce qui ne marche pas.\n\nChaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, « Et si… ? », ce qu’on en tire. La partie « Et si… ? » retrace dans un seul tableau les scénarios comparés et l’état de leur simulation. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses."
+  },
+  {
+    "objectID": "methode.html#la-nature-de-ce-qui-est-publié",
+    "href": "methode.html#la-nature-de-ce-qui-est-publié",
+    "title": "Comment on travaille",
+    "section": "La nature de ce qui est publié",
+    "text": "La nature de ce qui est publié\nChaque publication indique la nature de ce qu’elle avance.\n\n\n\n\n\n\n\nNature\nCe que cela veut dire\n\n\n\n\nObservation\nCe qui a été constaté sur le terrain.\n\n\nHypothèse\nCe qui reste à vérifier.\n\n\nIllustration\nUn exemple pour faire comprendre, avec des chiffres choisis.\n\n\nEstimation\nUne valeur calculée à partir de données.\n\n\nSimulation\nUn résultat qui dépend des hypothèses du modèle.\n\n\nExpérimentation\nUne intervention réellement essayée sur le terrain.\n\n\n\nUn sujet peut conclure qu’aucune des solutions envisagées ne vaut mieux que la situation actuelle. C’est aussi un résultat."
+  },
+  {
+    "objectID": "methode.html#construire-un-modèle-à-partir-de-données-publiées",
+    "href": "methode.html#construire-un-modèle-à-partir-de-données-publiées",
+    "title": "Comment on travaille",
+    "section": "Construire un modèle à partir de données publiées",
+    "text": "Construire un modèle à partir de données publiées\nUn modèle n’a pas besoin qu’une simulation existe déjà. Il lui faut une structure et des chiffres. Une étude qui décrit un processus et le mesure (un rapport technique, une thèse, une étude de temps d’attente, un chronométrage) peut servir de matière première, même si elle a été faite ailleurs ou à une autre époque. Le modèle est ensuite adapté au contexte étudié, et ce qui change devient un scénario.\n\n\n\n\n\n\n\n\nCe que demande un modèle\nExemples\nOù le trouver\n\n\n\n\nLa structure : les étapes, leur ordre, qui fait quoi\nLe parcours d’un patient, les étapes de fabrication\nRapports techniques, thèses, guides de procédure\n\n\nLes arrivées : combien, à quel rythme, selon l’heure\nClients par heure, livraisons par semaine\nÉtudes de temps d’attente, registres, comptages publiés\n\n\nLes durées et leur variabilité\nMinutes par consultation, heures de fermentation\nÉtudes de temps et de mouvements, chronométrages\n\n\nLes capacités\nPersonnes, machines, guichets, places\nRapports d’activité, fiches de projet, annuaires statistiques\n\n\nLes règles\nPriorités, horaires, conditions de départ\nÉtudes sociologiques, règlements, reportages\n\n\nDes résultats observés, pour vérifier le modèle\nAttente moyenne, production par jour\nLa même étude ou une autre\n\n\n\nQuelques règles accompagnent cette démarche :\n\nvérifier que les unités et les définitions concordent d’une source à l’autre ;\nnoter l’époque et le lieu de chaque chiffre, pour savoir ce qui se transpose ;\ngarder certains résultats observés hors de la construction, pour vérifier ensuite que le modèle les retrouve ;\ndonner une fourchette à chaque paramètre incertain, et tester si le résultat change quand il varie ;\nannoncer clairement d’où vient chaque chiffre et ce qui a été adapté.\n\nLe terrain reste utile, mais il vient souvent ensuite : il vérifie et précise un modèle qui tourne déjà."
+  },
+  {
+    "objectID": "methode.html#on-retrace-tout",
+    "href": "methode.html#on-retrace-tout",
+    "title": "Comment on travaille",
+    "section": "On retrace tout",
+    "text": "On retrace tout\nChaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu’à ce qui l’a nourrie."
+  },
+  {
+    "objectID": "methode.html#la-collecte",
+    "href": "methode.html#la-collecte",
+    "title": "Comment on travaille",
+    "section": "La collecte",
+    "text": "La collecte\nAvant toute collecte ou tout entretien, le but est expliqué et l’accord demandé, y compris pour l’enregistrement et la publication d’extraits. Chacun reste libre de participer. Les extraits publiés et les résultats ne permettent d’identifier personne."
+  },
+  {
+    "objectID": "methode.html#ce-qui-est-publié",
+    "href": "methode.html#ce-qui-est-publié",
+    "title": "Comment on travaille",
+    "section": "Ce qui est publié",
+    "text": "Ce qui est publié\nAvec chaque résultat : le modèle, les données qui peuvent l’être, et ce qu’ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d’une entreprise ou d’un atelier et tout ce qui pourrait permettre de reconnaître quelqu’un ne sont pas publiés."
+  },
+  {
+    "objectID": "lexique.html",
+    "href": "lexique.html",
+    "title": "Lexique",
+    "section": "",
+    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
+  },
+  {
+    "objectID": "donnees-vie-privee.html",
+    "href": "donnees-vie-privee.html",
+    "title": "Données et vie privée",
+    "section": "",
+    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#ce-site",
+    "href": "donnees-vie-privee.html#ce-site",
+    "title": "Données et vie privée",
+    "section": "Ce site",
+    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
+    "title": "Données et vie privée",
+    "section": "Le formulaire « Proposer une situation »",
+    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
+  },
+  {
+    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
+    "title": "Données et vie privée",
+    "section": "La collecte sur le terrain",
+    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
+  },
+  {
+    "objectID": "donnees-vie-privee.html#vos-droits",
+    "href": "donnees-vie-privee.html#vos-droits",
+    "title": "Données et vie privée",
+    "section": "Vos droits",
+    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
+  },
+  {
+    "objectID": "a-propos.html",
+    "href": "a-propos.html",
+    "title": "À propos",
+    "section": "",
+    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
+  },
+  {
+    "objectID": "a-propos.html#contact",
+    "href": "a-propos.html#contact",
+    "title": "À propos",
+    "section": "Contact",
+    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
+  },
+  {
+    "objectID": "corrections.html",
+    "href": "corrections.html",
+    "title": "Corrections",
+    "section": "",
+    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
+  },
+  {
+    "objectID": "corrections.html#corrections-publiées",
+    "href": "corrections.html#corrections-publiées",
+    "title": "Corrections",
+    "section": "Corrections publiées",
+    "text": "Corrections publiées\nAucune pour le moment."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "",
+    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
+  },
+  {
+    "objectID": "index.html#les-sujets-en-cours",
+    "href": "index.html#les-sujets-en-cours",
+    "title": "Comprendre le quotidien, puis faire mieux",
+    "section": "Les sujets en cours",
+    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nPourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?\n\n\n\nSanté\n\nFiles d'attente\n\nOptimisation des processus\n\n\n\nAccueil, caisse, constantes, consultation, laboratoire, pharmacie : l’attente se forme à chaque étape. Faut-il plus de personnel, ou un parcours mieux agencé ?\n\n\n\n\n\n\n\n\n\n\n\n\nLe garba de midi : comment servir plus vite sans gaspiller ?\n\n\n\nAlimentation\n\nFiles d'attente\n\nCommerce\n\nInformel\n\nOptimisation des processus\n\n\n\nÀ l’heure du déjeuner, la file s’allonge devant le garbadrome. Frire à l’avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
+  },
+  {
+    "objectID": "mentions-legales.html",
+    "href": "mentions-legales.html",
+    "title": "Mentions légales",
+    "section": "",
+    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
   },
   {
     "objectID": "modeles/chaine-atelier.html",
@@ -308,235 +532,95 @@
     "text": "Sources\n\nAlamu E.O. et al. (2019). Report on the Status of Attiéké Production in Côte d’Ivoire. IITA. PDF\nMendez del Villar P. et al. (2017). Analyse de la chaîne de valeur du manioc en Côte d’Ivoire. VCA4D, Union européenne. PDF\nEbah Djedji B.C. et al. (2018). Attiéké in Côte d’Ivoire. Rapport RTBfoods. PDF\nAssanvo J.B., Agbo G.N., Coulin P., Heuberger C. et Farah Z. (2019). Étude comparative de trois types d’attiéké traditionnels et d’un type commercial (garba). International Journal of Innovation and Applied Studies, 26(4), 1108-1133. PDF"
   },
   {
-    "objectID": "mentions-legales.html",
-    "href": "mentions-legales.html",
-    "title": "Mentions légales",
+    "objectID": "modeles/index.html",
+    "href": "modeles/index.html",
+    "title": "Les modèles",
     "section": "",
-    "text": "Page à compléter avant la mise en ligne.\n\nPublication. Alea, initiative non commerciale. Responsable de la publication : COULIBALY Al Aziz N’golo. Contact : [adresse de contact].\nHébergement. GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.\nLicence. Sauf mention contraire, les textes, figures et données publiés sur ce site (et seulement ce qui y est publié) sont placés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : vous pouvez les reprendre et les adapter, à condition de citer Alea et de donner le lien vers la source. Le code des simulations est sous licence MIT.\nResponsabilité. Les analyses publiées reflètent l’état des données et des modèles au moment de la publication, avec leurs limites. Voir la page Corrections."
+    "text": "Un modèle type reproduit un mécanisme du quotidien : des lieux, des files, des acteurs qui arrivent au hasard et qui décident. Chaque fiche dit ce que le modèle représente, ses règles, ses paramètres et leurs lois, ce qu’il mesure, et ses limites. Tant qu’il n’est pas calibré sur le terrain, ses résultats restent des illustrations.\n\n\n\n\n\n\n\n\n\n\nModèle\n\n\n\nStatut\n\n\n\nSujets\n\n\n\nEn bref\n\n\n\n\n\n\n\n\nLa chaîne d’atelier\n\n\nEn construction\n\n\nUsine d’attiéké\n\n\nUne suite d’étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s’organiser face aux imprévus.\n\n\n\n\n\n\nLe circuit de taxis\n\n\nEn construction\n\n\nPetite monnaie\n\n\nUne ligne de woro-woro, ses gares, ses arrêts, ses taxis et ses passagers. Sert à étudier l’attente, le remplissage et la monnaie.\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "",
-    "text": "Pourquoi ? Et si… ?\n\nPourquoi les files d’attente se forment-elles à certains endroits plutôt qu’à d’autres ? Pourquoi la petite monnaie vient-elle à manquer au moment où l’on en a besoin ?\nAlea part d’une curiosité pour les phénomènes ordinaires. On observe, on mesure, on cherche à comprendre. Puis on teste, par simulation, ce qui pourrait être amélioré avant de l’essayer sur le terrain.\nProposer une situationVoir les sujets"
+    "objectID": "sujets/attente-hopital/index.html#constat",
+    "href": "sujets/attente-hopital/index.html#constat",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Constat",
+    "text": "Constat\n\nOn arrive tôt, on paie, on attend, on voit le médecin, on repaie, on attend encore. Pour raccourcir la matinée, faut-il plus de personnel, ou un parcours mieux agencé ?\n\nStatut : En préparation\n\nLe cas étudié\n\nLieu : un centre de santé urbain type, au premier niveau du parcours de soins.\nActivité : les consultations externes d’une matinée, de l’arrivée à la sortie de la pharmacie.\nAvec : les agents d’accueil, les caissiers, les infirmiers, les médecins, le laboratoire, la pharmacie et les patients.\nDonnées : des études publiées, en Côte d’Ivoire et ailleurs, puis, si possible, les statistiques d’un établissement partenaire.\n\n\nUn patient passe par plusieurs étapes : accueil et dossier, caisse, prise des constantes, consultation, de nouveau caisse pour les examens, laboratoire, retour chez le médecin, pharmacie. À chaque étape se forme une file. Quand on renforce une étape, la file ne disparaît pas toujours : elle peut se déplacer vers la suivante.\nUne étude menée dans un hôpital de Dar es Salaam (Tanzanie) l’a montré : ajouter seulement des médecins n’y réduisait pas l’attente, alors qu’un médecin et un agent d’accueil de plus la réduisaient nettement. Ce résultat tient-il dans un parcours où l’on passe deux ou trois fois à la caisse ?"
   },
   {
-    "objectID": "index.html#les-sujets-en-cours",
-    "href": "index.html#les-sujets-en-cours",
-    "title": "Comprendre le quotidien, puis faire mieux",
-    "section": "Les sujets en cours",
-    "text": "Les sujets en cours\n\n\n\n\n\n\n\n\n\n\nLe garba de midi : comment servir plus vite sans gaspiller ?\n\n\n\nAlimentation\n\nFiles d'attente\n\nCommerce\n\nInformel\n\nOptimisation des processus\n\n\n\nÀ l’heure du déjeuner, la file s’allonge devant le garbadrome. Frire à l’avance, à la commande ou selon la file : quelle règle sert vite, sans poisson froid ni invendus ?\n\n\n\n\n\n\n\n\n\n\n\n\nComment l’usine d’attiéké peut-elle produire plus sans acheter de machine ?\n\n\n\nOptimisation des processus\n\nTransformation\n\nAlimentation\n\n\n\nDans une petite unité de transformation, des lots attendent pendant que d’autres étapes tournent à vide. Que peut-on gagner en réorganisant le travail, avant d’acheter une…\n\n\n\n\n\n\n\n\n\n\n\n\nPourquoi manque-t-on de monnaie là où l’argent circule toute la journée ?\n\n\n\nMonnaie\n\nTransport\n\n\n\nChaque passager paie sa course. Pourtant, au fil de la journée, le chauffeur a de plus en plus d’argent et de moins en moins de monnaie à rendre. D’où vient ce paradoxe ?\n\n\n\n\n\nAucun article correspondant\n\nTous les sujets →"
+    "objectID": "sujets/attente-hopital/index.html#problèmes",
+    "href": "sujets/attente-hopital/index.html#problèmes",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Problèmes",
+    "text": "Problèmes\n\nTout le monde arrive à l’ouverture, alors que le personnel s’installe progressivement.\nLe patient paie à plusieurs reprises, et chaque passage à la caisse ajoute une file.\nLes résultats de laboratoire reviennent par vagues, et renvoient beaucoup de patients chez le médecin au même moment.\nLa présence effective du personnel varie d’un jour à l’autre.\nUne longue attente fait perdre une matinée de travail, et pousse certains à renoncer aux soins."
   },
   {
-    "objectID": "corrections.html",
-    "href": "corrections.html",
-    "title": "Corrections",
-    "section": "",
-    "text": "Une analyse peut contenir une erreur : une donnée mal saisie, un calcul faux, une hypothèse discutable. Quand c’est le cas :\nVous pensez avoir trouvé une erreur ? Écrivez à [adresse de contact], en précisant l’article et le passage."
+    "objectID": "sujets/attente-hopital/index.html#acteurs",
+    "href": "sujets/attente-hopital/index.html#acteurs",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Acteurs",
+    "text": "Acteurs\n\n\n\n\n\n\n\n\nActeur\nRôle dans le parcours\nCe qui est en jeu pour lui\n\n\n\n\nPatients et accompagnants\nArrivent, paient, attendent, consultent.\nTemps perdu, coût, qualité des soins.\n\n\nAgents d’accueil\nOuvrent le dossier, vérifient l’assurance.\nCharge de travail.\n\n\nCaissiers\nEncaissent la consultation, les examens, les médicaments.\nRythme, exactitude des recettes.\n\n\nInfirmiers\nPrennent les constantes, orientent.\nCharge de travail.\n\n\nMédecins\nConsultent, prescrivent, revoient les résultats.\nTemps par patient, nombre de patients.\n\n\nLaboratoire et pharmacie\nPrélèvent, analysent, délivrent.\nDélai de rendu, ruptures.\n\n\nDirection de l’établissement\nOrganise le parcours et les horaires.\nQualité du service, coûts."
   },
   {
-    "objectID": "corrections.html#corrections-publiées",
-    "href": "corrections.html#corrections-publiées",
-    "title": "Corrections",
-    "section": "Corrections publiées",
-    "text": "Corrections publiées\nAucune pour le moment."
+    "objectID": "sujets/attente-hopital/index.html#questions-à-explorer",
+    "href": "sujets/attente-hopital/index.html#questions-à-explorer",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Questions à explorer",
+    "text": "Questions à explorer\n\n\n\n\n\n\n\n\n\nQuestion\nOù en est-on\n\n\n\n\n1\nOù se forme l’attente, et à quelle heure ?\nà venir\n\n\n2\nUn médecin de plus réduit-il l’attente, ou la file passe-t-elle à l’accueil ou à la caisse ?\nà venir\n\n\n3\nQue gagne-t-on en payant tout en une fois, au lieu de passer plusieurs fois à la caisse ?\nà venir\n\n\n4\nDes arrivées échelonnées (tickets par tranche horaire, rendez-vous) changent-elles plus que du personnel en plus ?\nà venir\n\n\n5\nQuel est l’effet des absences et des retards du personnel, à effectif théorique égal ?\nà venir"
   },
   {
-    "objectID": "a-propos.html",
-    "href": "a-propos.html",
-    "title": "À propos",
-    "section": "",
-    "text": "Alea explore des phénomènes économiques ordinaires, par curiosité : pourquoi les choses se passent comme elles se passent, puis ce qui pourrait les améliorer.\nLa démarche. Observer sur place, mesurer selon un plan écrit, reproduire le fonctionnement dans un modèle, tester d’autres façons de faire par simulation, puis vérifier avec les gens du métier. Chaque publication indique ce que les données permettent de conclure, et leurs limites. En savoir plus.\nLa collecte. Le but est expliqué et l’accord demandé avant toute collecte. Les résultats ne permettent d’identifier personne. Détails."
+    "objectID": "sujets/attente-hopital/index.html#démonstration",
+    "href": "sujets/attente-hopital/index.html#démonstration",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Démonstration",
+    "text": "Démonstration\nIl est 7 h. Quarante patients attendent déjà. L’accueil ouvre ; les médecins arrivent entre 8 h et 9 h.\nÀ 8 h 30, la salle de consultation est prête, mais seuls quinze patients ont un dossier et un reçu : les autres sont encore à l’accueil ou à la caisse. Un médecin de plus attendrait, lui aussi.\nVers 10 h, les premiers résultats de laboratoire arrivent tous ensemble. Les patients reviennent chez le médecin en même temps que les nouveaux arrivants, puis repassent à la caisse pour les médicaments.\nRenforcer la consultation ne sert donc à rien tant que l’accueil et la caisse ne suivent pas. Mais renforcer l’accueil seul déplace la file vers les médecins. La bonne combinaison dépend de l’heure, du nombre de patients et de qui est présent ce jour-là. Pour la trouver, il faut rejouer des centaines de matinées.\n\nIllustration. Chiffres choisis pour illustrer le mécanisme. Le modèle s’appuiera sur les durées et les attentes publiées."
   },
   {
-    "objectID": "a-propos.html#contact",
-    "href": "a-propos.html#contact",
-    "title": "À propos",
-    "section": "Contact",
-    "text": "Contact\nPour décrire une situation, utilisez le formulaire. Pour accueillir une observation, relire un modèle ou collaborer, écrivez directement.\n\nContact à venir."
+    "objectID": "sujets/attente-hopital/index.html#vidéo",
+    "href": "sujets/attente-hopital/index.html#vidéo",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Vidéo",
+    "text": "Vidéo\n\nVidéo à venir : la démonstration animée, avec les simulations et quelques images des coulisses."
   },
   {
-    "objectID": "donnees-vie-privee.html",
-    "href": "donnees-vie-privee.html",
-    "title": "Données et vie privée",
-    "section": "",
-    "text": "Page à relire et compléter avant la mise en ligne. Les passages entre crochets sont à remplir."
+    "objectID": "sujets/attente-hopital/index.html#et-si",
+    "href": "sujets/attente-hopital/index.html#et-si",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Et si… ?",
+    "text": "Et si… ?\nLes scénarios comparés, sur les mêmes matinées et les mêmes arrivées de patients :\n\n\n\n\n\n\n\n\n\n\nScénario\nCe qui change\nÉtat\n\n\n\n\nS1\nUn médecin de plus\nLe renfort qui paraît évident.\nà simuler\n\n\nS2\nUn médecin et un agent d’accueil de plus\nLe résultat de l’étude de Dar es Salaam : tient-il ici ?\nà simuler\n\n\nS3\nUne caisse unique\nLe patient paie consultation et examens en une fois, ou les paiements se font sans file séparée.\nà simuler\n\n\nS4\nDes arrivées échelonnées\nTickets par tranche horaire, ou rendez-vous.\nà simuler\n\n\nS5\nDes résultats rendus au fil de l’eau\nLe laboratoire rend les résultats dès qu’ils sont prêts, plutôt que par vagues.\nà simuler\n\n\nS6\nLe même effectif, toujours présent\nL’effet de la présence effective du personnel, à effectif égal.\nà simuler\n\n\n\nLe modèle devra d’abord retrouver la répartition des attentes observée en Côte d’Ivoire (environ deux patients sur trois reçus en moins de 30 minutes, un sur dix au-delà d’une heure, selon l’enquête nationale de 2021) avant de tester les scénarios.\nOn comparera, pour chacun : l’attente totale, l’attente à chaque étape, la part des patients qui attendent plus d’une heure, et l’heure de sortie du dernier patient."
   },
   {
-    "objectID": "donnees-vie-privee.html#ce-site",
-    "href": "donnees-vie-privee.html#ce-site",
-    "title": "Données et vie privée",
-    "section": "Ce site",
-    "text": "Ce site\nCe site ne demande aucun compte et ne dépose aucun cookie publicitaire. [Si une mesure d’audience est ajoutée, préciser ici laquelle et ce qu’elle enregistre.]"
+    "objectID": "sujets/attente-hopital/index.html#ce-quon-en-tire",
+    "href": "sujets/attente-hopital/index.html#ce-quon-en-tire",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Ce qu’on en tire",
+    "text": "Ce qu’on en tire\nRien de conclu pour le moment."
   },
   {
-    "objectID": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "href": "donnees-vie-privee.html#le-formulaire-proposer-une-situation",
-    "title": "Données et vie privée",
-    "section": "Le formulaire « Proposer une situation »",
-    "text": "Le formulaire « Proposer une situation »\nLe formulaire ne demande ni nom ni contact. Les récits envoyés transitent par le service Web3Forms, qui les transmet par e-mail à Aléa. Ils servent uniquement à choisir et préparer des sujets d’étude, et ne sont jamais publiés tels quels."
+    "objectID": "sujets/attente-hopital/index.html#les-publications",
+    "href": "sujets/attente-hopital/index.html#les-publications",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Les publications",
+    "text": "Les publications\n\n\n\n\nDate\nPublication\nType\nNature\nEn bref\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "href": "donnees-vie-privee.html#la-collecte-sur-le-terrain",
-    "title": "Données et vie privée",
-    "section": "La collecte sur le terrain",
-    "text": "La collecte sur le terrain\n\nAvant toute collecte, le but de l’étude est expliqué et l’accord des participants est demandé. Chacun reste libre de participer ou d’arrêter.\nSeules les informations utiles à la question étudiée sont relevées.\nLes données sont anonymisées avant toute analyse partagée. Les résultats publiés ne permettent d’identifier personne.\nLes entretiens complets et les données confiées par une entreprise ou un atelier restent confidentiels. Seuls des extraits sans nom et des résultats agrégés sont publiés.\nLes données brutes sont conservées [durée] puis supprimées. [Préciser où elles sont stockées et qui y a accès.]"
+    "objectID": "sujets/attente-hopital/index.html#sur-quoi-cela-repose",
+    "href": "sujets/attente-hopital/index.html#sur-quoi-cela-repose",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Sur quoi cela repose",
+    "text": "Sur quoi cela repose\n\nMsengwa A.S., Rashid J. et Mniachi R.A. (2020). Waiting time and Resource Allocation for Out-patient Department: A case of Mwananyamala Hospital in Dar es Salaam. Tanzania Journal of Population Studies and Development, 27(1), 64-81.\nInstitut national de la statistique et ministère de la Santé (2021). Enquête sur les indicateurs des prestations de services de santé (EIPS) en Côte d’Ivoire.\nCour des comptes de Côte d’Ivoire. Audit d’un centre hospitalier universitaire (description du circuit des paiements).\n\n\n\n\n\nDate\nSource\nType\nCe qu'elle apporte\n\n\n\n\n\nAucun article correspondant"
   },
   {
-    "objectID": "donnees-vie-privee.html#vos-droits",
-    "href": "donnees-vie-privee.html#vos-droits",
-    "title": "Données et vie privée",
-    "section": "Vos droits",
-    "text": "Vos droits\nToute personne qui a participé peut demander à consulter, corriger ou faire supprimer les informations la concernant, en écrivant à [adresse de contact].\nEn Côte d’Ivoire, la protection des données personnelles est encadrée par la loi n° 2013-450 du 19 juin 2013. L’autorité compétente est l’ARTCI."
+    "objectID": "sujets/attente-hopital/index.html#partenaires",
+    "href": "sujets/attente-hopital/index.html#partenaires",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Partenaires",
+    "text": "Partenaires\nLes établissements de santé qui accepteraient de partager des statistiques anonymisées de leurs files d’attente sont les bienvenus. Proposer de participer."
   },
   {
-    "objectID": "lexique.html",
-    "href": "lexique.html",
-    "title": "Lexique",
-    "section": "",
-    "text": "Aléa\n\nCe qui dépend du hasard et ne peut pas être prévu avec certitude : l’heure d’arrivée d’un client, la durée d’une tâche, une panne.\n\nDistribution\n\nLa façon dont les valeurs possibles d’une grandeur se répartissent : lesquelles sont fréquentes, lesquelles sont rares.\n\nLoi normale\n\nUne distribution en forme de cloche. Elle apparaît quand beaucoup de petits effets indépendants s’additionnent, comme dans la planche de Galton de l’accueil.\n\nPlanche de Galton\n\nUn dispositif où des billes tombent entre des clous en allant au hasard à gauche ou à droite. Les tas formés en bas dessinent une loi normale.\n\nMoyenne et médiane\n\nLa moyenne est la somme des valeurs divisée par leur nombre. La médiane est la valeur du milieu : la moitié des observations sont au-dessous, la moitié au-dessus.\n\nÉchantillon\n\nUne partie des situations observées, choisie pour renseigner sur l’ensemble.\n\nModèle\n\nUne représentation simplifiée d’un fonctionnement réel, qui garde l’essentiel pour répondre à une question.\n\nSimulation\n\nFaire tourner un modèle de nombreuses fois, avec des tirages aléatoires, pour voir ce qui peut se passer.\n\nMéthode de Monte-Carlo\n\nUne simulation répétée un grand nombre de fois pour obtenir la fourchette des résultats possibles.\n\nÉvénements discrets\n\nUne façon de simuler où l’on suit une suite d’événements précis : une arrivée, le début d’un service, une fin de service.\n\nFile d’attente\n\nDes personnes ou des objets qui attendent d’être servis. Elle se forme quand les arrivées dépassent un moment la capacité de service.\n\nProcessus de Poisson\n\nUn modèle d’arrivées au hasard, indépendantes les unes des autres, à un rythme moyen constant.\n\nLoi exponentielle\n\nLa distribution des écarts entre deux arrivées dans un processus de Poisson : les petits écarts sont fréquents, les grands sont rares.\n\nFourchette\n\nL’intervalle dans lequel tombe une grande partie des résultats simulés, par exemple neuf sur dix.\n\nScénario\n\nUne façon de faire différente, testée sur le modèle pour comparer ses résultats à la situation actuelle. C’est l’objet de la série « Et si… ? »."
-  },
-  {
-    "objectID": "methode.html",
-    "href": "methode.html",
-    "title": "Comment on travaille",
-    "section": "",
-    "text": "Observer. Regarder sur place comment les choses se passent, avant toute mesure.\nMesurer. Collecter des données selon un plan écrit, sur des cycles complets.\nModéliser. Reproduire le fonctionnement observé, avec ses aléas.\nSimuler. Tester d’autres façons de faire et comparer leurs résultats.\nVérifier. Confronter le modèle au réel et en discuter avec les gens du métier."
-  },
-  {
-    "objectID": "methode.html#doù-partent-les-sujets",
-    "href": "methode.html#doù-partent-les-sujets",
-    "title": "Comment on travaille",
-    "section": "D’où partent les sujets",
-    "text": "D’où partent les sujets\nDe tout : une scène observée, un papier de recherche, un rapport, une enquête existante, une situation proposée par un lecteur. Le point de départ change, la démarche reste la même."
-  },
-  {
-    "objectID": "methode.html#le-plus-souvent-une-étude-de-cas",
-    "href": "methode.html#le-plus-souvent-une-étude-de-cas",
-    "title": "Comment on travaille",
-    "section": "Le plus souvent, une étude de cas",
-    "text": "Le plus souvent, une étude de cas\nPlutôt qu’une question posée en général, on suit un cas précis : une gare, un atelier, une boutique, avec les personnes qui y travaillent. Le cas rend le sujet concret et permet de mesurer finement. Le récit peut aussi rester vivant, et parfois amusant : le quotidien ne manque pas de scènes.\nChaque sujet a sa particularité, et la façon de le montrer aussi : un exemple chiffré, un récit, une scène, un schéma, une photo commentée. La forme change d’un sujet à l’autre.\nUn cas ne vaut pas pour tout. Chaque sujet dit donc ce qui vaut pour le cas étudié, et ce qui pourrait valoir ailleurs, à vérifier."
-  },
-  {
-    "objectID": "methode.html#les-sources",
-    "href": "methode.html#les-sources",
-    "title": "Comment on travaille",
-    "section": "Les sources",
-    "text": "Les sources\n\nEntretiens. Semi-directifs, menés avec ceux qui vivent la situation. Ils sont retranscrits, et les passages importants sont publiés, sans nom.\nLectures. Articles scientifiques, rapports, enquêtes et données publiques, résumés avec leurs limites.\nObservations et mesures sur le terrain."
-  },
-  {
-    "objectID": "methode.html#les-familles-de-publications",
-    "href": "methode.html#les-familles-de-publications",
-    "title": "Comment on travaille",
-    "section": "Les familles de publications",
-    "text": "Les familles de publications\n\nSources : entretiens, lectures, observations de terrain.\nComprendre : analyses (« Pourquoi ? ») et chiffres commentés (« En chiffres »).\nTester : simulations de scénarios (« Et si… ? »).\nApprendre : leçons d’économie à partir des cas étudiés.\nCoulisses : le travail en cours, ce qui marche et ce qui ne marche pas.\n\nChaque fiche sujet suit le même ordre : constat, problèmes, acteurs, questions à explorer, démonstration, vidéo, « Et si… ? », ce qu’on en tire. La partie « Et si… ? » retrace dans un seul tableau les scénarios comparés et l’état de leur simulation. La vidéo anime toute la démonstration : le mécanisme, les simulations et, si utile, quelques extraits des coulisses. Viennent ensuite les publications, les sources, les partenaires et, en dernier, les coulisses."
-  },
-  {
-    "objectID": "methode.html#la-nature-de-ce-qui-est-publié",
-    "href": "methode.html#la-nature-de-ce-qui-est-publié",
-    "title": "Comment on travaille",
-    "section": "La nature de ce qui est publié",
-    "text": "La nature de ce qui est publié\nChaque publication indique la nature de ce qu’elle avance.\n\n\n\n\n\n\n\nNature\nCe que cela veut dire\n\n\n\n\nObservation\nCe qui a été constaté sur le terrain.\n\n\nHypothèse\nCe qui reste à vérifier.\n\n\nIllustration\nUn exemple pour faire comprendre, avec des chiffres choisis.\n\n\nEstimation\nUne valeur calculée à partir de données.\n\n\nSimulation\nUn résultat qui dépend des hypothèses du modèle.\n\n\nExpérimentation\nUne intervention réellement essayée sur le terrain.\n\n\n\nUn sujet peut conclure qu’aucune des solutions envisagées ne vaut mieux que la situation actuelle. C’est aussi un résultat."
-  },
-  {
-    "objectID": "methode.html#construire-un-modèle-à-partir-de-données-publiées",
-    "href": "methode.html#construire-un-modèle-à-partir-de-données-publiées",
-    "title": "Comment on travaille",
-    "section": "Construire un modèle à partir de données publiées",
-    "text": "Construire un modèle à partir de données publiées\nUn modèle n’a pas besoin qu’une simulation existe déjà. Il lui faut une structure et des chiffres. Une étude qui décrit un processus et le mesure (un rapport technique, une thèse, une étude de temps d’attente, un chronométrage) peut servir de matière première, même si elle a été faite ailleurs ou à une autre époque. Le modèle est ensuite adapté au contexte étudié, et ce qui change devient un scénario.\n\n\n\n\n\n\n\n\nCe que demande un modèle\nExemples\nOù le trouver\n\n\n\n\nLa structure : les étapes, leur ordre, qui fait quoi\nLe parcours d’un patient, les étapes de fabrication\nRapports techniques, thèses, guides de procédure\n\n\nLes arrivées : combien, à quel rythme, selon l’heure\nClients par heure, livraisons par semaine\nÉtudes de temps d’attente, registres, comptages publiés\n\n\nLes durées et leur variabilité\nMinutes par consultation, heures de fermentation\nÉtudes de temps et de mouvements, chronométrages\n\n\nLes capacités\nPersonnes, machines, guichets, places\nRapports d’activité, fiches de projet, annuaires statistiques\n\n\nLes règles\nPriorités, horaires, conditions de départ\nÉtudes sociologiques, règlements, reportages\n\n\nDes résultats observés, pour vérifier le modèle\nAttente moyenne, production par jour\nLa même étude ou une autre\n\n\n\nQuelques règles accompagnent cette démarche :\n\nvérifier que les unités et les définitions concordent d’une source à l’autre ;\nnoter l’époque et le lieu de chaque chiffre, pour savoir ce qui se transpose ;\ngarder certains résultats observés hors de la construction, pour vérifier ensuite que le modèle les retrouve ;\ndonner une fourchette à chaque paramètre incertain, et tester si le résultat change quand il varie ;\nannoncer clairement d’où vient chaque chiffre et ce qui a été adapté.\n\nLe terrain reste utile, mais il vient souvent ensuite : il vérifie et précise un modèle qui tourne déjà."
-  },
-  {
-    "objectID": "methode.html#on-retrace-tout",
-    "href": "methode.html#on-retrace-tout",
-    "title": "Comment on travaille",
-    "section": "On retrace tout",
-    "text": "On retrace tout\nChaque hypothèse et chaque paramètre du modèle renvoie à sa source : tel entretien, tel rapport, telle mesure. Le lecteur peut remonter de la simulation jusqu’à ce qui l’a nourrie."
-  },
-  {
-    "objectID": "methode.html#la-collecte",
-    "href": "methode.html#la-collecte",
-    "title": "Comment on travaille",
-    "section": "La collecte",
-    "text": "La collecte\nAvant toute collecte ou tout entretien, le but est expliqué et l’accord demandé, y compris pour l’enregistrement et la publication d’extraits. Chacun reste libre de participer. Les extraits publiés et les résultats ne permettent d’identifier personne."
-  },
-  {
-    "objectID": "methode.html#ce-qui-est-publié",
-    "href": "methode.html#ce-qui-est-publié",
-    "title": "Comment on travaille",
-    "section": "Ce qui est publié",
-    "text": "Ce qui est publié\nAvec chaque résultat : le modèle, les données qui peuvent l’être, et ce qu’ils permettent de conclure, avec leurs limites. Les données sont publiées sous forme anonymisée ou agrégée. Les entretiens complets, les données d’une entreprise ou d’un atelier et tout ce qui pourrait permettre de reconnaître quelqu’un ne sont pas publiés."
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html",
-    "href": "modeles/circuit-taxis.html",
-    "title": "Le circuit de taxis",
-    "section": "",
-    "text": "Fiche du modèle\n\nVersion : 0.1 · En construction\nType : simulation à événements discrets, avec des acteurs qui décident\nOutils : prototype en Python (SimPy) ; animation dans AnyLogic\nSujets : la petite monnaie ; plus tard, l’attente au départ des woro-woro"
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
-    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-représente",
-    "title": "Le circuit de taxis",
-    "section": "Ce que le modèle représente",
-    "text": "Ce que le modèle représente\nUne ligne de woro-woro : une gare à chaque bout, quelques points d’arrêt entre les deux, et des taxis qui font des allers-retours toute la journée. Des passagers arrivent au hasard aux arrêts, montent s’il reste de la place, paient, et descendent plus loin.\n\n\n\n\nGare Aterminus\nGare Bterminus\narrêt 1\narrêt 2\narrêt 3\n\npassagers qui attendent\n\n\ntaxi (4 places)\n\nfile de taxis en gare"
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#les-acteurs",
-    "href": "modeles/circuit-taxis.html#les-acteurs",
-    "title": "Le circuit de taxis",
-    "section": "Les acteurs",
-    "text": "Les acteurs\n\n\n\n\n\n\n\n\nActeur\nCe qu’il a\nCe qu’il décide\n\n\n\n\nTaxi et chauffeur\n4 places, des pièces et des billets, une recette à verser\nPartir maintenant ou attendre d’être plein ; rendre la monnaie ou refuser ; garder une réserve de pièces\n\n\nPassager\nUne destination, un moyen de paiement (appoint, billet, téléphone)\nAttendre, prendre un autre taxi, accepter d’arrondir\n\n\nCommerçante de la gare\nDes pièces et des ventes\nÉchanger ou non des pièces avec les chauffeurs\n\n\nPropriétaire du véhicule\n—\nLe montant du versement journalier"
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
-    "href": "modeles/circuit-taxis.html#ce-qui-se-passe-pas-à-pas",
-    "title": "Le circuit de taxis",
-    "section": "Ce qui se passe, pas à pas",
-    "text": "Ce qui se passe, pas à pas\n\nUn passager arrive à un arrêt, à un moment tiré au hasard.\nUn taxi passe : s’il reste une place, le passager monte.\nLe passager paie ; le chauffeur rend la monnaie s’il le peut, ou refuse.\nLe taxi roule jusqu’à l’arrêt suivant ; des passagers descendent.\nEn gare, le taxi rejoint la file et attend son tour, puis repart selon sa règle de départ.\nEn fin de journée, le chauffeur verse la recette ; ses pièces repartent ou non avec lui le lendemain."
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#les-paramètres",
-    "href": "modeles/circuit-taxis.html#les-paramètres",
-    "title": "Le circuit de taxis",
-    "section": "Les paramètres",
-    "text": "Les paramètres\nChaque paramètre incertain est décrit par une loi de probabilité, pas par une seule valeur. Les valeurs seront estimées par l’observation.\n\n\n\n\n\n\n\n\nParamètre\nLoi envisagée\nValeur\n\n\n\n\nArrivées de passagers à chaque arrêt\nPoisson, avec un rythme qui varie dans la journée\nà estimer\n\n\nDestination du passager\nRépartition entre les arrêts suivants\nà estimer\n\n\nMoyen de paiement\nPart de l’appoint, des billets de 500, 1 000 et 2 000 F, du téléphone\nà estimer\n\n\nDurée de chaque tronçon\nLoi lognormale (trafic)\nà estimer\n\n\nNombre de taxis sur la ligne\nFixe, varié d’un scénario à l’autre\nà fixer\n\n\nPièces au départ du chauffeur\nRépartition observée\nà estimer\n\n\nPrix de la course\nFixe\nà fixer"
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
-    "href": "modeles/circuit-taxis.html#ce-que-le-modèle-mesure",
-    "title": "Le circuit de taxis",
-    "section": "Ce que le modèle mesure",
-    "text": "Ce que le modèle mesure\n\nl’attente des passagers aux arrêts et des taxis en gare ;\nle taux de remplissage des taxis ;\nles refus de rendre la monnaie, et à quels moments ;\nles pièces et les billets dans chaque caisse au fil de la journée ;\nla recette par taxi et les courses manquées."
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#les-modules",
-    "href": "modeles/circuit-taxis.html#les-modules",
-    "title": "Le circuit de taxis",
-    "section": "Les modules",
-    "text": "Les modules\nLe circuit reste le même ; on change seulement le module qui porte la question.\n\n\n\nModule\nQuestion\nSujet\n\n\n\n\nPaiement et monnaie\nPourquoi la monnaie manque, et quels scénarios l’évitent\nPetite monnaie\n\n\nRègle de départ\nPartir plein ou partir à l’heure\nà venir"
-  },
-  {
-    "objectID": "modeles/circuit-taxis.html#hypothèses-et-limites",
-    "href": "modeles/circuit-taxis.html#hypothèses-et-limites",
-    "title": "Le circuit de taxis",
-    "section": "Hypothèses et limites",
-    "text": "Hypothèses et limites\n\nLe circuit est une ligne simple, sans correspondances.\nLes comportements (refuser, attendre, arrondir) suivent des règles simples, à confronter aux entretiens.\nTant que les paramètres ne sont pas estimés sur le terrain, les résultats restent des illustrations."
-  },
-  {
-    "objectID": "proposer.html",
-    "href": "proposer.html",
-    "title": "Proposer une situation",
-    "section": "",
-    "text": "Décrivez ce que vous avez observé, avec vos mots. Il n’est pas nécessaire d’avoir une explication ni une solution. Les situations reçues peuvent devenir des sujets d’étude, menés avec ceux qui les vivent.\nLe formulaire ne demande ni nom ni contact : votre récit reste anonyme. N'y indiquez pas d'informations permettant de vous identifier. Voir Données et vie privée."
-  },
-  {
-    "objectID": "proposer.html#collaborer",
-    "href": "proposer.html#collaborer",
-    "title": "Proposer une situation",
-    "section": "Collaborer",
-    "text": "Collaborer\nVous souhaitez ouvrir un terrain d’étude, partager des données, apporter une expertise ou aider à vérifier un modèle ? Le formulaire ci-dessus reste anonyme : pour être recontacté, écrivez directement à Alea (contact)."
+    "objectID": "sujets/attente-hopital/index.html#coulisses",
+    "href": "sujets/attente-hopital/index.html#coulisses",
+    "title": "Pourquoi un médecin de plus ne raccourcit-il pas toujours l’attente à l’hôpital ?",
+    "section": "Coulisses",
+    "text": "Coulisses\n\n\n\n\nDate\nNote\nEn bref\n\n\n\n\n\nAucun article correspondant"
   },
   {
     "objectID": "sujets/garba-midi/index.html#constat",
