@@ -590,7 +590,7 @@
 <div class="fiche-q">
 <p>À l’usine d’attiéké, des lots de manioc attendent pendant que d’autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?</p>
 </div>
-<p><span class="statut">Statut : En préparation</span></p>
+<p><span class="statut">Statut : En cours</span></p>
 <div class="cas">
 <p><strong>Le cas étudié</strong></p>
 <ul>
@@ -660,11 +660,6 @@
 <section id="questions-à-explorer" class="level2">
 <h2 class="anchored" data-anchor-id="questions-à-explorer">Questions à explorer</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th></th>
@@ -676,7 +671,7 @@
 <tr class="odd">
 <td>1</td>
 <td>Chacune son lot, ou chacune son poste : laquelle l’emporte, et à partir de quel volume d’activité et de quel degré d’incertitude ?</td>
-<td>à venir</td>
+<td><a href="../../sujets/attieke/plus-de-presses-ou-plus-de-mains.html">première réponse</a></td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -691,7 +686,7 @@
 <tr class="even">
 <td>4</td>
 <td>Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ?</td>
-<td>à venir</td>
+<td><a href="../../sujets/attieke/plus-de-presses-ou-plus-de-mains.html">première réponse</a></td>
 </tr>
 <tr class="odd">
 <td>5</td>
@@ -774,22 +769,58 @@
 </section>
 <section id="ce-quon-en-tire" class="level2">
 <h2 class="anchored" data-anchor-id="ce-quon-en-tire">Ce qu’on en tire</h2>
-<p>Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l’usine étudiée et ce qui pourrait valoir pour d’autres usines.</p>
+<p>Premier résultat, sur une unité type simulée à partir des données publiées : la production est limitée par l’épluchage et la semoule, pas par les machines. Former quatre femmes sur douze à toutes les tâches ferait produire près d’un quart de plus avec 6 tonnes de manioc par semaine, sans rien acheter. Ce résultat reste à confirmer sur une unité réelle. Voir <a href="../../sujets/attieke/plus-de-presses-ou-plus-de-mains.html">la publication</a>.</p>
 </section>
 <section id="les-publications" class="level2">
 <h2 class="anchored" data-anchor-id="les-publications">Les publications</h2>
 <div id="listing-publications" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table caption-top">
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Date</th>
-<th data-quarto-table-cell-role="th">Publication</th>
-<th data-quarto-table-cell-role="th">Type</th>
-<th data-quarto-table-cell-role="th">Nature</th>
-<th data-quarto-table-cell-role="th">En bref</th>
+<tr>
+
+<th>
+Date
+</th>
+
+<th>
+Publication
+</th>
+
+<th>
+Type
+</th>
+
+<th>
+Nature
+</th>
+
+<th>
+En bref
+</th>
+
 </tr>
 </thead>
 <tbody class="list">
+
+<tr data-index="0" data-categories="VGVzdGVyJTJDRXQlMjBzaSVFMiU4MCVBNiUyMCUzRg==" data-listing-date-sort="1798329600000" data-listing-file-modified-sort="1798413014565" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3466" data-listing-title-sort="Attiéké : produire davantage avec les mêmes équipements" data-listing-filename-sort="plus-de-presses-ou-plus-de-mains.qmd">
+<td>
+<span class="listing-date">27 déc. 2026</span>
+</td>
+<td>
+<a href="../../sujets/attieke/plus-de-presses-ou-plus-de-mains.html" class="title listing-title">Attiéké : produire davantage avec les mêmes équipements</a>
+</td>
+<td>
+<span class="listing-categories">Tester, Et si… ?</span>
+</td>
+<td>
+<span class="listing-nature">Simulation</span>
+</td>
+<td>
+<span class="listing-description">Une simulation d’une unité de 12 transformatrices montre que, dans le cas étudié, la production est limitée par deux tâches manuelles : l’épluchage et la semoule. Former quatre femmes à toutes les tâches ferait produire près d’un quart de plus quand l’unité reçoit 6 tonnes de manioc par semaine, sans acheter de machine.</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
@@ -1244,7 +1275,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798323278494" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
+<tr data-index="0" data-categories="Q29tcHJlbmRyZSUyQ1BvdXJxdW9pJTIwJTNG" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798413014567" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="381" data-listing-title-sort="La petite monnaie manque à la gare : ce que l'on cherche à comprendre" data-listing-filename-sort="ce-que-l-on-cherche.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>
@@ -1314,7 +1345,7 @@ En bref
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798323278494" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
+<tr data-index="0" data-categories="Q291bGlzc2Vz" data-listing-date-sort="1798070400000" data-listing-file-modified-sort="1798413014567" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160" data-listing-title-sort="Pourquoi commencer par une gare" data-listing-filename-sort="coulisses-commencer-par-une-gare.qmd">
 <td>
 <span class="listing-date">24 déc. 2026</span>
 </td>

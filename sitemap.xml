@@ -2,74 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/petite-monnaie/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.567Z</lastmod>
   </url>
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/petite-monnaie/ce-que-l-on-cherche.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.567Z</lastmod>
   </url>
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.566Z</lastmod>
   </url>
   <url>
-    <loc>https://alazizcoul.github.io/alea/sujets/attieke/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/proposer.html</loc>
-    <lastmod>2026-12-26T22:14:38.493Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/modeles/circuit-taxis.html</loc>
-    <lastmod>2026-12-26T22:14:38.493Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/methode.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/lexique.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/donnees-vie-privee.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/a-propos.html</loc>
-    <lastmod>2026-12-26T22:14:38.489Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/corrections.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/mentions-legales.html</loc>
-    <lastmod>2026-12-26T22:14:38.492Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/modeles/chaine-atelier.html</loc>
-    <lastmod>2026-12-26T22:14:38.493Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alazizcoul.github.io/alea/modeles/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.493Z</lastmod>
+    <loc>https://alazizcoul.github.io/alea/sujets/attieke/plus-de-presses-ou-plus-de-mains.html</loc>
+    <lastmod>2026-12-27T23:10:14.565Z</lastmod>
   </url>
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/attente-hopital/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.563Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/modeles/index.html</loc>
+    <lastmod>2026-12-27T23:10:14.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/modeles/chaine-atelier.html</loc>
+    <lastmod>2026-12-27T23:10:14.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/mentions-legales.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/index.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/corrections.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/a-propos.html</loc>
+    <lastmod>2026-12-27T23:10:14.557Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/donnees-vie-privee.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/lexique.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/methode.html</loc>
+    <lastmod>2026-12-27T23:10:14.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/modeles/circuit-taxis.html</loc>
+    <lastmod>2026-12-27T23:10:14.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/proposer.html</loc>
+    <lastmod>2026-12-27T23:10:14.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alazizcoul.github.io/alea/sujets/attieke/index.html</loc>
+    <lastmod>2026-12-27T23:10:14.565Z</lastmod>
   </url>
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/garba-midi/index.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.566Z</lastmod>
   </url>
   <url>
     <loc>https://alazizcoul.github.io/alea/sujets/petite-monnaie/coulisses-commencer-par-une-gare.html</loc>
-    <lastmod>2026-12-26T22:14:38.494Z</lastmod>
+    <lastmod>2026-12-27T23:10:14.567Z</lastmod>
   </url>
 </urlset>
