@@ -104,11 +104,13 @@ Il ne s'agit donc pas, dans cette unité simulée, d'accélérer toutes les éta
 
 Reprenons les mêmes postes, les mêmes personnes et les mêmes équipements. Quatre femmes sont cette fois formées à toutes les tâches. Le jour de la livraison, elles participent à l'épluchage ; le lendemain, elles passent à la semoule.
 
+::: {.tab-col3 .tab-echelle}
 | Manioc livré par semaine | Par poste | Postes et 4 polyvalentes | Toutes polyvalentes | Chacune son lot |
 |---:|---:|---:|---:|---:|
 | 4 000 kg | 1 490 kg | 1 620 kg | 1 610 kg | 1 190 kg |
 | 5 000 kg | 1 630 kg | 1 910 kg | 1 940 kg | 1 100 kg |
 | 6 000 kg | 1 610 kg | 1 980 kg | 1 920 kg | 1 050 kg |
+:::
 
 Avec 6 tonnes de manioc par semaine, l'unité produit **environ 1 980 kg d'attiéké au lieu de 1 610, soit environ 23 % de plus**, avec les mêmes personnes et les mêmes équipements, et elle perd deux fois moins de manioc. Le gain est d'environ 9 % avec 4 tonnes et de 17 % avec 5 tonnes : la polyvalence sert d'autant plus que le volume dépasse ce que l'équipe absorbe.
 
@@ -124,6 +126,7 @@ Rendre toutes les femmes polyvalentes donne un résultat proche, avec le cycle l
 
 Plusieurs valeurs du modèle sont incertaines : la vitesse de la semoule et de l'épluchage, le rendement, le gain apporté par les gestes répétés, la fraîcheur du manioc, les absences. Nous les avons fait varier une à une, puis toutes ensemble dans le sens défavorable, sur 40 séries chacune. Production d'attiéké par semaine, avec 6 tonnes de manioc livrées :
 
+::: {.tab-col3 .tab-ref .tab-echelle-col .tab-sans-dernier}
 | Variante | Par poste | Postes et 4 polyvalentes | Écart |
 |---|---:|---:|---:|
 | Valeurs de référence | 1 615 kg | 1 976 kg | +22 % |
@@ -138,6 +141,7 @@ Plusieurs valeurs du modèle sont incertaines : la vitesse de la semoule et de l
 | Manioc livré dans les 6 heures après la récolte | 1 698 kg | 2 044 kg | +20 % |
 | Absences doublées (une femme sur dix par jour) | 1 447 kg | 1 811 kg | +25 % |
 | Tout défavorable à la fois | 150 kg | 1 286 kg | — |
+:::
 
 Avec 6 tonnes livrées, l'organisation avec quatre polyvalentes produit davantage dans toutes les variantes, de 15 % à 98 %. La dernière ligne est la plus frappante : quand tout va mal à la fois, l'organisation par poste s'effondre, l'épluchage ne suit plus et presque tout le manioc se perd, alors que l'équipe avec polyvalentes continue de produire.
 

@@ -153,11 +153,20 @@ dl dd{margin-left:0;color:$ink}
 .band.dark .marque{color:#fff}
 .band.dark .marque .m-al{background:$cream;color:$blue}
 
-/* tableau des questions d'un sujet */
-main table{width:100%;border-collapse:collapse;margin:1rem 0}
-main table th{color:$soft;font-weight:700;border-bottom:2px solid $ink;padding:.4rem .5rem;text-align:left}
-main table td{border-bottom:1px solid $line;padding:.5rem;vertical-align:top}
-main table td:first-child{color:$sun;font-weight:700;width:2rem}
+/* tableaux : en-tête bleu pétrole, lignes alternées, coins arrondis */
+main table{width:100%;border-collapse:separate!important;border-spacing:0;margin:1.4rem 0;border:1px solid $line;border-radius:12px;overflow:hidden;background:#fbf8f2;font-size:.95rem;--bs-table-bg:transparent;--bs-table-striped-bg:transparent;--bs-table-hover-bg:transparent}
+main table>:not(caption)>*>*{box-shadow:none!important;background-color:transparent}
+main table thead th{background:$blue!important;color:$cream!important;font-weight:600;font-size:.86rem;letter-spacing:.02em;border-bottom:0!important;padding:.6rem .8rem;vertical-align:bottom}
+main table td{border-bottom:1px solid $line;padding:.6rem .8rem;vertical-align:top;line-height:1.45}
+main table tbody tr:last-child td{border-bottom:0}
+main table tbody tr:nth-child(even) td{background:rgba($panel,.6)!important}
+main table tbody tr:hover td{background:rgba($sun,.07)!important}
+main table td:first-child{font-weight:600;color:$ink}
+main table td strong{color:$blue}
+/* tableaux numérotés (questions, scénarios, priorités) : numéro en orange */
+section[id^="questions"] table td:first-child,section#et-si table td:first-child,section[id*="mesurer"] table td:first-child{color:$sun;font-weight:700;width:2.5rem;white-space:nowrap}
+section[id*="mesurer"] table td:nth-child(2){font-weight:600;width:34%}
+@media (max-width:640px){main table{font-size:.86rem}main table td,main table thead th{padding:.45rem .5rem}}
 
 /* couleurs par famille de publication */
 .s-so,.page-so{--serie:#5d7458}   /* Sources : vert sauge */
@@ -174,6 +183,7 @@ body[class*="page-"] #title-block-header h1{color:var(--serie)}
 body.page-co main{--coul:1}
 body.page-co #quarto-document-content{background:color-mix(in srgb,var(--serie) 6%,transparent);border-radius:14px;padding:1rem 1.4rem}
 .quarto-listing-table td:first-child{color:$soft!important;font-weight:400!important;width:auto}
+.quarto-listing-table{border:1px solid $line!important}
 .quarto-title .quarto-category.serie,.quarto-categories .quarto-category.serie{opacity:1!important}
 
 
@@ -331,3 +341,30 @@ section#et-si details{margin-top:.8rem}section#et-si summary{cursor:pointer;colo
 .etiquette a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .ou-en-est{border-left:4px solid $sun}
 .ou-en-est .btn-alea{font-size:1.2rem;margin-top:.2rem}
+/* tableaux : alignement des chiffres et largeurs selon le contenu */
+main table{table-layout:auto!important}
+main table col{width:auto!important}
+main table td[style*="right"],main table th[style*="right"]{text-align:right!important;white-space:nowrap}
+main table td[style*="center"],main table th[style*="center"]{text-align:center!important}
+section[id*="mesurer"] table td:first-child,section[id*="mesurer"] table th:first-child{width:4.5rem}
+.quarto-listing-table td:first-child{white-space:nowrap}
+/* cellules colorées, à la manière d'un tableau Word */
+main table tbody td:first-child{background:rgba($blue,.06)!important}
+main table tbody tr:nth-child(even) td:first-child{background:rgba($blue,.10)!important}
+/* colonne mise en avant (.tab-col2, .tab-col3, .tab-col4) : l'option étudiée */
+@each $n in 2,3,4{
+  .tab-col#{$n} table thead th:nth-child(#{$n}){background:mix($sun,$blue,80%)!important;color:#fff!important}
+  .tab-col#{$n} table tbody td:nth-child(#{$n}){background:rgba($sun,.07)!important;font-weight:700;color:darken($sun,12%)}
+  .tab-col#{$n} table tbody tr:nth-child(even) td:nth-child(#{$n}){background:rgba($sun,.10)!important}
+}
+/* ligne de référence (première) et ligne extrême (dernière) */
+.tab-ref table tbody tr:first-child td{background:rgba($blue,.16)!important;font-weight:700}
+.tab-extreme table tbody tr:last-child td{background:rgba($sun,.10)!important;font-style:italic}
+.tab-extreme table tbody tr:last-child td:first-child{font-style:normal}
+.quarto-listing-table tbody td:first-child{background:transparent!important}
+/* légende de la mise en forme conditionnelle */
+.tab-echelle::after,.tab-echelle-col::after{display:block;font-size:.8rem;color:$soft;margin:-.8rem 0 1.4rem;padding-top:.2rem}
+.tab-echelle table,.tab-echelle-col table{margin-bottom:1.1rem}
+.tab-echelle::after{content:"Couleur des cellules : du bleu (valeurs les plus basses) à l’orange (valeurs les plus hautes)."}
+.tab-echelle-col::after{content:"Couleur des cellules : dans chaque colonne, du bleu (valeur la plus basse) à l’orange (la plus haute)."}
+.tab-echelle-col.tab-sans-dernier::after{content:"Couleur des cellules : dans chaque colonne, du bleu (valeur la plus basse) à l’orange (la plus haute), sans compter la dernière ligne."}
