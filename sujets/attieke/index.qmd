@@ -5,7 +5,7 @@ date: 2026-12-24
 categories: [Transformation, Alimentation]
 body-classes: sujet-hub
 citation: false
-statut: "En préparation"
+statut: "En cours"
 image: ../../assets/img/sujets/attieke.jpg
 listing:
   - id: sources
@@ -82,10 +82,10 @@ Deux façons de s'organiser existent : dans certaines unités, chaque femme trai
 
 | | Question | Où en est-on |
 |---|---|---|
-| 1 | Chacune son lot, ou chacune son poste : laquelle l'emporte, et à partir de quel volume d'activité et de quel degré d'incertitude ? | à venir |
+| 1 | Chacune son lot, ou chacune son poste : laquelle l'emporte, et à partir de quel volume d'activité et de quel degré d'incertitude ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd) |
 | 2 | Où et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ? | à venir |
 | 3 | Vaut-il mieux lancer tout le manioc d'un coup, ou échelonner les lots dans la journée, au risque de manquer le soleil pour le séchage ? | à venir |
-| 4 | Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ? | à venir |
+| 4 | Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd) |
 | 5 | Une deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l'embouteillage ? | à venir |
 
 D'autres questions pourront s'ajouter en chemin.
@@ -128,7 +128,7 @@ On comparera, pour chacun : la production par semaine, le manioc perdu, l'attent
 
 ## Ce qu'on en tire
 
-Rien de conclu pour le moment. Cette partie donnera les réponses aux questions, avec leurs limites, au fur et à mesure des publications. Elle distinguera ce qui vaut pour l'usine étudiée et ce qui pourrait valoir pour d'autres usines.
+Premier résultat, sur une unité type simulée à partir des données publiées : la production est limitée par l’épluchage et la semoule, pas par les machines. Former quatre femmes sur douze à toutes les tâches ferait produire près d’un quart de plus avec 6 tonnes de manioc par semaine, sans rien acheter. Ce résultat reste à confirmer sur une unité réelle. Voir [la publication](plus-de-presses-ou-plus-de-mains.qmd).
 
 ## Les publications
 
