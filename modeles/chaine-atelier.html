@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-93fa57b2ac3529d44f43584b66ae220f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-089629ac76a132a240993a0ab01ab426.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -195,12 +195,14 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><span class="etiquette">Modèle · Dossier <a href="../sujets/attieke/index.html">Usine d’attiéké</a></span></p>
 <div class="cas">
 <p><strong>Fiche du modèle</strong></p>
 <ul>
-<li><strong>Version :</strong> 0.4 · En construction</li>
+<li><strong>Version :</strong> 0.5 · Prototype</li>
 <li><strong>Type :</strong> simulation à événements discrets (files d’attente en série, ressources partagées, fenêtres horaires)</li>
-<li><strong>Outil :</strong> AnyLogic (bibliothèque <em>Process Modeling</em>)</li>
+<li><strong>Outil :</strong> prototype en Python (SimPy) ; reconstruction dans AnyLogic prévue pour la vidéo</li>
+<li><strong>Première étude :</strong> <a href="../sujets/attieke/plus-de-presses-ou-plus-de-mains.html">Attiéké : produire davantage avec les mêmes équipements</a></li>
 <li><strong>Sujet :</strong> <a href="../sujets/attieke/index.html">l’usine d’attiéké</a></li>
 </ul>
 </div>
@@ -210,7 +212,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="ce-quest-un-lot" class="level2">
 <h2 class="anchored" data-anchor-id="ce-quest-un-lot">Ce qu’est un lot</h2>
-<p>Le lot est l’unité de base du modèle. Par défaut, c’est <strong>la quantité de manioc broyée en une fois et mise à fermenter dans une même bassine</strong>. Il garde son identité jusqu’au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d’environ 20 kg. Dans l’organisation « chacune son lot », c’est aussi le manioc d’une transformatrice.</p>
+<p>Le lot est l’unité de base du modèle. Par défaut, c’est <strong>la quantité de manioc râpée en une fois et mise à fermenter dans une même bassine</strong>. Il garde son identité jusqu’au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d’environ 15 kg. Dans l’organisation « chacune son lot », c’est aussi le manioc d’une transformatrice.</p>
 <p>Cette définition est à confirmer sur le terrain : selon les usines, le lot peut correspondre à un sac, à une bassine ou à la capacité d’une presse.</p>
 </section>
 <section id="le-cycle-représenté" class="level2">
@@ -232,7 +234,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Jour 1</td>
-<td>Réception, épluchage, lavage, broyage avec le ferment</td>
+<td>Réception, épluchage, lavage, râpage avec le ferment</td>
 <td>Le manioc doit être transformé dans les 48 h après la récolte</td>
 </tr>
 <tr class="even">
@@ -256,7 +258,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="trois-nuances-au-déroulement" class="level2">
 <h2 class="anchored" data-anchor-id="trois-nuances-au-déroulement">Trois nuances au déroulement</h2>
 <ul>
-<li><strong>Le ferment est une chaîne à part.</strong> Il se prépare 2 à 3 jours à l’avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas broyer : il faut l’anticiper.</li>
+<li><strong>Le ferment est une chaîne à part.</strong> Il se prépare 2 à 3 jours à l’avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas râper : il faut l’anticiper.</li>
 <li><strong>Toutes les étapes ne sont pas strictement à la suite.</strong> Pour le garba, le pressage peut commencer avant la fin de la fermentation. Pour l’attiéké traditionnel, on garde une durée minimale de fermentation avant de presser.</li>
 <li><strong>La pluie ne bloque pas tout.</strong> Le séchage peut se faire à l’abri, près du feu de cuisson. Il entre alors en concurrence avec la cuisson pour la place près du feu.</li>
 </ul>
@@ -308,8 +310,8 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 <p><strong>Le lancement des lots</strong></p>
 <ul>
-<li><strong>Tout d’un coup</strong> : tout le manioc est épluché et broyé dès l’arrivée de la livraison.</li>
-<li><strong>Échelonné</strong> : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.</li>
+<li><strong>Tout d’un coup</strong> : tout le manioc est épluché et râpé dès l’arrivée de la livraison.</li>
+<li><strong>Échelonné</strong> : les lots sont râpés à intervalles réguliers, pour étaler leur sortie de fermentation.</li>
 </ul>
 </section>
 <section id="une-comparaison-équitable" class="level2">
@@ -325,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
 <li>le volume des commandes ;</li>
 <li>l’irrégularité des livraisons ;</li>
 <li>la variabilité des durées de chaque étape ;</li>
-<li>la disponibilité des équipements (pannes, prestataire de broyage) ;</li>
+<li>la disponibilité des équipements (pannes, prestataire de râpage) ;</li>
 <li>le gain de spécialisation.</li>
 </ul>
 <p>Le résultat attendu est une carte : pour chaque combinaison de volume et d’incertitude, l’organisation qui donne le meilleur résultat. Il est possible qu’aucune ne soit meilleure partout.</p>
@@ -359,12 +361,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Épluchage manuel</td>
-<td>Environ 25 kg par personne et par heure</td>
+<td>25 à 36 kg par personne et par heure (30 le plus souvent)</td>
 <td>IITA 2019, p.&nbsp;24</td>
 </tr>
 <tr class="even">
 <td>Râpeuse mécanique</td>
-<td>1 t/h ou plus</td>
+<td>0,8 à 1,2 t/h</td>
 <td>IITA 2019, p.&nbsp;26</td>
 </tr>
 <tr class="odd">
@@ -379,12 +381,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Séchage</td>
-<td>Environ 1 h au soleil ; par temps de pluie, près du feu de cuisson</td>
+<td>1 h à 2 h 30 au soleil ; 2 à 4 h près du feu, les jours de pluie (un jour sur cinq)</td>
 <td>Assanvo et al.&nbsp;2019, p.&nbsp;1117</td>
 </tr>
 <tr class="even">
 <td>Cuisson</td>
-<td>Fournées d’environ 20 kg, 20 à 35 min chacune</td>
+<td>Fournées d’environ 15 kg, 15 à 35 min chacune</td>
 <td>IITA 2019, p.&nbsp;28-29 ; Assanvo et al.&nbsp;2019, p.&nbsp;1117</td>
 </tr>
 <tr class="odd">
@@ -393,28 +395,33 @@ ul.task-list li input[type="checkbox"] {
 <td>VCA4D 2017, p.&nbsp;38 ; IITA 2019, p.&nbsp;30</td>
 </tr>
 <tr class="even">
-<td>Semoule (granulation), tamisage, vannage</td>
+<td>Semoule (granulation à la main)</td>
+<td>4 à 6 kg d’attiéké par heure et par personne (5 le plus souvent) : hypothèse de travail, à mesurer en priorité</td>
+<td>cohérente avec les temps de travail totaux de Diop 1992</td>
+</tr>
+<tr class="odd">
+<td>Tamisage, vannage</td>
 <td>à mesurer</td>
 <td>—</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Rendement</td>
 <td>Environ 32 à 38 % d’attiéké par rapport au manioc frais selon le type (enquête) ; environ 50 % selon VCA4D : à vérifier</td>
 <td>Assanvo et al.&nbsp;2019, p.&nbsp;1126 ; VCA4D 2017, p.&nbsp;38</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Production d’une transformatrice</td>
 <td>Environ 30 kg d’attiéké par jour (60 kg pour le garba)</td>
 <td>Assanvo et al.&nbsp;2019, p.&nbsp;1123-1124</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Effectif</td>
 <td>8 à 10 membres en coopérative ; 10 à 20 en petite unité entrepreneuriale</td>
 <td>VCA4D 2017, p.&nbsp;44-45</td>
 </tr>
 </tbody>
 </table>
-<p>Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maximum) plutôt que par une seule valeur.</p>
+<p>Chaque durée est décrite par une loi plutôt que par une seule valeur : triangulaire (minimum, habituel, maximum) le plus souvent, log-normale pour la fermentation et le pressage. Le détail des lois est donné dans <a href="../sujets/attieke/plus-de-presses-ou-plus-de-mains.html#comment-le-modèle-est-construit">la première étude</a>.</p>
 </section>
 <section id="ce-que-le-modèle-mesure" class="level2">
 <h2 class="anchored" data-anchor-id="ce-que-le-modèle-mesure">Ce que le modèle mesure</h2>
@@ -431,7 +438,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="hypothèses-et-limites">Hypothèses et limites</h2>
 <ul>
 <li>Le modèle traite les quantités et les temps, pas la qualité de l’attiéké. Les contraintes de qualité (durée de fermentation, humidité de la pâte, séchage) seront ajoutées progressivement à partir du rapport du CNRA, sans modéliser la biochimie.</li>
-<li>Les effets attendus (lots échelonnés, deuxième broyeuse, polyvalence) sont des hypothèses à tester, pas des conclusions.</li>
+<li>La polyvalence, les machines supplémentaires et les embauches ont une première réponse, sur une unité type : voir <a href="../sujets/attieke/plus-de-presses-ou-plus-de-mains.html">la première étude</a>. Les lots échelonnés et une deuxième râpeuse restent à tester.</li>
 <li>Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l’usine étudiée.</li>
 <li>Tant que le modèle n’est pas calibré, ses résultats restent des illustrations.</li>
 </ul>
