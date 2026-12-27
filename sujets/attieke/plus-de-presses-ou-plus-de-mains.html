@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-089629ac76a132a240993a0ab01ab426.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-24e4c37f78c929039a372831315b9378.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -338,6 +338,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="quatre-polyvalentes-font-produire-près-dun-quart-de-plus" class="level2">
 <h2 class="anchored" data-anchor-id="quatre-polyvalentes-font-produire-près-dun-quart-de-plus">Quatre polyvalentes font produire près d’un quart de plus</h2>
 <p>Reprenons les mêmes postes, les mêmes personnes et les mêmes équipements. Quatre femmes sont cette fois formées à toutes les tâches. Le jour de la livraison, elles participent à l’épluchage ; le lendemain, elles passent à la semoule.</p>
+<div class="tab-col3 tab-echelle">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -379,6 +380,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
 <p>Avec 6 tonnes de manioc par semaine, l’unité produit <strong>environ 1 980 kg d’attiéké au lieu de 1 610, soit environ 23 % de plus</strong>, avec les mêmes personnes et les mêmes équipements, et elle perd deux fois moins de manioc. Le gain est d’environ 9 % avec 4 tonnes et de 17 % avec 5 tonnes : la polyvalence sert d’autant plus que le volume dépasse ce que l’équipe absorbe.</p>
 <p>Ce gain n’est pas garanti chaque mois. Selon les aléas (pluies, absences, rendement du manioc), il va d’environ −3 % à +56 % dans neuf séries sur dix, et l’organisation par poste fait mieux dans environ une série sur quinze.</p>
 <div class="quarto-figure quarto-figure-center">
@@ -393,6 +395,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="le-résultat-tient-il-face-aux-incertitudes" class="level2">
 <h2 class="anchored" data-anchor-id="le-résultat-tient-il-face-aux-incertitudes">Le résultat tient-il face aux incertitudes ?</h2>
 <p>Plusieurs valeurs du modèle sont incertaines : la vitesse de la semoule et de l’épluchage, le rendement, le gain apporté par les gestes répétés, la fraîcheur du manioc, les absences. Nous les avons fait varier une à une, puis toutes ensemble dans le sens défavorable, sur 40 séries chacune. Production d’attiéké par semaine, avec 6 tonnes de manioc livrées :</p>
+<div class="tab-col3 tab-ref tab-echelle-col tab-sans-dernier">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -483,6 +486,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
 <p>Avec 6 tonnes livrées, l’organisation avec quatre polyvalentes produit davantage dans toutes les variantes, de 15 % à 98 %. La dernière ligne est la plus frappante : quand tout va mal à la fois, l’organisation par poste s’effondre, l’épluchage ne suit plus et presque tout le manioc se perd, alors que l’équipe avec polyvalentes continue de produire.</p>
 <p>Avec 4 tonnes, l’avantage est plus faible (de 2 % à 20 % selon les variantes, et 35 % quand tout va mal). Si les gestes répétés font gagner 20 % de temps, les deux organisations se valent presque à ce volume.</p>
 </section>
@@ -768,6 +772,27 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
     if(lst && lst.querySelectorAll('tbody.list tr, .list > *').length===0 && /Aucune source publiée/.test(sec.textContent)) return hide(sec);
   });
 },350)});
+</script>
+
+<script>
+/* Mise en forme conditionnelle des tableaux.
+   .tab-echelle      : une seule échelle pour toutes les cellules chiffrées (hors 1re colonne)
+   .tab-echelle-col  : une échelle par colonne
+   .tab-sans-dernier : la dernière ligne (cas extrême) ne compte pas dans le min/max
+   Bas de l'échelle -> bleu pétrole, haut -> orange, milieu -> neutre. */
+document.addEventListener('DOMContentLoaded',()=>{
+  const num=t=>{const s=t.replace(/[\s\u00a0\u202f]/g,'').replace('\u2212','-').replace(',','.');const m=s.match(/^[+-]?\d+(\.\d+)?/);return m?parseFloat(m[0]):NaN};
+  const col=(v,lo,hi)=>{if(!(hi>lo))return null;let t=(v-lo)/(hi-lo);t=Math.max(0,Math.min(1,t));
+    return t<.5?`rgba(15,63,79,${((.5-t)*2*.13).toFixed(3)})`:`rgba(217,97,47,${((t-.5)*2*.20).toFixed(3)})`};
+  document.querySelectorAll('.tab-echelle,.tab-echelle-col').forEach(box=>{
+    const tb=box.querySelector('table tbody'); if(!tb) return;
+    const rows=[...tb.rows], parCol=box.classList.contains('tab-echelle-col'), sans=box.classList.contains('tab-sans-dernier');
+    const cells=[]; rows.forEach((r,i)=>[...r.cells].forEach((c,j)=>{if(j===0)return;const v=num(c.textContent);if(!isNaN(v))cells.push({c,v,j,ext:sans&&i===rows.length-1})}));
+    const groups={}; cells.forEach(x=>{const k=parCol?x.j:0;(groups[k]=groups[k]||[]).push(x)});
+    Object.values(groups).forEach(g=>{const ref=g.filter(x=>!x.ext).map(x=>x.v);const lo=Math.min(...ref),hi=Math.max(...ref);
+      g.forEach(x=>{const b=col(x.v,lo,hi);if(b)x.c.style.setProperty('background',b,'important')})});
+  });
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

@@ -152,3 +152,24 @@ document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{
   });
 },350)});
 </script>
+
+<script>
+/* Mise en forme conditionnelle des tableaux.
+   .tab-echelle      : une seule échelle pour toutes les cellules chiffrées (hors 1re colonne)
+   .tab-echelle-col  : une échelle par colonne
+   .tab-sans-dernier : la dernière ligne (cas extrême) ne compte pas dans le min/max
+   Bas de l'échelle -> bleu pétrole, haut -> orange, milieu -> neutre. */
+document.addEventListener('DOMContentLoaded',()=>{
+  const num=t=>{const s=t.replace(/[\s\u00a0\u202f]/g,'').replace('\u2212','-').replace(',','.');const m=s.match(/^[+-]?\d+(\.\d+)?/);return m?parseFloat(m[0]):NaN};
+  const col=(v,lo,hi)=>{if(!(hi>lo))return null;let t=(v-lo)/(hi-lo);t=Math.max(0,Math.min(1,t));
+    return t<.5?`rgba(15,63,79,${((.5-t)*2*.13).toFixed(3)})`:`rgba(217,97,47,${((t-.5)*2*.20).toFixed(3)})`};
+  document.querySelectorAll('.tab-echelle,.tab-echelle-col').forEach(box=>{
+    const tb=box.querySelector('table tbody'); if(!tb) return;
+    const rows=[...tb.rows], parCol=box.classList.contains('tab-echelle-col'), sans=box.classList.contains('tab-sans-dernier');
+    const cells=[]; rows.forEach((r,i)=>[...r.cells].forEach((c,j)=>{if(j===0)return;const v=num(c.textContent);if(!isNaN(v))cells.push({c,v,j,ext:sans&&i===rows.length-1})}));
+    const groups={}; cells.forEach(x=>{const k=parCol?x.j:0;(groups[k]=groups[k]||[]).push(x)});
+    Object.values(groups).forEach(g=>{const ref=g.filter(x=>!x.ext).map(x=>x.v);const lo=Math.min(...ref),hi=Math.max(...ref);
+      g.forEach(x=>{const b=col(x.v,lo,hi);if(b)x.c.style.setProperty('background',b,'important')})});
+  });
+});
+</script>
