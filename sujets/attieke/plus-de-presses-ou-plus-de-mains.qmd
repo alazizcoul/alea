@@ -4,8 +4,14 @@ description: "Une simulation d'une unité de 12 transformatrices montre que, dan
 date: 2026-12-27
 categories: [Tester, "Et si… ?"]
 nature: "Simulation"
-image: chaine-illustree.png
+image: atelier-attieke.jpg
 ---
+
+[Étude 1 · Dossier [Usine d'attiéké](index.qmd)]{.etiquette}
+
+![Une unité d'attiéké type, de l'épluchage à l'ensachage. En orange, les transformatrices des deux étapes qui limitent la production : l'épluchage et la semoule.](atelier-attieke.jpg){fig-alt="Vue isométrique d'un atelier d'attiéké sous un toit de tôle. Au fond : du manioc livré, trois femmes assises qui épluchent, une râpeuse, des sacs en fermentation, cinq presses à vis et deux femmes debout. Devant : quatre femmes à genoux qui roulent la semoule dans de grandes bassines, une bâche de séchage, un tamis, des couscoussiers sur les foyers, une balance et des sachets. Les femmes de l'épluchage et de la semoule portent des pagnes orange."}
+
+*Reconstitution : unité type, sans prétention à reproduire une unité observée.*
 
 ## L'attiéké aujourd'hui en Côte d'Ivoire
 
@@ -51,7 +57,7 @@ L'intérêt de la simulation est de pouvoir étudier des schémas de réorganisa
 
 Du manioc frais au sachet, l'attiéké passe par dix étapes réparties sur deux jours. La fermentation se fait la nuit ; le séchage dépend du soleil.
 
-![La chaîne de fabrication de l'attiéké : dix étapes en deux jours. En orange, les deux étapes qui limitent la production dans l'unité simulée.](chaine-illustree.png){fig-alt="Planche de dix vignettes dessinées dans le même style. Jour 1 : livraison (sacs et tubercules de manioc), épluchage (tubercules, couteau, bassine d'eau), râpage (râpeuse motorisée à trémie), fermentation (sacs et bassine couverte, la nuit). Jour 2 : pressage (presse à vis sur des sacs de pâte), semoule (grande bassine où la pâte en mottes devient des grains), séchage (grains étalés sur une bâche au soleil). Puis tamisage (tamis au-dessus d'une bassine), cuisson (marmite et couscoussier sur un foyer, vapeur), ensachage (sachets et balance). L'épluchage et la semoule sont marqués en orange."}
+![La chaîne de fabrication de l'attiéké : dix étapes en deux jours. En orange, les deux étapes qui limitent la production dans l'unité simulée.](chaine-illustree.jpg){fig-alt="Planche de dix vignettes dans le même style, la plupart avec une transformatrice au travail. Jour 1 : livraison (sacs et tubercules de manioc), épluchage (tubercules, couteau, bassine d'eau), râpage (râpeuse motorisée à trémie), fermentation (sacs et bassine couverte, la nuit). Jour 2 : pressage (presse à vis sur des sacs de pâte), semoule (grande bassine où la pâte en mottes devient des grains), séchage (grains étalés sur une bâche au soleil). Puis tamisage (tamis au-dessus d'une bassine), cuisson (marmite et couscoussier sur un foyer, vapeur), ensachage (sachets et balance). L'épluchage et la semoule sont marqués en orange."}
 
 Le modèle reproduit chacune de ces étapes, avec ses durées, ses équipements et les personnes qu'elle mobilise. Les deux étapes en couleur sont celles où les lots s'accumulent dans l'unité simulée.
 
@@ -86,11 +92,11 @@ Ajouter deux presses ou deux foyers ne change rien : la production reste autour 
 - **l'épluchage**, qui doit traiter chaque livraison avant que le manioc ne s'abîme, et qui n'occupe que trois femmes ;
 - **la semoule**, faite à la main, qui demande environ huit heures de travail d'une personne pour transformer en semoule la pâte issue d'un lot de 100 kg de manioc (environ 40 kg d'attiéké, à 5 kg par heure).
 
-![Dans l'unité simulée, ce sont les lots qui attendent les mains, pas les machines.](ou-les-lots-attendent.png){fig-alt="Trois vignettes. Une presse à vis avec une horloge : elle est souvent libre. L'épluchage, entouré en orange, avec des tubercules en attente et un sablier. La semoule, entourée en orange, avec des piles de galettes pressées en attente et un sablier."}
+![Dans l'unité simulée, ce sont les lots qui attendent les mains, pas les machines.](ou-les-lots-attendent.jpg){fig-alt="Trois vignettes. Une presse à vis avec une horloge : elle est souvent libre. L'épluchage, entouré en orange, avec des tubercules en attente et un sablier. La semoule, entourée en orange, avec des piles de galettes pressées en attente et un sablier."}
 
 Une semouleuse mécanique ne fait pas produire plus non plus. Elle réduit pourtant le temps de travail d'environ un tiers (de 20 à 13 minutes par kilo d'attiéké) et raccourcit le cycle de près d'une journée : elle libère des bras, qui ne servent à produire davantage que s'ils vont à l'épluchage.
 
-![La semoule à la main et à la semouleuse.](semoule-main-ou-machine.png){fig-alt="Deux vignettes. À gauche, entourée en orange, une grande bassine où la pâte pressée en mottes est roulée en grains. À droite, une semouleuse mécanique : une trémie sur un bâti, un moteur, et une bassine qui reçoit les grains."}
+![La semoule à la main et à la semouleuse.](semoule-main-ou-machine.jpg){fig-alt="Deux vignettes. À gauche, entourée en orange, une grande bassine où la pâte pressée en mottes est roulée en grains. À droite, une semouleuse mécanique : une trémie sur un bâti, un moteur, et une bassine qui reçoit les grains."}
 
 Il ne s'agit donc pas, dans cette unité simulée, d'accélérer toutes les étapes, mais d'agir là où le travail s'accumule.
 
@@ -107,6 +113,8 @@ Reprenons les mêmes postes, les mêmes personnes et les mêmes équipements. Qu
 Avec 6 tonnes de manioc par semaine, l'unité produit **environ 1 980 kg d'attiéké au lieu de 1 610, soit environ 23 % de plus**, avec les mêmes personnes et les mêmes équipements, et elle perd deux fois moins de manioc. Le gain est d'environ 9 % avec 4 tonnes et de 17 % avec 5 tonnes : la polyvalence sert d'autant plus que le volume dépasse ce que l'équipe absorbe.
 
 Ce gain n'est pas garanti chaque mois. Selon les aléas (pluies, absences, rendement du manioc), il va d'environ −3 % à +56 % dans neuf séries sur dix, et l'organisation par poste fait mieux dans environ une série sur quinze.
+
+![Le jour d'une livraison, avec les mêmes douze femmes. À gauche, chacune reste à son poste ; à droite, deux polyvalentes, en orange, rejoignent l'épluchage.](epluchage-avant-apres.jpg){fig-alt="Deux vues du même atelier. À gauche, trois femmes épluchent et de nombreux tubercules attendent. À droite, deux femmes en orange, les polyvalentes, se sont ajoutées à l'épluchage et il reste moins de manioc en attente."}
 
 Rendre toutes les femmes polyvalentes donne un résultat proche, avec le cycle le plus court : environ 56 heures avec 4 tonnes, près des deux jours observés sur le terrain. Quand chacune traite son propre lot, une autre femme ne peut pas le reprendre si sa propriétaire est occupée ou absente. Cette organisation est la moins efficace : près d'un tiers du manioc se perd déjà avec 4 tonnes.
 
@@ -176,13 +184,13 @@ Les aléas suivent des lois choisies selon ce que les sources donnent :
 
 La loi triangulaire est utilisée quand les sources ne donnent qu'une fourchette et une valeur courante ; la loi log-normale, pour les durées qui peuvent parfois s'allonger beaucoup. Ne sont fixes que les choix d'organisation : la taille des lots (100 kg), celle d'une fournée (15 kg), les horaires et le nombre d'équipements. Les résultats annoncés sont des moyennes sur 60 séries de quatre semaines (40 pour l'analyse de sensibilité), la première semaine n'étant pas comptée. Les tirages au hasard sont les mêmes d'une organisation à l'autre, ce qui permet de comparer les organisations série par série.
 
-## Sources
+## Sources {#sources}
 
 - Diop A. (1992). *L'attiéké de la région d'Abidjan : analyse économique de la filière traditionnelle à travers quelques types d'organisation*. Thèse de doctorat de 3e cycle, CIRES, Université nationale de Côte d'Ivoire.
-- Assanvo J.B., Agbo G.N., Coulin P., Heuberger C. et Farah Z. (2019). Étude comparative de trois types d'attiéké traditionnels et d'un type commercial (garba). *International Journal of Innovation and Applied Studies*, 26(4), p. 1108-1133.
-- Alamu E.O. et al. (2019). *Report on the Status of Attiéké Production in Côte d'Ivoire*. IITA.
-- Ebah Djedji B.C. et al. (2018). *Attiéké in Côte d'Ivoire*. Rapport RTBfoods.
-- Mendez del Villar P. et al. (2017). *Analyse de la chaîne de valeur du manioc en Côte d'Ivoire*. VCA4D, Union européenne.
+- Assanvo J.B., Agbo G.N., Coulin P., Heuberger C. et Farah Z. (2019). Étude comparative de trois types d'attiéké traditionnels et d'un type commercial (garba). *International Journal of Innovation and Applied Studies*, 26(4), p. 1108-1133. [PDF](https://issr-journals.org/links/papers.php?application=pdf&article=IJIAS-19-001-03&journal=ijias)
+- Alamu E.O. et al. (2019). *Report on the Status of Attiéké Production in Côte d'Ivoire*. IITA. [PDF](https://core.ac.uk/download/333541403.pdf)
+- Ebah Djedji B.C. et al. (2018). *Attiéké in Côte d'Ivoire*. Rapport RTBfoods. [PDF](https://mel.cgiar.org/reporting/download/report_file_id/13319)
+- Mendez del Villar P. et al. (2017). *Analyse de la chaîne de valeur du manioc en Côte d'Ivoire*. VCA4D, Union européenne. [PDF](https://capacity4dev.europa.eu/media/84450/download/c34685c6-bb7a-41b2-b5fc-0be0a22e865c_en)
 - Zokpodo K. L. B. et al. (2017). Presse hydraulique motorisée pour la transformation du manioc. *Afrique Science*, 13(6), p. 21-33.
 - Agence ivoirienne de presse (2023). Reportage sur l'unité d'attiéké de Grand-Morié.
 
@@ -195,3 +203,5 @@ Pour le contexte :
 - Forbes Afrique (février 2024). [État des lieux de quelques produits suspendus à l'exportation](https://forbesafrique.com/?p=28449).
 - Abidjan.net. [Unité semi-industrielle de Broukro](https://news.abidjan.net/articles/739912/securite-alimentaire-le-pa-psouv-envisage-lagrandissement-de-lunite-semi-industrielle-de-transformation-de-manioc-a-broukro-bouake) ; [appui de la BAD à N'Douci](https://news.abidjan.net/articles/739765/securite-alimentaire-le-pa-psgouv-ambitionne-daccroitre-la-production-de-manioc-a-lechelle-nationale).
 - CEPICI. [Fiche projet : unité semi-industrielle d'attiéké](https://cepici.gouv.ci/public/frontend/assets/document/projet_attieke.pdf).
+
+[← Retour au dossier Usine d'attiéké](index.qmd)

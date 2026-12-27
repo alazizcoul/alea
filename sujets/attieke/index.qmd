@@ -37,12 +37,22 @@ listing:
     field-display-names: {date: "Date", title: "Note", description: "En bref"}
 ---
 
-![](../../assets/img/sujets/attieke.jpg){.sujet-illu fig-alt="Illustration du sujet"}
+![](../../assets/img/sujets/attieke.jpg){.sujet-illu fig-alt="Vue isométrique d'une unité d'attiéké : épluchage, râpeuse, presses à vis, semoule en bassines, séchage, cuisson. Les femmes de l'épluchage et de la semoule portent des pagnes orange."}
+
+::: {.cas .ou-en-est}
+**Où en est-on**
+
+Une première étude est publiée. Dans une unité type simulée, ce sont l'épluchage et la semoule, faits à la main, qui limitent la production, pas les machines. Former quatre transformatrices sur douze à toutes les tâches ferait produire près d'un quart de plus avec 6 tonnes de manioc par semaine.
+
+[Lire l'étude](plus-de-presses-ou-plus-de-mains.qmd){.btn-alea}
+
+**Ensuite :** observer une unité réelle pour mesurer la vitesse d'épluchage et de semoule ; tester les lots échelonnés ; la vidéo animée.
+:::
 
 ## Constat
 
 ::: {.fiche-q}
-À l'usine d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide. Peut-on produire plus, avec moins de pertes, en dépensant peu ?
+À l'usine d'attiéké, des lots de manioc attendent pendant que d'autres étapes tournent à vide. Comment produire plus, avec moins de pertes, en dépensant peu ?
 :::
 
 [Statut : {{< meta statut >}}]{.statut}
@@ -50,20 +60,20 @@ listing:
 ::: {.cas}
 **Le cas étudié**
 
-- **Lieu :** une petite unité de transformation d'attiéké, à choisir pour la première étude.
+- **Lieu :** pour la première étude, une unité type reconstituée à partir des travaux publiés (12 transformatrices, une râpeuse, 5 presses) ; une unité réelle reste à trouver.
 - **Activité :** la transformation du manioc en attiéké, de la réception des tubercules à l'ensachage.
 - **Avec :** la gérante, les transformatrices, les fournisseurs de manioc et les acheteuses.
 - **Durée :** quelques journées complètes d'observation, à venir.
 :::
 
-Épluchage, lavage, broyage, fermentation, pressage, émiettage, tamisage, séchage, cuisson : l'attiéké passe par une longue chaîne d'étapes, sur deux jours. Le premier jour, on épluche, on broie et on laisse fermenter la nuit ; le second, on presse, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s'abîme.
+Épluchage, lavage, râpage, fermentation, pressage, semoule, séchage, tamisage, cuisson : l'attiéké passe par une longue chaîne d'étapes, sur deux jours. Le premier jour, on épluche, on râpe et on laisse fermenter la nuit ; le second, on presse, on roule la semoule, on sèche au soleil et on cuit. Chaque étape a son rythme, et le manioc qui attend s'abîme.
 
 Deux façons de s'organiser existent : dans certaines unités, chaque femme traite son propre lot du début à la fin ; dans d'autres, le travail est découpé en postes. Laquelle tient le mieux face aux imprévus, et dans quelles conditions ? Derrière cette question d'atelier, il y a une vieille question d'économie : jusqu'où la division du travail est-elle avantageuse quand le quotidien est incertain ?
 
 ## Problèmes
 
 - Des lots attendent devant certaines étapes, pendant que d'autres postes restent inoccupés.
-- Quand plusieurs lots sortent de fermentation en même temps, le second jour s'embouteille : presses saturées le matin, foyers à vide, cuisson repoussée.
+- Quand plusieurs lots sortent de fermentation en même temps, le second jour s'embouteille : le pressage, la semoule et la cuisson s'enchaînent mal.
 - Le manioc s'abîme vite après la récolte : chaque heure d'attente peut se traduire en pertes.
 - La production varie d'un jour à l'autre, selon les arrivées de manioc, les pannes ou les coupures d'électricité.
 - Le séchage dépend du soleil, et l'attiéké frais ne se garde que quelques jours : on ne peut ni stocker longtemps en amont, ni produire trop en avance.
@@ -73,9 +83,9 @@ Deux façons de s'organiser existent : dans certaines unités, chaque femme trai
 | Acteur | Rôle dans la chaîne | Ce qui est en jeu pour lui |
 |---|---|---|
 | Fournisseurs de manioc | Livrent les tubercules, à un rythme irrégulier. | Prix, régularité des achats. |
-| Transformatrices | Épluchent, pressent, émiettent, cuisent. | Temps de travail, pénibilité, revenu. |
+| Transformatrices | Épluchent, pressent, roulent la semoule, cuisent. | Temps de travail, pénibilité, revenu. |
 | Gérante | Organise la journée, achète, vend. | Volume produit, pertes, marge. |
-| Prestataire de broyage | Broie le manioc, parfois pour plusieurs usines. | Occupation de sa machine. |
+| Prestataire de râpage | Râpe le manioc quand l'unité n'a pas sa propre râpeuse, parfois pour plusieurs usines. | Occupation de sa machine. |
 | Acheteuses | Achètent l'attiéké pour le revendre. | Qualité, régularité, prix. |
 
 ## Questions à explorer
@@ -83,25 +93,23 @@ Deux façons de s'organiser existent : dans certaines unités, chaque femme trai
 | | Question | Où en est-on |
 |---|---|---|
 | 1 | Chacune son lot, ou chacune son poste : laquelle l'emporte, et à partir de quel volume d'activité et de quel degré d'incertitude ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd) |
-| 2 | Où et à quel moment se forment les embouteillages : avant le pressage, avant la cuisson ? | à venir |
+| 2 | Où et à quel moment se forment les embouteillages ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd) |
 | 3 | Vaut-il mieux lancer tout le manioc d'un coup, ou échelonner les lots dans la journée, au risque de manquer le soleil pour le séchage ? | à venir |
 | 4 | Que change un peu de polyvalence, avec quelques personnes qui vont là où ça bloque ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd) |
-| 5 | Une deuxième broyeuse aide-t-elle, ou déplace-t-elle seulement l'embouteillage ? | à venir |
+| 5 | Une machine de plus (presse, foyer, semouleuse, deuxième râpeuse) aide-t-elle, ou déplace-t-elle seulement l'attente ? | [première réponse](plus-de-presses-ou-plus-de-mains.qmd), sauf pour la râpeuse |
 
 D'autres questions pourront s'ajouter en chemin.
 
 ## Démonstration
 
-Un après-midi, trois lots de manioc sont broyés à la suite et mis à fermenter. Le lendemain à l'aube, les trois sont prêts en même temps.
+Un lundi matin, le camion livre deux tonnes de manioc. Trois femmes épluchent ; chacune traite une trentaine de kilos à l'heure. Avant la fin de la journée, elles en auront épluché un peu plus d'une tonne. Le reste attend le lendemain, alors que le manioc récolté la veille approche déjà de ses 48 heures.
 
-Il n'y a qu'une presse. Le premier lot passe ; les deux autres attendent. Les femmes chargées de la cuisson n'ont rien à cuire avant le milieu de la matinée, puis tout arrive d'un coup.
+Pendant ce temps, les presses sont libres : il n'y a encore rien à presser. Le lendemain matin, tout sort de fermentation en même temps, et ce sont les femmes de la semoule qui ne suivent plus : les galettes pressées s'empilent devant elles.
 
-Faut-il alors broyer les lots à deux heures d'intervalle, pour qu'ils sortent de fermentation l'un après l'autre ? La presse tournerait sans arrêt. Mais le dernier lot pourrait arriver au séchage quand le soleil baisse, et attendre le lendemain. Ce qui gagne du temps le matin peut en perdre l'après-midi.
-
-Il n'y a donc pas de réponse évidente : tout dépend des quantités, des durées, du soleil et de qui fait quoi. Et tout cela varie d'un jour à l'autre. Pour savoir quelle organisation l'emporte, et quand, il faut rejouer des centaines de journées : c'est le rôle de la simulation.
+Acheter une presse ne changerait rien à cette journée. Envoyer deux personnes à l'épluchage le lundi, puis à la semoule le mardi, changerait peut-être beaucoup. Mais ces personnes manquent alors ailleurs, et les livraisons, les rendements et les absences varient d'une semaine à l'autre. Pour savoir ce qui l'emporte, et dans quelles conditions, il faut rejouer des centaines de semaines : c'est le rôle de la simulation.
 
 ::: {.note}
-**Illustration.** Chiffres choisis pour illustrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.
+**Illustration.** Ordres de grandeur tirés des travaux publiés, pour montrer le mécanisme. Les capacités réelles seront mesurées sur le terrain.
 :::
 
 ## Vidéo
@@ -112,23 +120,24 @@ Vidéo à venir : la démonstration animée, avec les simulations et quelques im
 
 ## Et si… ? {#et-si .te}
 
-Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario sera simulé avec le modèle type [La chaîne d'atelier](../../modeles/chaine-atelier.qmd), sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
+Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organisant autrement : qui fait quoi, et quand lancer les lots. Chaque scénario est simulé avec le modèle type [La chaîne d'atelier](../../modeles/chaine-atelier.qmd), sur les mêmes journées, avec les mêmes livraisons, et comparé à la situation actuelle.
 
 | | Scénario | Ce qui change | État |
 |---|---|---|---|
-| S1 | Chacune son lot | Chaque transformatrice traite son lot du début à la fin, comme dans les coopératives. | à simuler |
-| S2 | Chacune son poste | Le travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson… | à simuler |
-| S3 | Des postes et des polyvalentes | Postes fixes, plus deux ou trois personnes qui vont là où la file s'allonge. | à simuler |
-| S4 | Des lots échelonnés | Le manioc est broyé par petits lots, à intervalles réguliers, au lieu de tout lancer à l'arrivée du camion. | à simuler |
-| S5 | Une deuxième broyeuse | L'achat qui paraît évident : aide-t-il vraiment, ou déplace-t-il l'attente ailleurs ? | à simuler |
+| S1 | Chacune son lot | Chaque transformatrice traite son lot du début à la fin, comme dans les coopératives. | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
+| S2 | Chacune son poste | Le travail est découpé en postes fixes : épluchage, pressage, semoule, cuisson… | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
+| S3 | Des postes et des polyvalentes | Postes fixes, plus quelques personnes (quatre dans la première étude) qui vont là où le travail s'accumule. | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
+| S4 | Des lots échelonnés | Le manioc est râpé par petits lots, à intervalles réguliers, au lieu de tout lancer à l'arrivée du camion. | à simuler |
+| S5 | Une machine de plus | L'achat qui paraît évident : deux presses, deux foyers ou une semouleuse aident-ils, ou déplacent-ils l'attente ailleurs ? | [simulé](plus-de-presses-ou-plus-de-mains.qmd) ; deuxième râpeuse à simuler |
+| S6 | Deux embauches | Deux transformatrices de plus, à poste fixe. | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
 
-Chaque organisation (S1 à S3) sera testée avec et sans lots échelonnés (S4), dans les mêmes conditions (personnel, équipements, livraisons, commandes, horaires), sur des centaines de journées où les livraisons, les durées et les absences varient. On fera aussi varier la taille de l'usine, le volume des commandes et l'irrégularité des livraisons, pour voir dans quelles conditions chaque organisation l'emporte. Ce sont des hypothèses à tester : aucune n'est favorite.
+Les organisations S1 à S3, les machines (S5) et les embauches (S6) ont été comparées sur 60 séries de quatre semaines, avec les mêmes livraisons, les mêmes pluies et les mêmes absences, pour 4, 5 et 6 tonnes de manioc livrées par semaine. Il reste à tester les lots échelonnés (S4), à faire varier la taille de l'usine et l'irrégularité des livraisons, et surtout à confronter ces résultats à une unité réelle.
 
-On comparera, pour chacun : la production par semaine, le manioc perdu, l'attente avant le pressage et avant la cuisson, le temps où les transformatrices restent sans rien faire, et les commandes livrées en retard.
+On compare, pour chaque scénario : la production par semaine, le manioc perdu, l'attente devant chaque étape, le temps où les transformatrices restent sans rien faire et la durée d'un cycle.
 
 ## Ce qu'on en tire
 
-Premier résultat, sur une unité type simulée à partir des données publiées : la production est limitée par l’épluchage et la semoule, pas par les machines. Former quatre femmes sur douze à toutes les tâches ferait produire près d’un quart de plus avec 6 tonnes de manioc par semaine, sans rien acheter. Ce résultat reste à confirmer sur une unité réelle. Voir [la publication](plus-de-presses-ou-plus-de-mains.qmd).
+Premier résultat, sur une unité type simulée à partir des données publiées : la production est limitée par l’épluchage et la semoule, pas par les machines. Former quatre femmes sur douze à toutes les tâches ferait produire près d’un quart de plus avec 6 tonnes de manioc par semaine, sans rien acheter. Ce résultat reste à confirmer sur une unité réelle. [Lire l'étude complète](plus-de-presses-ou-plus-de-mains.qmd).
 
 ## Les publications
 
@@ -137,10 +146,26 @@ Premier résultat, sur une unité type simulée à partir des données publiées
 
 ## Sur quoi cela repose
 
-Entretiens, lectures et observations sur lesquels s'appuient les analyses et les simulations. Aucune source publiée pour le moment.
+Entretiens, lectures et observations sur lesquels s'appuient les analyses et les simulations. Les travaux publiés utilisés par la première étude sont listés à la fin de [l'étude](plus-de-presses-ou-plus-de-mains.qmd#sources). Entretiens et observations de terrain : à venir.
 
 ::: {#sources}
 :::
+
+## Ce qu'il faudra mesurer
+
+Le modèle indique où regarder en premier : les valeurs qui, dans l'analyse de sensibilité de la première étude, changent le plus le résultat. Ce sont elles qu'une visite d'unité devra mesurer avant tout.
+
+| Priorité | Grandeur | Pourquoi |
+|---|---|---|
+| 1 | La vitesse d'épluchage, par personne | C'est elle qui décide de la part du manioc qui se perd avant d'être râpé. |
+| 2 | La vitesse de la semoule, par personne | C'est le second goulot ; de sa valeur dépend l'intérêt de la polyvalence. |
+| 3 | Le rendement du manioc en attiéké | Il change la production d'une semaine à l'autre. |
+| 4 | Le temps entre la récolte et la livraison | Il fixe la marge réelle avant la limite des 48 heures. |
+| 5 | Les absences et le rythme des journées | Ils déterminent ce qui reste de l'équipe un jour donné. |
+
+**Le suivi des lots.** Chaque lot sera pesé, avec l'heure, à l'arrivée, après l'épluchage, après le pressage et à l'ensachage. Ces pesées donnent à la fois les durées, les rendements et les attentes entre deux étapes.
+
+**Les instruments.** D'abord une balance et des fiches de lot, remplies sur place. Une balance connectée, qui enregistre seule le poids et l'heure, viendra ensuite, quand on saura quelles mesures comptent vraiment.
 
 ## Partenaires
 

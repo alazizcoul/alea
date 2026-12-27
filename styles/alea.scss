@@ -324,3 +324,10 @@ section#et-si table td:nth-child(2){font-weight:600;width:28%}
 section#et-si details{margin-top:.8rem}section#et-si summary{cursor:pointer;color:$sun}
 
 .schema-modele{display:block;width:100%;height:auto;min-width:560px}
+
+/* Rôle de chaque page : Dossier (sujet), Étude (article), Modèle */
+.etiquette,.sujet-hub #title-block-header::before{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:$sun;border:1.5px solid $sun;border-radius:999px;padding:.05rem .75rem;margin:0 0 .5rem 0;line-height:1.5}
+.sujet-hub #title-block-header::before{content:"Dossier"}
+.etiquette a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.ou-en-est{border-left:4px solid $sun}
+.ou-en-est .btn-alea{font-size:1.2rem;margin-top:.2rem}

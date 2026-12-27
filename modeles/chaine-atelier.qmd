@@ -1,17 +1,20 @@
 ---
 title: "La chaîne d'atelier"
 description: "Une suite d'étapes sur deux jours, des lots qui attendent, des machines et des personnes. Sert à comparer des façons de s'organiser face aux imprévus."
-statut: "En construction"
+statut: "Prototype"
 sujets: "Usine d'attiéké"
-version: "0.4"
+version: "0.5"
 ---
+
+[Modèle · Dossier [Usine d'attiéké](../sujets/attieke/index.qmd)]{.etiquette}
 
 ::: {.cas}
 **Fiche du modèle**
 
 - **Version :** {{< meta version >}} · {{< meta statut >}}
 - **Type :** simulation à événements discrets (files d'attente en série, ressources partagées, fenêtres horaires)
-- **Outil :** AnyLogic (bibliothèque *Process Modeling*)
+- **Outil :** prototype en Python (SimPy) ; reconstruction dans AnyLogic prévue pour la vidéo
+- **Première étude :** [Attiéké : produire davantage avec les mêmes équipements](../sujets/attieke/plus-de-presses-ou-plus-de-mains.qmd)
 - **Sujet :** [l'usine d'attiéké](../sujets/attieke/index.qmd)
 :::
 
@@ -21,7 +24,7 @@ Chacune son lot, ou chacune son poste : quelle organisation du travail, et quel 
 
 ## Ce qu'est un lot
 
-Le lot est l'unité de base du modèle. Par défaut, c'est **la quantité de manioc broyée en une fois et mise à fermenter dans une même bassine**. Il garde son identité jusqu'au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d'environ 20 kg. Dans l'organisation « chacune son lot », c'est aussi le manioc d'une transformatrice.
+Le lot est l'unité de base du modèle. Par défaut, c'est **la quantité de manioc râpée en une fois et mise à fermenter dans une même bassine**. Il garde son identité jusqu'au pressage. Ensuite, il peut être regroupé ou divisé : au séchage, selon la place sur les bâches ; à la cuisson, en fournées d'environ 15 kg. Dans l'organisation « chacune son lot », c'est aussi le manioc d'une transformatrice.
 
 Cette définition est à confirmer sur le terrain : selon les usines, le lot peut correspondre à un sac, à une bassine ou à la capacité d'une presse.
 
@@ -31,14 +34,14 @@ Un cycle transforme une livraison de manioc en attiéké, sur deux jours.
 
 | Jour | Étapes | Contrainte de temps |
 |---|---|---|
-| Jour 1 | Réception, épluchage, lavage, broyage avec le ferment | Le manioc doit être transformé dans les 48 h après la récolte |
+| Jour 1 | Réception, épluchage, lavage, râpage avec le ferment | Le manioc doit être transformé dans les 48 h après la récolte |
 | Nuit | Fermentation | Durée minimale avant de pouvoir presser |
 | Jour 2 | Pressage, émottage, semoule, séchage, tamisage, vannage, cuisson | Le séchage se fait au soleil, de jour seulement |
 | Ensuite | Ensachage, vente | L'attiéké frais ne se garde que quelques jours ; on travaille à la commande |
 
 ## Trois nuances au déroulement
 
-- **Le ferment est une chaîne à part.** Il se prépare 2 à 3 jours à l'avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas broyer : il faut l'anticiper.
+- **Le ferment est une chaîne à part.** Il se prépare 2 à 3 jours à l'avance (tubercules bouillis, puis gardés au chaud). Sans ferment prêt, on ne peut pas râper : il faut l'anticiper.
 - **Toutes les étapes ne sont pas strictement à la suite.** Pour le garba, le pressage peut commencer avant la fin de la fermentation. Pour l'attiéké traditionnel, on garde une durée minimale de fermentation avant de presser.
 - **La pluie ne bloque pas tout.** Le séchage peut se faire à l'abri, près du feu de cuisson. Il entre alors en concurrence avec la cuisson pour la place près du feu.
 
@@ -62,8 +65,8 @@ Un cycle transforme une livraison de manioc en attiéké, sur deux jours.
 
 **Le lancement des lots**
 
-- **Tout d'un coup** : tout le manioc est épluché et broyé dès l'arrivée de la livraison.
-- **Échelonné** : les lots sont broyés à intervalles réguliers, pour étaler leur sortie de fermentation.
+- **Tout d'un coup** : tout le manioc est épluché et râpé dès l'arrivée de la livraison.
+- **Échelonné** : les lots sont râpés à intervalles réguliers, pour étaler leur sortie de fermentation.
 
 ## Une comparaison équitable
 
@@ -79,7 +82,7 @@ Le but n'est pas de désigner une organisation gagnante dans l'absolu, mais de t
 - le volume des commandes ;
 - l'irrégularité des livraisons ;
 - la variabilité des durées de chaque étape ;
-- la disponibilité des équipements (pannes, prestataire de broyage) ;
+- la disponibilité des équipements (pannes, prestataire de râpage) ;
 - le gain de spécialisation.
 
 Le résultat attendu est une carte : pour chaque combinaison de volume et d'incertitude, l'organisation qui donne le meilleur résultat. Il est possible qu'aucune ne soit meilleure partout.
@@ -92,19 +95,20 @@ Les premières valeurs viennent des rapports publiés. Elles servent à construi
 |---|---|---|
 | Quantité par cycle | Environ 2 à 2,2 t de racines pour environ 1 t d'attiéké | VCA4D 2017, p. 45-46 |
 | Délai racines | Transformation dans les 48 h après la récolte | IITA 2019, p. 14-15 ; VCA4D 2017, p. 35 |
-| Épluchage manuel | Environ 25 kg par personne et par heure | IITA 2019, p. 24 |
-| Râpeuse mécanique | 1 t/h ou plus | IITA 2019, p. 26 |
+| Épluchage manuel | 25 à 36 kg par personne et par heure (30 le plus souvent) | IITA 2019, p. 24 |
+| Râpeuse mécanique | 0,8 à 1,2 t/h | IITA 2019, p. 26 |
 | Fermentation | 12 à 15 h en moyenne (attiéké traditionnel) ; jusqu'à 6 h pour le garba ; jusqu'à 2 jours ou plus selon les groupes | Assanvo et al. 2019, p. 1115-1116 ; IITA 2019, p. 26 ; RTBfoods 2018, p. 22 |
 | Pressage | 1 à 3 h à la presse à vis | Assanvo et al. 2019, p. 1116 |
-| Séchage | Environ 1 h au soleil ; par temps de pluie, près du feu de cuisson | Assanvo et al. 2019, p. 1117 |
-| Cuisson | Fournées d'environ 20 kg, 20 à 35 min chacune | IITA 2019, p. 28-29 ; Assanvo et al. 2019, p. 1117 |
+| Séchage | 1 h à 2 h 30 au soleil ; 2 à 4 h près du feu, les jours de pluie (un jour sur cinq) | Assanvo et al. 2019, p. 1117 |
+| Cuisson | Fournées d'environ 15 kg, 15 à 35 min chacune | IITA 2019, p. 28-29 ; Assanvo et al. 2019, p. 1117 |
 | Conservation de l'attiéké frais | Environ 3 à 4 jours | VCA4D 2017, p. 38 ; IITA 2019, p. 30 |
-| Semoule (granulation), tamisage, vannage | à mesurer | — |
+| Semoule (granulation à la main) | 4 à 6 kg d'attiéké par heure et par personne (5 le plus souvent) : hypothèse de travail, à mesurer en priorité | cohérente avec les temps de travail totaux de Diop 1992 |
+| Tamisage, vannage | à mesurer | — |
 | Rendement | Environ 32 à 38 % d'attiéké par rapport au manioc frais selon le type (enquête) ; environ 50 % selon VCA4D : à vérifier | Assanvo et al. 2019, p. 1126 ; VCA4D 2017, p. 38 |
 | Production d'une transformatrice | Environ 30 kg d'attiéké par jour (60 kg pour le garba) | Assanvo et al. 2019, p. 1123-1124 |
 | Effectif | 8 à 10 membres en coopérative ; 10 à 20 en petite unité entrepreneuriale | VCA4D 2017, p. 44-45 |
 
-Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maximum) plutôt que par une seule valeur.
+Chaque durée est décrite par une loi plutôt que par une seule valeur : triangulaire (minimum, habituel, maximum) le plus souvent, log-normale pour la fermentation et le pressage. Le détail des lois est donné dans [la première étude](../sujets/attieke/plus-de-presses-ou-plus-de-mains.qmd#comment-le-modèle-est-construit).
 
 ## Ce que le modèle mesure
 
@@ -118,7 +122,7 @@ Chaque durée sera décrite par une loi (triangulaire : minimum, habituel, maxim
 ## Hypothèses et limites
 
 - Le modèle traite les quantités et les temps, pas la qualité de l'attiéké. Les contraintes de qualité (durée de fermentation, humidité de la pâte, séchage) seront ajoutées progressivement à partir du rapport du CNRA, sans modéliser la biochimie.
-- Les effets attendus (lots échelonnés, deuxième broyeuse, polyvalence) sont des hypothèses à tester, pas des conclusions.
+- La polyvalence, les machines supplémentaires et les embauches ont une première réponse, sur une unité type : voir [la première étude](../sujets/attieke/plus-de-presses-ou-plus-de-mains.qmd). Les lots échelonnés et une deuxième râpeuse restent à tester.
 - Les valeurs de départ viennent de rapports qui décrivent des unités différentes ; elles devront être mesurées dans l'usine étudiée.
 - Tant que le modèle n'est pas calibré, ses résultats restent des illustrations.
 
