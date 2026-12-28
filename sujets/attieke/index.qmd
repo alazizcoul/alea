@@ -130,8 +130,9 @@ Avant d'acheter quoi que ce soit, on teste ce que l'usine peut gagner en s'organ
 | S4 | Des lots échelonnés | Le manioc est râpé par petits lots, à intervalles réguliers, au lieu de tout lancer à l'arrivée du camion. | à simuler |
 | S5 | Une machine de plus | L'achat qui paraît évident : deux presses, deux foyers ou une semouleuse aident-ils, ou déplacent-ils l'attente ailleurs ? | [simulé](plus-de-presses-ou-plus-de-mains.qmd) ; deuxième râpeuse à simuler |
 | S6 | Deux embauches | Deux transformatrices de plus, à poste fixe. | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
+| S7 | Des journées plus courtes | Des journées de 8 heures, cinq jours sur sept, avec une ou deux équipes, une éplucheuse ou des embauches. | [simulé](plus-de-presses-ou-plus-de-mains.qmd) |
 
-Les organisations S1 à S3, les machines (S5) et les embauches (S6) ont été comparées sur 60 séries de quatre semaines, avec les mêmes livraisons, les mêmes pluies et les mêmes absences, pour 4, 5 et 6 tonnes de manioc livrées par semaine. Il reste à tester les lots échelonnés (S4), à faire varier la taille de l'usine et l'irrégularité des livraisons, et surtout à confronter ces résultats à une unité réelle.
+Les organisations S1 à S3, les machines (S5) les embauches (S6) et les journées plus courtes (S7) ont été comparées sur 60 séries de quatre semaines, avec les mêmes livraisons, les mêmes pluies et les mêmes absences, pour 4, 5 et 6 tonnes de manioc livrées par semaine. Il reste à tester les lots échelonnés (S4), à faire varier la taille de l'usine et l'irrégularité des livraisons, et surtout à confronter ces résultats à une unité réelle.
 
 On compare, pour chaque scénario : la production par semaine, le manioc perdu, l'attente devant chaque étape, le temps où les transformatrices restent sans rien faire et la durée d'un cycle.
 
